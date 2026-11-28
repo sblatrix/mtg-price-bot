@@ -1,5 +1,44 @@
 [
   {
+    "name": "Superior Spider-Man",
+    "format": "standard",
+    "rarity": "rare",
+    "pct_of_decks": 10,
+    "pct_change": 10,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-11-28T14:37:23.106485+00:00",
+    "url": "https://www.mtggoldfish.com/price/marvel-spider-man/155/superior-spider-man#paper",
+    "summary": "Nouvelle entrée en standard : 10% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Ragavan, Nimble Pilferer",
+    "format": "modern",
+    "rarity": "mythic",
+    "pct_of_decks": 13,
+    "pct_change": 13,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-11-28T14:37:23.106485+00:00",
+    "url": "https://www.mtggoldfish.com/price/modern-horizons-2/138/ragavan-nimble-pilferer#paper",
+    "summary": "Nouvelle entrée en modern : 13% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Solemn Simulacrum",
+    "format": "commander",
+    "rarity": "rare",
+    "pct_of_decks": 11,
+    "pct_change": 11,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-11-28T14:37:23.106485+00:00",
+    "url": "https://www.mtggoldfish.com/price/final-fantasy-commander/360/solemn-simulacrum#paper",
+    "summary": "Nouvelle entrée en commander : 11% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
     "name": "Ghost Vacuum",
     "format": "standard",
     "rarity": "rare",
@@ -2558,45 +2597,6 @@
     "detected_at": "2026-08-28T17:45:49.385461+00:00",
     "url": "https://www.mtggoldfish.com/price/modern-horizons-3/90/emperor-of-bones#paper",
     "summary": "Nouvelle entrée en modern : 10% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Engineered Explosives",
-    "format": "legacy",
-    "rarity": "rare",
-    "pct_of_decks": 10,
-    "pct_change": 10,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-08-27T16:55:22.052085+00:00",
-    "url": "https://www.mtggoldfish.com/price/double-masters/252/engineered-explosives#paper",
-    "summary": "Nouvelle entrée en legacy : 10% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Sowing Mycospawn",
-    "format": "modern",
-    "rarity": "rare",
-    "pct_of_decks": 10,
-    "pct_change": 10,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-08-26T06:24:00.303986+00:00",
-    "url": "https://www.mtggoldfish.com/price/modern-horizons-3/170/sowing-mycospawn#paper",
-    "summary": "Nouvelle entrée en modern : 10% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Sapling Nursery",
-    "format": "standard",
-    "rarity": "rare",
-    "pct_of_decks": 12,
-    "pct_change": 12,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-08-25T06:22:10.641818+00:00",
-    "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/192/sapling-nursery#paper",
-    "summary": "Nouvelle entrée en standard : 12% des decks du classement.",
     "source": "MTGGoldfish"
   }
 ]
