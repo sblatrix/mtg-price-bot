@@ -1,5 +1,18 @@
 [
   {
+    "name": "Aven Interrupter",
+    "format": "pioneer",
+    "rarity": "rare",
+    "pct_of_decks": 9,
+    "pct_change": 9,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-11-29T14:38:11.384168+00:00",
+    "url": "https://www.mtggoldfish.com/price/outlaws-of-thunder-junction/4/aven-interrupter#paper",
+    "summary": "Nouvelle entrée en pioneer : 9% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
     "name": "Superior Spider-Man",
     "format": "standard",
     "rarity": "rare",
@@ -2584,19 +2597,6 @@
     "detected_at": "2026-08-29T11:50:14.916661+00:00",
     "url": "https://www.mtggoldfish.com/price/doctor-who/229/carpet-of-flowers#paper",
     "summary": "Nouvelle entrée en legacy : 10% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Emperor of Bones",
-    "format": "modern",
-    "rarity": "rare",
-    "pct_of_decks": 10,
-    "pct_change": 10,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-08-28T17:45:49.385461+00:00",
-    "url": "https://www.mtggoldfish.com/price/modern-horizons-3/90/emperor-of-bones#paper",
-    "summary": "Nouvelle entrée en modern : 10% des decks du classement.",
     "source": "MTGGoldfish"
   }
 ]
