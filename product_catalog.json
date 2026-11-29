@@ -38046,5 +38046,90 @@
       "Standard",
       "Foil"
     ]
+  },
+  "68502bc959fa72400954a78a": {
+    "name": "Baleful Strix",
+    "slug": "plst-baleful-strix-pca-82-uncommon",
+    "nameSlug": "baleful-strix",
+    "expansion": "The List",
+    "expansionSlug": "the-list",
+    "finishes": [
+      "Standard"
+    ]
+  },
+  "6850301659fa72400956010c": {
+    "name": "Sage of Hours",
+    "slug": "jou-sage-of-hours-50-mythic",
+    "nameSlug": "sage-of-hours",
+    "expansion": "Journey into Nyx",
+    "expansionSlug": "journey-into-nyx",
+    "finishes": [
+      "Standard",
+      "Foil"
+    ]
+  },
+  "68502e6e59fa72400955a171": {
+    "name": "Leyline of Anticipation",
+    "slug": "m20-leyline-of-anticipation-64-rare",
+    "nameSlug": "leyline-of-anticipation",
+    "expansion": "Core Set 2020",
+    "expansionSlug": "core-set-2020",
+    "finishes": [
+      "Foil",
+      "Standard"
+    ]
+  },
+  "68502f7d59fa72400955d3b3": {
+    "name": "Nezahal, Primal Tide",
+    "slug": "cmr-nezahal-primal-tide-401-rare",
+    "nameSlug": "nezahal-primal-tide",
+    "expansion": "Commander Legends",
+    "expansionSlug": "commander-legends",
+    "finishes": [
+      "Standard"
+    ]
+  },
+  "68502d7959fa72400955338b": {
+    "name": "Florian, Voldaren Scion",
+    "slug": "pmid-florian-voldaren-scion-223s-rare",
+    "nameSlug": "florian-voldaren-scion",
+    "expansion": "Innistrad: Midnight Hunt Promos",
+    "expansionSlug": "innistrad-midnight-hunt-promos",
+    "finishes": [
+      "Foil"
+    ]
+  },
+  "68502c9559fa72400954e590": {
+    "name": "Deep Forest Hermit",
+    "slug": "h1r-deep-forest-hermit-20-rare",
+    "nameSlug": "deep-forest-hermit",
+    "expansion": "Modern Horizons 1 Timeshifts",
+    "expansionSlug": "modern-horizons-1-timeshifts",
+    "finishes": [
+      "Etched",
+      "Foil"
+    ]
+  },
+  "6850317359fa72400956474a": {
+    "name": "Subtlety",
+    "slug": "mh2-subtlety-67-mythic",
+    "nameSlug": "subtlety",
+    "expansion": "Modern Horizons 2",
+    "expansionSlug": "modern-horizons-2",
+    "finishes": [
+      "Standard",
+      "Foil"
+    ]
+  },
+  "68591a1e5f6860674f1f8174": {
+    "name": "Stomping Ground",
+    "slug": "eoe-stomping-ground-258-rare",
+    "nameSlug": "stomping-ground",
+    "expansion": "Edge of Eternities",
+    "expansionSlug": "edge-of-eternities",
+    "finishes": [
+      "Standard",
+      "Foil"
+    ]
   }
 }
