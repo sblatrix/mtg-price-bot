@@ -38308,5 +38308,89 @@
     "finishes": [
       "Standard"
     ]
+  },
+  "68502df359fa7240095578b8": {
+    "name": "Hidden Gibbons",
+    "slug": "ulg-hidden-gibbons-104-rare",
+    "nameSlug": "hidden-gibbons",
+    "expansion": "Urza's Legacy",
+    "expansionSlug": "urzas-legacy",
+    "finishes": [
+      "Standard",
+      "Foil"
+    ]
+  },
+  "6850323059fa7240095685fe": {
+    "name": "Thassa, Deep-Dwelling",
+    "slug": "thb-thassa-deep-dwelling-71-mythic",
+    "nameSlug": "thassa-deep-dwelling",
+    "expansion": "Theros Beyond Death",
+    "expansionSlug": "theros-beyond-death",
+    "finishes": [
+      "Standard",
+      "Foil"
+    ]
+  },
+  "6850322e59fa7240095678df": {
+    "name": "Ugin's Labyrinth",
+    "slug": "mh3-ugins-labyrinth-233-mythic",
+    "nameSlug": "ugins-labyrinth",
+    "expansion": "Modern Horizons 3",
+    "expansionSlug": "modern-horizons-3",
+    "finishes": [
+      "Standard",
+      "Foil"
+    ]
+  },
+  "68502d0459fa7240095513b5": {
+    "name": "Elderfang Venom",
+    "slug": "khc-elderfang-venom-15-rare",
+    "nameSlug": "elderfang-venom",
+    "expansion": "Kaldheim Commander",
+    "expansionSlug": "kaldheim-commander",
+    "finishes": [
+      "Standard"
+    ]
+  },
+  "688e481d7d3de933adc87d64": {
+    "name": "Scavenger Grounds",
+    "slug": "eos-scavenger-grounds-172-rare",
+    "nameSlug": "scavenger-grounds",
+    "expansion": "Edge of Eternities: Stellar Sights",
+    "expansionSlug": "edge-of-eternities-stellar-sights",
+    "finishes": [
+      "Foil"
+    ]
+  },
+  "68502bca59fa72400954b50a": {
+    "name": "Ashen Rider",
+    "slug": "2x2-ashen-rider-472-rare",
+    "nameSlug": "ashen-rider",
+    "expansion": "Double Masters 2022",
+    "expansionSlug": "double-masters-2022",
+    "finishes": [
+      "Etched"
+    ]
+  },
+  "6850317359fa72400956453d": {
+    "name": "Spawning Kraken",
+    "slug": "c21-spawning-kraken-360-rare",
+    "nameSlug": "spawning-kraken",
+    "expansion": "Commander 2021",
+    "expansionSlug": "commander-2021",
+    "finishes": [
+      "Standard"
+    ]
+  },
+  "68502e6b59fa724009557b7a": {
+    "name": "Liliana, Waker of the Dead",
+    "slug": "m21-liliana-waker-of-the-dead-282-mythic",
+    "nameSlug": "liliana-waker-of-the-dead",
+    "expansion": "Core Set 2021",
+    "expansionSlug": "core-set-2021",
+    "finishes": [
+      "Standard",
+      "Foil"
+    ]
   }
 }
