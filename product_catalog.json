@@ -38131,5 +38131,182 @@
       "Standard",
       "Foil"
     ]
+  },
+  "68502c9659fa72400954e953": {
+    "name": "Dismember",
+    "slug": "nph-dismember-57-uncommon",
+    "nameSlug": "dismember",
+    "expansion": "New Phyrexia",
+    "expansionSlug": "new-phyrexia",
+    "finishes": [
+      "Foil",
+      "Standard"
+    ]
+  },
+  "68502d7c59fa72400955533b": {
+    "name": "Flesh-Eater Imp",
+    "slug": "mbs-flesh-eater-imp-42-uncommon",
+    "nameSlug": "flesh-eater-imp",
+    "expansion": "Mirrodin Besieged",
+    "expansionSlug": "mirrodin-besieged",
+    "finishes": [
+      "Standard",
+      "Foil"
+    ]
+  },
+  "685030be59fa7240095622b4": {
+    "name": "Soot Imp",
+    "slug": "eve-soot-imp-43-uncommon",
+    "nameSlug": "soot-imp",
+    "expansion": "Eventide",
+    "expansionSlug": "eventide",
+    "finishes": [
+      "Standard",
+      "Foil"
+    ]
+  },
+  "68502eee59fa72400955ab2c": {
+    "name": "Maraxus",
+    "slug": "pvan-maraxus-104-rare",
+    "nameSlug": "maraxus",
+    "expansion": "Vanguard Series",
+    "expansionSlug": "vanguard-series",
+    "finishes": [
+      "Standard"
+    ]
+  },
+  "68502e6d59fa7240095596a8": {
+    "name": "Karn",
+    "slug": "pvan-karn-103-rare",
+    "nameSlug": "karn",
+    "expansion": "Vanguard Series",
+    "expansionSlug": "vanguard-series",
+    "finishes": [
+      "Standard"
+    ]
+  },
+  "6a7097dfbf20d1fa40c9b86d": {
+    "name": "Witch-king, Bringer of Ruin",
+    "slug": "hoc-witch-king-bringer-of-ruin-61-mythic",
+    "nameSlug": "witch-king-bringer-of-ruin",
+    "expansion": "The Hobbit Eternal",
+    "expansionSlug": "the-hobbit-eternal",
+    "finishes": [
+      "Foil"
+    ]
+  },
+  "6a622183e51522ed0f8209dc": {
+    "name": "Ajani Unrelenting",
+    "slug": "fra-ajani-unrelenting-308-mythic",
+    "nameSlug": "ajani-unrelenting",
+    "expansion": "Reality Fracture",
+    "expansionSlug": "reality-fracture",
+    "finishes": [
+      "Foil",
+      "Standard"
+    ]
+  },
+  "68502e6d59fa7240095597fa": {
+    "name": "Lightning, Army of One",
+    "slug": "fin-lightning-army-of-one-545-mythic",
+    "nameSlug": "lightning-army-of-one",
+    "expansion": "Final Fantasy",
+    "expansionSlug": "final-fantasy",
+    "finishes": [
+      "Foil"
+    ]
+  },
+  "68502f7c59fa72400955cf07": {
+    "name": "Opposition Agent",
+    "slug": "cmr-opposition-agent-141-rare",
+    "nameSlug": "opposition-agent",
+    "expansion": "Commander Legends",
+    "expansionSlug": "commander-legends",
+    "finishes": [
+      "Standard",
+      "Foil"
+    ]
+  },
+  "6850301559fa72400955fb4d": {
+    "name": "Radiant Kavu",
+    "slug": "pls-radiant-kavu-120-rare",
+    "nameSlug": "radiant-kavu",
+    "expansion": "Planeshift",
+    "expansionSlug": "planeshift",
+    "finishes": [
+      "Standard",
+      "Foil"
+    ]
+  },
+  "6850301759fa724009561509": {
+    "name": "Sanctimony",
+    "slug": "uds-sanctimony-16-uncommon",
+    "nameSlug": "sanctimony",
+    "expansion": "Urza's Destiny",
+    "expansionSlug": "urzas-destiny",
+    "finishes": [
+      "Standard",
+      "Foil"
+    ]
+  },
+  "6a9603a0d9244f8a064ea823": {
+    "name": "Foundations Commander Deck Reign of Dragons",
+    "slug": "fdc-foundations-commander-deck-reign-of-dragons",
+    "nameSlug": "foundations-commander-deck-reign-of-dragons",
+    "expansion": "Foundations Commander",
+    "expansionSlug": "foundations-commander",
+    "finishes": [
+      "Standard"
+    ]
+  },
+  "68502ef159fa72400955c836": {
+    "name": "Mind Bomb",
+    "slug": "drk-mind-bomb-33-rare",
+    "nameSlug": "mind-bomb",
+    "expansion": "The Dark",
+    "expansionSlug": "the-dark",
+    "finishes": [
+      "Standard"
+    ]
+  },
+  "685030be59fa72400956213d": {
+    "name": "Scarwood Bandits",
+    "slug": "drk-scarwood-bandits-85-rare",
+    "nameSlug": "scarwood-bandits",
+    "expansion": "The Dark",
+    "expansionSlug": "the-dark",
+    "finishes": [
+      "Standard"
+    ]
+  },
+  "6850301759fa72400956109e": {
+    "name": "Reflexes",
+    "slug": "7ed-reflexes-213star-common",
+    "nameSlug": "reflexes",
+    "expansion": "Seventh Edition",
+    "expansionSlug": "seventh-edition",
+    "finishes": [
+      "Foil"
+    ]
+  },
+  "6850301559fa72400955f934": {
+    "name": "Reverse Damage",
+    "slug": "3ed-reverse-damage-35-rare",
+    "nameSlug": "reverse-damage",
+    "expansion": "Revised Edition",
+    "expansionSlug": "revised-edition",
+    "finishes": [
+      "Standard"
+    ]
+  },
+  "6850301459fa72400955f293": {
+    "name": "Relentless Assault",
+    "slug": "p02-relentless-assault-115-rare",
+    "nameSlug": "relentless-assault",
+    "expansion": "Portal Second Age",
+    "expansionSlug": "portal-second-age",
+    "finishes": [
+      "Standard"
+    ]
   }
 }
