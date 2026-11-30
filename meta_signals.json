@@ -1,5 +1,57 @@
 [
   {
+    "name": "Clarion Conqueror",
+    "format": "standard",
+    "rarity": "rare",
+    "pct_of_decks": 21,
+    "pct_change": 6,
+    "is_new_entry": false,
+    "in_post_release_window": false,
+    "detected_at": "2026-11-30T17:32:29.885624+00:00",
+    "url": "https://www.mtggoldfish.com/price/tarkir-dragonstorm/5/clarion-conqueror#paper",
+    "summary": "Progression en standard : +6 points, désormais 21% des decks.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Momo, Friendly Flier",
+    "format": "standard",
+    "rarity": "rare",
+    "pct_of_decks": 13,
+    "pct_change": 13,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-11-30T17:32:29.885624+00:00",
+    "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender/29/momo-friendly-flier#paper",
+    "summary": "Nouvelle entrée en standard : 13% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Force of Will",
+    "format": "legacy",
+    "rarity": "mythic",
+    "pct_of_decks": 50,
+    "pct_change": 50,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-11-30T17:32:29.885624+00:00",
+    "url": "https://www.mtggoldfish.com/price/double-masters/51/force-of-will#paper",
+    "summary": "Nouvelle entrée en legacy : 50% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Moonshadow",
+    "format": "legacy",
+    "rarity": "mythic",
+    "pct_of_decks": 11,
+    "pct_change": 11,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-11-30T17:32:29.885624+00:00",
+    "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/110/moonshadow#paper",
+    "summary": "Nouvelle entrée en legacy : 11% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
     "name": "Aven Interrupter",
     "format": "pioneer",
     "rarity": "rare",
@@ -2545,58 +2597,6 @@
     "detected_at": "2026-08-30T10:47:06.317182+00:00",
     "url": "https://www.mtggoldfish.com/price/duskmourn-house-of-horror/220/kaito-bane-of-nightmares#paper",
     "summary": "Nouvelle entrée en standard : 10% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Force of Will",
-    "format": "legacy",
-    "rarity": "mythic",
-    "pct_of_decks": 52,
-    "pct_change": 52,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-08-30T10:47:06.317182+00:00",
-    "url": "https://www.mtggoldfish.com/price/double-masters/51/force-of-will#paper",
-    "summary": "Nouvelle entrée en legacy : 52% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Karn, the Great Creator",
-    "format": "legacy",
-    "rarity": "rare",
-    "pct_of_decks": 10,
-    "pct_change": 10,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-08-30T10:47:06.317182+00:00",
-    "url": "https://www.mtggoldfish.com/price/war-of-the-spark/1/karn-the-great-creator#paper",
-    "summary": "Nouvelle entrée en legacy : 10% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Sowing Mycospawn",
-    "format": "modern",
-    "rarity": "rare",
-    "pct_of_decks": 10,
-    "pct_change": 10,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-08-29T11:50:14.916661+00:00",
-    "url": "https://www.mtggoldfish.com/price/modern-horizons-3/170/sowing-mycospawn#paper",
-    "summary": "Nouvelle entrée en modern : 10% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Carpet of Flowers",
-    "format": "legacy",
-    "rarity": "rare",
-    "pct_of_decks": 10,
-    "pct_change": 10,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-08-29T11:50:14.916661+00:00",
-    "url": "https://www.mtggoldfish.com/price/doctor-who/229/carpet-of-flowers#paper",
-    "summary": "Nouvelle entrée en legacy : 10% des decks du classement.",
     "source": "MTGGoldfish"
   }
 ]

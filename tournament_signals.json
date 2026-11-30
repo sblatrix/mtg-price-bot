@@ -1,237 +1,272 @@
 {
   "standard": {
-    "updated_at": "2026-11-29T14:38:11.384168+00:00",
+    "updated_at": "2026-11-30T17:32:29.885624+00:00",
     "entries": [
       {
         "name": "Duress",
-        "set_code": "m14",
-        "pct_of_decks": 42,
+        "set_code": "dmr",
+        "pct_of_decks": 39,
         "avg_copies": 2.9,
-        "url": "https://www.mtggoldfish.com/price/magic-2014-core-set/97/duress#paper"
-      },
-      {
-        "name": "Strategic Betrayal",
-        "set_code": "tdm",
-        "pct_of_decks": 38,
-        "avg_copies": 2.4,
-        "url": "https://www.mtggoldfish.com/price/tarkir-dragonstorm/94/strategic-betrayal#paper"
-      },
-      {
-        "name": "Requiting Hex",
-        "set_code": "ecl",
-        "pct_of_decks": 33,
-        "avg_copies": 3.0,
-        "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/116/requiting-hex#paper"
+        "url": "https://www.mtggoldfish.com/price/dominaria-remastered/81/duress#paper"
       },
       {
         "name": "Spell Snare",
         "set_code": "ecl",
-        "pct_of_decks": 33,
-        "avg_copies": 2.3,
+        "pct_of_decks": 34,
+        "avg_copies": 2.6,
         "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/71/spell-snare#paper"
       },
       {
-        "name": "Flashfreeze",
-        "set_code": "fdn",
-        "pct_of_decks": 30,
-        "avg_copies": 1.6,
-        "url": "https://www.mtggoldfish.com/price/foundations/590/flashfreeze#paper"
-      },
-      {
-        "name": "Erode <019d5451-a4a1-724b-9256-2979fafca34b>",
-        "set_code": "sos",
-        "pct_of_decks": 29,
+        "name": "Strategic Betrayal",
+        "set_code": "tdm",
+        "pct_of_decks": 33,
         "avg_copies": 2.3,
-        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven/15/erode#paper"
+        "url": "https://www.mtggoldfish.com/price/tarkir-dragonstorm/94/strategic-betrayal#paper"
       },
       {
         "name": "Seam Rip",
         "set_code": "eoe",
-        "pct_of_decks": 29,
-        "avg_copies": 2.8,
+        "pct_of_decks": 33,
+        "avg_copies": 2.9,
         "url": "https://www.mtggoldfish.com/price/edge-of-eternities/34/seam-rip#paper"
+      },
+      {
+        "name": "Erode <019d5451-a4a1-724b-9256-2979fafca34b>",
+        "set_code": "sos",
+        "pct_of_decks": 32,
+        "avg_copies": 2.3,
+        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven/15/erode#paper"
+      },
+      {
+        "name": "Requiting Hex",
+        "set_code": "ecl",
+        "pct_of_decks": 30,
+        "avg_copies": 3.1,
+        "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/116/requiting-hex#paper"
+      },
+      {
+        "name": "Flashfreeze",
+        "set_code": "fdn",
+        "pct_of_decks": 27,
+        "avg_copies": 1.6,
+        "url": "https://www.mtggoldfish.com/price/foundations/590/flashfreeze#paper"
       },
       {
         "name": "Bitter Triumph <01a1793f-7454-7dd3-b6da-226e26d32f86>",
         "set_code": "trc",
-        "pct_of_decks": 28,
+        "pct_of_decks": 26,
         "avg_copies": 2.1,
         "url": "https://www.mtggoldfish.com/price/star-trek-commander/445/bitter-triumph-reprinted cards#paper"
       },
       {
+        "name": "The Theorist, Jace Beleren <019f70f2-8bc9-7fa6-99ff-3ab674569633>",
+        "set_code": "fra",
+        "pct_of_decks": 26,
+        "avg_copies": 2.9,
+        "url": "https://www.mtggoldfish.com/price/reality-fracture/43/the-theorist-jace-beleren#paper"
+      },
+      {
         "name": "Ghost Vacuum",
         "set_code": "dsk",
-        "pct_of_decks": 26,
+        "pct_of_decks": 25,
         "avg_copies": 1.3,
         "url": "https://www.mtggoldfish.com/price/duskmourn-house-of-horror/248/ghost-vacuum#paper"
       },
       {
-        "name": "Disdainful Stroke",
-        "set_code": "ktk",
-        "pct_of_decks": 26,
-        "avg_copies": 1.3,
-        "url": "https://www.mtggoldfish.com/price/khans-of-tarkir/37/disdainful-stroke#paper"
-      },
-      {
         "name": "Torpor Orb",
         "set_code": "nph",
-        "pct_of_decks": 25,
+        "pct_of_decks": 23,
         "avg_copies": 1.9,
         "url": "https://www.mtggoldfish.com/price/new-phyrexia/162/torpor-orb#paper"
       },
       {
-        "name": "The Theorist, Jace Beleren <019f70f2-8bc9-7fa6-99ff-3ab674569633>",
-        "set_code": "fra",
-        "pct_of_decks": 24,
-        "avg_copies": 2.7,
-        "url": "https://www.mtggoldfish.com/price/reality-fracture/43/the-theorist-jace-beleren#paper"
+        "name": "Disdainful Stroke",
+        "set_code": "ktk",
+        "pct_of_decks": 23,
+        "avg_copies": 1.3,
+        "url": "https://www.mtggoldfish.com/price/khans-of-tarkir/37/disdainful-stroke#paper"
       },
       {
         "name": "Rest in Peace <extended>",
         "set_code": "acr",
         "pct_of_decks": 22,
-        "avg_copies": 2.2,
+        "avg_copies": 2.1,
         "url": "https://www.mtggoldfish.com/price/assassins-creed/156/rest-in-peace-extended#paper"
       },
       {
-        "name": "Annul",
-        "set_code": "ths",
-        "pct_of_decks": 18,
-        "avg_copies": 1.5,
-        "url": "https://www.mtggoldfish.com/price/theros/38/annul#paper"
-      },
-      {
-        "name": "Shoot the Sheriff",
-        "set_code": "otj",
-        "pct_of_decks": 18,
-        "avg_copies": 1.6,
-        "url": "https://www.mtggoldfish.com/price/outlaws-of-thunder-junction/106/shoot-the-sheriff#paper"
-      },
-      {
-        "name": "Negate",
-        "set_code": "bbd",
-        "pct_of_decks": 18,
-        "avg_copies": 1.4,
-        "url": "https://www.mtggoldfish.com/price/battlebond/123/negate#paper"
-      },
-      {
-        "name": "Fire Magic",
-        "set_code": "fin",
-        "pct_of_decks": 18,
-        "avg_copies": 1.8,
-        "url": "https://www.mtggoldfish.com/price/final-fantasy/136/fire-magic#paper"
-      },
-      {
-        "name": "Day of Black Sun",
-        "set_code": "tla",
-        "pct_of_decks": 18,
-        "avg_copies": 1.9,
-        "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender/94/day-of-black-sun#paper"
-      },
-      {
-        "name": "Llanowar Elves",
-        "set_code": "c14",
-        "pct_of_decks": 17,
-        "avg_copies": 3.7,
-        "url": "https://www.mtggoldfish.com/price/commander-2014/204/llanowar-elves#paper"
-      },
-      {
-        "name": "Wan Shi Tong, Librarian",
-        "set_code": "tla",
-        "pct_of_decks": 17,
-        "avg_copies": 1.4,
-        "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender/78/wan-shi-tong-librarian#paper"
-      },
-      {
-        "name": "Emeritus of Ideation <019d44ec-bf16-71d9-bc23-8fce3a2ff61c>",
-        "set_code": "sos",
-        "pct_of_decks": 17,
-        "avg_copies": 1.5,
-        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven/45/emeritus-of-ideation#paper"
-      },
-      {
-        "name": "Spell Pierce",
-        "set_code": "xln",
-        "pct_of_decks": 16,
-        "avg_copies": 1.9,
-        "url": "https://www.mtggoldfish.com/price/ixalan/81/spell-pierce#paper"
+        "name": "Clarion Conqueror",
+        "set_code": "tdm",
+        "pct_of_decks": 21,
+        "avg_copies": 2.7,
+        "url": "https://www.mtggoldfish.com/price/tarkir-dragonstorm/5/clarion-conqueror#paper"
       },
       {
         "name": "Torch the Tower",
         "set_code": "woe",
-        "pct_of_decks": 16,
-        "avg_copies": 3.0,
+        "pct_of_decks": 20,
+        "avg_copies": 3.2,
         "url": "https://www.mtggoldfish.com/price/wilds-of-eldraine/153/torch-the-tower#paper"
+      },
+      {
+        "name": "Fire Magic",
+        "set_code": "fin",
+        "pct_of_decks": 20,
+        "avg_copies": 1.8,
+        "url": "https://www.mtggoldfish.com/price/final-fantasy/136/fire-magic#paper"
+      },
+      {
+        "name": "Annul",
+        "set_code": "ths",
+        "pct_of_decks": 19,
+        "avg_copies": 1.5,
+        "url": "https://www.mtggoldfish.com/price/theros/38/annul#paper"
+      },
+      {
+        "name": "Consult the Star Charts",
+        "set_code": "eoe",
+        "pct_of_decks": 19,
+        "avg_copies": 3.2,
+        "url": "https://www.mtggoldfish.com/price/edge-of-eternities/51/consult-the-star-charts#paper"
+      },
+      {
+        "name": "Llanowar Elves",
+        "set_code": "c14",
+        "pct_of_decks": 19,
+        "avg_copies": 3.8,
+        "url": "https://www.mtggoldfish.com/price/commander-2014/204/llanowar-elves#paper"
+      },
+      {
+        "name": "Practiced Offense <019d5524-cd71-77cc-9bb8-9324fe64d239>",
+        "set_code": "sos",
+        "pct_of_decks": 18,
+        "avg_copies": 3.3,
+        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven/25/practiced-offense#paper"
+      },
+      {
+        "name": "Spell Pierce",
+        "set_code": "xln",
+        "pct_of_decks": 18,
+        "avg_copies": 1.9,
+        "url": "https://www.mtggoldfish.com/price/ixalan/81/spell-pierce#paper"
+      },
+      {
+        "name": "Wan Shi Tong, Librarian",
+        "set_code": "tla",
+        "pct_of_decks": 18,
+        "avg_copies": 1.4,
+        "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender/78/wan-shi-tong-librarian#paper"
+      },
+      {
+        "name": "Surrak, Elusive Hunter <borderless>",
+        "set_code": "tdm",
+        "pct_of_decks": 17,
+        "avg_copies": 2.3,
+        "url": "https://www.mtggoldfish.com/price/tarkir-dragonstorm/350/surrak-elusive-hunter-borderless#paper"
+      },
+      {
+        "name": "Negate",
+        "set_code": "bbd",
+        "pct_of_decks": 16,
+        "avg_copies": 1.5,
+        "url": "https://www.mtggoldfish.com/price/battlebond/123/negate#paper"
+      },
+      {
+        "name": "Shoot the Sheriff",
+        "set_code": "otj",
+        "pct_of_decks": 16,
+        "avg_copies": 1.5,
+        "url": "https://www.mtggoldfish.com/price/outlaws-of-thunder-junction/106/shoot-the-sheriff#paper"
+      },
+      {
+        "name": "Emeritus of Ideation <019d44ec-bf16-71d9-bc23-8fce3a2ff61c>",
+        "set_code": "sos",
+        "pct_of_decks": 16,
+        "avg_copies": 1.4,
+        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven/45/emeritus-of-ideation#paper"
       },
       {
         "name": "Deadly Cover-Up",
         "set_code": "mkm",
         "pct_of_decks": 16,
-        "avg_copies": 2.2,
+        "avg_copies": 2.5,
         "url": "https://www.mtggoldfish.com/price/ravnica-murders-at-karlov-manor/83/deadly-cover-up#paper"
       },
       {
-        "name": "Consult the Star Charts",
-        "set_code": "eoe",
-        "pct_of_decks": 16,
-        "avg_copies": 3.3,
-        "url": "https://www.mtggoldfish.com/price/edge-of-eternities/51/consult-the-star-charts#paper"
+        "name": "Guiding Hydra <01a0afee-ec14-729d-afad-c45d1f0d43a4>",
+        "set_code": "fra",
+        "pct_of_decks": 15,
+        "avg_copies": 1.1,
+        "url": "https://www.mtggoldfish.com/price/reality-fracture/11/guiding-hydra#paper"
       },
       {
         "name": "Burst Lightning",
         "set_code": "fdn",
-        "pct_of_decks": 16,
-        "avg_copies": 3.1,
+        "pct_of_decks": 14,
+        "avg_copies": 2.9,
         "url": "https://www.mtggoldfish.com/price/foundations/192/burst-lightning#paper"
       },
       {
-        "name": "Surrak, Elusive Hunter <borderless>",
-        "set_code": "tdm",
-        "pct_of_decks": 16,
-        "avg_copies": 2.2,
-        "url": "https://www.mtggoldfish.com/price/tarkir-dragonstorm/350/surrak-elusive-hunter-borderless#paper"
+        "name": "No More Lies",
+        "set_code": "mkm",
+        "pct_of_decks": 14,
+        "avg_copies": 2.7,
+        "url": "https://www.mtggoldfish.com/price/ravnica-murders-at-karlov-manor/221/no-more-lies#paper"
       },
       {
-        "name": "Clarion Conqueror",
-        "set_code": "tdm",
-        "pct_of_decks": 15,
-        "avg_copies": 2.8,
-        "url": "https://www.mtggoldfish.com/price/tarkir-dragonstorm/5/clarion-conqueror#paper"
+        "name": "Doorkeeper Thrull <showcase Dossier>",
+        "set_code": "mkm",
+        "pct_of_decks": 14,
+        "avg_copies": 3.2,
+        "url": "https://www.mtggoldfish.com/price/ravnica-murders-at-karlov-manor/338/doorkeeper-thrull-showcase dossier#paper"
+      },
+      {
+        "name": "Gene Pollinator",
+        "set_code": "eoe",
+        "pct_of_decks": 14,
+        "avg_copies": 4.0,
+        "url": "https://www.mtggoldfish.com/price/edge-of-eternities/186/gene-pollinator#paper"
+      },
+      {
+        "name": "Leatherhead, Swamp Stalker",
+        "set_code": "tmt",
+        "pct_of_decks": 14,
+        "avg_copies": 1.6,
+        "url": "https://www.mtggoldfish.com/price/teenage-mutant-ninja-turtles/117/leatherhead-swamp-stalker#paper"
+      },
+      {
+        "name": "Day of Black Sun",
+        "set_code": "tla",
+        "pct_of_decks": 14,
+        "avg_copies": 1.9,
+        "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender/94/day-of-black-sun#paper"
+      },
+      {
+        "name": "Sheltered by Ghosts",
+        "set_code": "dsk",
+        "pct_of_decks": 14,
+        "avg_copies": 2.3,
+        "url": "https://www.mtggoldfish.com/price/duskmourn-house-of-horror/30/sheltered-by-ghosts#paper"
+      },
+      {
+        "name": "Engineered Explosives <01a15a5a-e7f0-7ced-80fe-6a2b245e2d23>",
+        "set_code": "trk",
+        "pct_of_decks": 13,
+        "avg_copies": 1.7,
+        "url": "https://www.mtggoldfish.com/price/star-trek/264/engineered-explosives#paper"
+      },
+      {
+        "name": "Momo, Friendly Flier",
+        "set_code": "tla",
+        "pct_of_decks": 13,
+        "avg_copies": 4.0,
+        "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender/29/momo-friendly-flier#paper"
       },
       {
         "name": "Day of Judgment",
         "set_code": "fdn",
         "pct_of_decks": 13,
-        "avg_copies": 2.4,
+        "avg_copies": 2.6,
         "url": "https://www.mtggoldfish.com/price/foundations/140/day-of-judgment#paper"
-      },
-      {
-        "name": "No More Lies",
-        "set_code": "mkm",
-        "pct_of_decks": 13,
-        "avg_copies": 2.8,
-        "url": "https://www.mtggoldfish.com/price/ravnica-murders-at-karlov-manor/221/no-more-lies#paper"
-      },
-      {
-        "name": "Get Lost",
-        "set_code": "lci",
-        "pct_of_decks": 12,
-        "avg_copies": 2.7,
-        "url": "https://www.mtggoldfish.com/price/lost-caverns-of-ixalan/14/get-lost#paper"
-      },
-      {
-        "name": "Practiced Offense <019d5524-cd71-77cc-9bb8-9324fe64d239>",
-        "set_code": "sos",
-        "pct_of_decks": 12,
-        "avg_copies": 3.3,
-        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven/25/practiced-offense#paper"
-      },
-      {
-        "name": "Soul-Guide Lantern",
-        "set_code": "eoc",
-        "pct_of_decks": 12,
-        "avg_copies": 1.5,
-        "url": "https://www.mtggoldfish.com/price/edge-of-eternities-commander/143/soul-guide-lantern#paper"
       },
       {
         "name": "Voice of Victory",
@@ -241,13 +276,6 @@
         "url": "https://www.mtggoldfish.com/price/tarkir-dragonstorm/33/voice-of-victory#paper"
       },
       {
-        "name": "Earthbender Ascension",
-        "set_code": "tla",
-        "pct_of_decks": 12,
-        "avg_copies": 4.0,
-        "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender/175/earthbender-ascension#paper"
-      },
-      {
         "name": "Smaug the Magnificent <019de533-a159-7b69-a3ae-02f03296ee78>",
         "set_code": "hob",
         "pct_of_decks": 12,
@@ -255,107 +283,79 @@
         "url": "https://www.mtggoldfish.com/price/the-hobbit/110/smaug-the-magnificent#paper"
       },
       {
-        "name": "Icetill Explorer",
-        "set_code": "eoe",
+        "name": "Get Lost",
+        "set_code": "lci",
         "pct_of_decks": 12,
-        "avg_copies": 4.0,
-        "url": "https://www.mtggoldfish.com/price/edge-of-eternities/192/icetill-explorer#paper"
-      },
-      {
-        "name": "Gene Pollinator",
-        "set_code": "eoe",
-        "pct_of_decks": 12,
-        "avg_copies": 4.0,
-        "url": "https://www.mtggoldfish.com/price/edge-of-eternities/186/gene-pollinator#paper"
-      },
-      {
-        "name": "Mightform Harmonizer",
-        "set_code": "eoe",
-        "pct_of_decks": 12,
-        "avg_copies": 3.7,
-        "url": "https://www.mtggoldfish.com/price/edge-of-eternities/200/mightform-harmonizer#paper"
-      },
-      {
-        "name": "Mossborn Hydra",
-        "set_code": "fdn",
-        "pct_of_decks": 11,
-        "avg_copies": 3.9,
-        "url": "https://www.mtggoldfish.com/price/foundations/107/mossborn-hydra#paper"
-      },
-      {
-        "name": "Leatherhead, Swamp Stalker",
-        "set_code": "tmt",
-        "pct_of_decks": 11,
-        "avg_copies": 1.5,
-        "url": "https://www.mtggoldfish.com/price/teenage-mutant-ninja-turtles/117/leatherhead-swamp-stalker#paper"
-      },
-      {
-        "name": "Sapling Nursery",
-        "set_code": "ecl",
-        "pct_of_decks": 11,
-        "avg_copies": 3.7,
-        "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/192/sapling-nursery#paper"
-      },
-      {
-        "name": "Seasoned Cryomancer <01a0a173-1d89-7bac-8821-43548217b617>",
-        "set_code": "fra",
-        "pct_of_decks": 11,
-        "avg_copies": 3.1,
-        "url": "https://www.mtggoldfish.com/price/reality-fracture/38/seasoned-cryomancer#paper"
-      },
-      {
-        "name": "Sazh's Chocobo",
-        "set_code": "fin",
-        "pct_of_decks": 11,
-        "avg_copies": 4.0,
-        "url": "https://www.mtggoldfish.com/price/final-fantasy/200/sazhs-chocobo#paper"
-      },
-      {
-        "name": "Sheltered by Ghosts",
-        "set_code": "dsk",
-        "pct_of_decks": 11,
-        "avg_copies": 2.3,
-        "url": "https://www.mtggoldfish.com/price/duskmourn-house-of-horror/30/sheltered-by-ghosts#paper"
-      },
-      {
-        "name": "The Wondrous Wasp <019e9258-655a-787d-a33e-8b3f1c0d6f86>",
-        "set_code": "msh",
-        "pct_of_decks": 10,
-        "avg_copies": 1.8,
-        "url": "https://www.mtggoldfish.com/price/marvel-super-heroes/84/the-wondrous-wasp#paper"
-      },
-      {
-        "name": "Stock Up <019d409c-b382-7c98-b4e8-fd38a29e9b0a>",
-        "set_code": "soa",
-        "pct_of_decks": 10,
-        "avg_copies": 3.0,
-        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven-mystical-archive/24/stock-up-borderless-showcase#paper"
-      },
-      {
-        "name": "Momo, Friendly Flier <bundle> [TLA] (F)",
-        "set_code": null,
-        "pct_of_decks": 10,
-        "avg_copies": 4.0,
-        "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender/394/momo-friendly-flier-bundle-foil#paper"
-      },
-      {
-        "name": "Deceit",
-        "set_code": "ecl",
-        "pct_of_decks": 10,
-        "avg_copies": 3.8,
-        "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/212/deceit#paper"
+        "avg_copies": 2.8,
+        "url": "https://www.mtggoldfish.com/price/lost-caverns-of-ixalan/14/get-lost#paper"
       },
       {
         "name": "Sear",
         "set_code": "ecl",
-        "pct_of_decks": 10,
+        "pct_of_decks": 12,
         "avg_copies": 1.7,
         "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/154/sear#paper"
+      },
+      {
+        "name": "Nurturing Pixie",
+        "set_code": "otj",
+        "pct_of_decks": 11,
+        "avg_copies": 2.4,
+        "url": "https://www.mtggoldfish.com/price/outlaws-of-thunder-junction/20/nurturing-pixie#paper"
+      },
+      {
+        "name": "Starfield Shepherd",
+        "set_code": "eoe",
+        "pct_of_decks": 11,
+        "avg_copies": 3.9,
+        "url": "https://www.mtggoldfish.com/price/edge-of-eternities/37/starfield-shepherd#paper"
+      },
+      {
+        "name": "Stock Up <019d409c-b382-7c98-b4e8-fd38a29e9b0a>",
+        "set_code": "soa",
+        "pct_of_decks": 11,
+        "avg_copies": 3.0,
+        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven-mystical-archive/24/stock-up-borderless-showcase#paper"
+      },
+      {
+        "name": "Earthbender Ascension",
+        "set_code": "tla",
+        "pct_of_decks": 11,
+        "avg_copies": 4.0,
+        "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender/175/earthbender-ascension#paper"
+      },
+      {
+        "name": "Icetill Explorer",
+        "set_code": "eoe",
+        "pct_of_decks": 11,
+        "avg_copies": 4.0,
+        "url": "https://www.mtggoldfish.com/price/edge-of-eternities/192/icetill-explorer#paper"
+      },
+      {
+        "name": "Mightform Harmonizer",
+        "set_code": "eoe",
+        "pct_of_decks": 11,
+        "avg_copies": 3.7,
+        "url": "https://www.mtggoldfish.com/price/edge-of-eternities/200/mightform-harmonizer#paper"
+      },
+      {
+        "name": "Sage of the Skies <borderless>",
+        "set_code": "tdm",
+        "pct_of_decks": 11,
+        "avg_copies": 3.9,
+        "url": "https://www.mtggoldfish.com/price/tarkir-dragonstorm/328/sage-of-the-skies-borderless#paper"
+      },
+      {
+        "name": "Countersculpt <01a08200-a362-75f1-b0c7-34485e277209>",
+        "set_code": "fra",
+        "pct_of_decks": 11,
+        "avg_copies": 4.0,
+        "url": "https://www.mtggoldfish.com/price/reality-fracture/25/countersculpt#paper"
       }
     ]
   },
   "modern": {
-    "updated_at": "2026-11-29T14:38:11.384168+00:00",
+    "updated_at": "2026-11-30T17:32:29.885624+00:00",
     "entries": [
       {
         "name": "Consign to Memory",
@@ -367,7 +367,7 @@
       {
         "name": "Mystical Dispute",
         "set_code": "eld",
-        "pct_of_decks": 31,
+        "pct_of_decks": 32,
         "avg_copies": 2.6,
         "url": "https://www.mtggoldfish.com/price/throne-of-eldraine/58/mystical-dispute#paper"
       },
@@ -381,7 +381,7 @@
       {
         "name": "Grafdigger's Cage <planeswalker stamp>",
         "set_code": "m20",
-        "pct_of_decks": 28,
+        "pct_of_decks": 27,
         "avg_copies": 1.1,
         "url": "https://www.mtggoldfish.com/price/core-set-2020/227/grafdiggers-cage-planeswalker stamp#paper"
       },
@@ -393,18 +393,11 @@
         "url": "https://www.mtggoldfish.com/price/modern-horizons-3/212/vexing-bauble#paper"
       },
       {
-        "name": "Obsidian Charmaw <showcase>",
+        "name": "Obsidian Charmaw",
         "set_code": "mh2",
         "pct_of_decks": 27,
         "avg_copies": 2.6,
-        "url": "https://www.mtggoldfish.com/price/modern-horizons-2/353/obsidian-charmaw-showcase#paper"
-      },
-      {
-        "name": "Lightning Bolt <showcase>",
-        "set_code": "clb",
-        "pct_of_decks": 26,
-        "avg_copies": 3.5,
-        "url": "https://www.mtggoldfish.com/price/commander-legends-battle-for-baldurs-gate/401/lightning-bolt-showcase#paper"
+        "url": "https://www.mtggoldfish.com/price/modern-horizons-2/137/obsidian-charmaw#paper"
       },
       {
         "name": "Mishra's Bauble <retro>",
@@ -414,10 +407,17 @@
         "url": "https://www.mtggoldfish.com/price/the-brothers-war-retro-frame-artifacts/34/mishras-bauble-retro#paper"
       },
       {
+        "name": "Lightning Bolt <showcase>",
+        "set_code": "clb",
+        "pct_of_decks": 26,
+        "avg_copies": 3.5,
+        "url": "https://www.mtggoldfish.com/price/commander-legends-battle-for-baldurs-gate/401/lightning-bolt-showcase#paper"
+      },
+      {
         "name": "Dismember",
         "set_code": "nph",
         "pct_of_decks": 25,
-        "avg_copies": 2.6,
+        "avg_copies": 2.5,
         "url": "https://www.mtggoldfish.com/price/new-phyrexia/57/dismember#paper"
       },
       {
@@ -444,7 +444,7 @@
       {
         "name": "Prismatic Ending",
         "set_code": "mh2",
-        "pct_of_decks": 21,
+        "pct_of_decks": 22,
         "avg_copies": 2.4,
         "url": "https://www.mtggoldfish.com/price/modern-horizons-2/25/prismatic-ending#paper"
       },
@@ -487,7 +487,7 @@
         "name": "Solitude",
         "set_code": "mh2",
         "pct_of_decks": 18,
-        "avg_copies": 3.9,
+        "avg_copies": 4.0,
         "url": "https://www.mtggoldfish.com/price/modern-horizons-2/32/solitude#paper"
       },
       {
@@ -514,7 +514,7 @@
       {
         "name": "High Noon",
         "set_code": "otj",
-        "pct_of_decks": 16,
+        "pct_of_decks": 17,
         "avg_copies": 2.3,
         "url": "https://www.mtggoldfish.com/price/outlaws-of-thunder-junction/15/high-noon#paper"
       },
@@ -540,18 +540,25 @@
         "url": "https://www.mtggoldfish.com/price/modern-horizons-3/2/devourer-of-destiny#paper"
       },
       {
-        "name": "Haywire Mite <019d4a1a-98db-70f6-acb7-d07dc7db4bb2>",
-        "set_code": "soc",
+        "name": "Thought-Knot Seer",
+        "set_code": "ogw",
         "pct_of_decks": 16,
-        "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven-commander/349/haywire-mite#paper"
+        "avg_copies": 2.9,
+        "url": "https://www.mtggoldfish.com/price/oath-of-the-gatewatch/9/thought-knot-seer#paper"
       },
       {
         "name": "Pithing Needle",
         "set_code": "mid",
-        "pct_of_decks": 16,
+        "pct_of_decks": 15,
         "avg_copies": 1.3,
         "url": "https://www.mtggoldfish.com/price/innistrad-midnight-hunt/257/pithing-needle#paper"
+      },
+      {
+        "name": "Haywire Mite <019d4a1a-98db-70f6-acb7-d07dc7db4bb2>",
+        "set_code": "soc",
+        "pct_of_decks": 15,
+        "avg_copies": 1.0,
+        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven-commander/349/haywire-mite#paper"
       },
       {
         "name": "Engineered Explosives <01a15a5a-e7f0-7ced-80fe-6a2b245e2d23>",
@@ -559,13 +566,6 @@
         "pct_of_decks": 15,
         "avg_copies": 2.4,
         "url": "https://www.mtggoldfish.com/price/star-trek/264/engineered-explosives#paper"
-      },
-      {
-        "name": "Thought-Knot Seer",
-        "set_code": "ogw",
-        "pct_of_decks": 15,
-        "avg_copies": 2.9,
-        "url": "https://www.mtggoldfish.com/price/oath-of-the-gatewatch/9/thought-knot-seer#paper"
       },
       {
         "name": "Nature's Claim",
@@ -576,17 +576,10 @@
       },
       {
         "name": "Nihil Spellbomb",
-        "set_code": "a25",
+        "set_code": "som",
         "pct_of_decks": 15,
         "avg_copies": 1.7,
-        "url": "https://www.mtggoldfish.com/price/masters-25/226/nihil-spellbomb#paper"
-      },
-      {
-        "name": "Sowing Mycospawn",
-        "set_code": "mh3",
-        "pct_of_decks": 14,
-        "avg_copies": 3.7,
-        "url": "https://www.mtggoldfish.com/price/modern-horizons-3/170/sowing-mycospawn#paper"
+        "url": "https://www.mtggoldfish.com/price/scars-of-mirrodin/187/nihil-spellbomb#paper"
       },
       {
         "name": "Surgical Extraction <showcase>",
@@ -603,6 +596,13 @@
         "url": "https://www.mtggoldfish.com/price/edge-of-eternities-commander/143/soul-guide-lantern#paper"
       },
       {
+        "name": "Sowing Mycospawn",
+        "set_code": "mh3",
+        "pct_of_decks": 14,
+        "avg_copies": 3.7,
+        "url": "https://www.mtggoldfish.com/price/modern-horizons-3/170/sowing-mycospawn#paper"
+      },
+      {
         "name": "Unholy Heat",
         "set_code": "mh2",
         "pct_of_decks": 14,
@@ -612,9 +612,16 @@
       {
         "name": "Endurance",
         "set_code": "ecc",
-        "pct_of_decks": 14,
+        "pct_of_decks": 13,
         "avg_copies": 2.3,
         "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed-commander/51/endurance#paper"
+      },
+      {
+        "name": "Quantum Riddler [EOE] (F)",
+        "set_code": null,
+        "pct_of_decks": 13,
+        "avg_copies": 3.6,
+        "url": "https://www.mtggoldfish.com/price/edge-of-eternities/72/quantum-riddler-foil#paper"
       },
       {
         "name": "Ragavan, Nimble Pilferer",
@@ -629,13 +636,6 @@
         "pct_of_decks": 13,
         "avg_copies": 1.8,
         "url": "https://www.mtggoldfish.com/price/marvel-bonus-sheet/77/force-of-vigor-borderless-full-art#paper"
-      },
-      {
-        "name": "Quantum Riddler [EOE] (F)",
-        "set_code": null,
-        "pct_of_decks": 13,
-        "avg_copies": 3.6,
-        "url": "https://www.mtggoldfish.com/price/edge-of-eternities/72/quantum-riddler-foil#paper"
       },
       {
         "name": "Emrakul, the Promised End <retro>",
@@ -666,13 +666,6 @@
         "url": "https://www.mtggoldfish.com/price/dominaria-remastered/102/street-wraith#paper"
       },
       {
-        "name": "Sanctifier en-Vec",
-        "set_code": "mh2",
-        "pct_of_decks": 12,
-        "avg_copies": 2.2,
-        "url": "https://www.mtggoldfish.com/price/modern-horizons-2/27/sanctifier-en-vec#paper"
-      },
-      {
         "name": "Sire of Seven Deaths",
         "set_code": "fdn",
         "pct_of_decks": 12,
@@ -687,6 +680,13 @@
         "url": "https://www.mtggoldfish.com/price/dominaria-remastered/219/damping-sphere#paper"
       },
       {
+        "name": "Sanctifier en-Vec",
+        "set_code": "mh2",
+        "pct_of_decks": 12,
+        "avg_copies": 2.2,
+        "url": "https://www.mtggoldfish.com/price/modern-horizons-2/27/sanctifier-en-vec#paper"
+      },
+      {
         "name": "Wear // Tear",
         "set_code": "dgm",
         "pct_of_decks": 12,
@@ -694,51 +694,44 @@
         "url": "https://www.mtggoldfish.com/price/dragons-maze/135/wear-tear#paper"
       },
       {
+        "name": "Springleaf Drum",
+        "set_code": "ecl",
+        "pct_of_decks": 12,
+        "avg_copies": 1.1,
+        "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/260/springleaf-drum#paper"
+      },
+      {
         "name": "Ancient Stirrings",
         "set_code": "2xm",
         "pct_of_decks": 12,
         "avg_copies": 3.9,
         "url": "https://www.mtggoldfish.com/price/double-masters/151/ancient-stirrings#paper"
-      },
-      {
-        "name": "Springleaf Drum",
-        "set_code": "ecl",
-        "pct_of_decks": 12,
-        "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/260/springleaf-drum#paper"
       }
     ]
   },
   "pioneer": {
-    "updated_at": "2026-11-29T14:38:11.384168+00:00",
+    "updated_at": "2026-11-30T17:32:29.885624+00:00",
     "entries": [
       {
         "name": "Thoughtseize <showcase>",
         "set_code": "otp",
-        "pct_of_decks": 34,
+        "pct_of_decks": 33,
         "avg_copies": 4.0,
         "url": "https://www.mtggoldfish.com/price/breaking-news/20/thoughtseize-showcase#paper"
       },
       {
         "name": "Fatal Push <foil etched>",
         "set_code": "acr",
-        "pct_of_decks": 31,
+        "pct_of_decks": 30,
         "avg_copies": 3.8,
         "url": "https://www.mtggoldfish.com/price/assassins-creed/204/fatal-push-foil etched#paper"
       },
       {
         "name": "Badgermole Cub",
         "set_code": "tla",
-        "pct_of_decks": 30,
+        "pct_of_decks": 29,
         "avg_copies": 3.9,
         "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender/167/badgermole-cub#paper"
-      },
-      {
-        "name": "Duress",
-        "set_code": "m14",
-        "pct_of_decks": 26,
-        "avg_copies": 3.1,
-        "url": "https://www.mtggoldfish.com/price/magic-2014-core-set/97/duress#paper"
       },
       {
         "name": "Mystical Dispute",
@@ -746,6 +739,13 @@
         "pct_of_decks": 26,
         "avg_copies": 2.2,
         "url": "https://www.mtggoldfish.com/price/throne-of-eldraine/58/mystical-dispute#paper"
+      },
+      {
+        "name": "Duress",
+        "set_code": "dmr",
+        "pct_of_decks": 26,
+        "avg_copies": 3.1,
+        "url": "https://www.mtggoldfish.com/price/dominaria-remastered/81/duress#paper"
       },
       {
         "name": "Bitter Triumph <01a1793f-7454-7dd3-b6da-226e26d32f86>",
@@ -758,7 +758,7 @@
         "name": "Abrupt Decay <showcase>",
         "set_code": "otp",
         "pct_of_decks": 23,
-        "avg_copies": 2.7,
+        "avg_copies": 2.8,
         "url": "https://www.mtggoldfish.com/price/breaking-news/34/abrupt-decay-showcase#paper"
       },
       {
@@ -783,6 +783,13 @@
         "url": "https://www.mtggoldfish.com/price/dominaria-united/107/sheoldred-the-apocalypse#paper"
       },
       {
+        "name": "Strategic Betrayal",
+        "set_code": "tdm",
+        "pct_of_decks": 20,
+        "avg_copies": 3.2,
+        "url": "https://www.mtggoldfish.com/price/tarkir-dragonstorm/94/strategic-betrayal#paper"
+      },
+      {
         "name": "Professor Dellian Fel <019d44f1-46bd-7279-984e-0d3cba0ddfd4>",
         "set_code": "sos",
         "pct_of_decks": 20,
@@ -797,13 +804,6 @@
         "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven-commander/302/culling-ritual#paper"
       },
       {
-        "name": "Strategic Betrayal",
-        "set_code": "tdm",
-        "pct_of_decks": 20,
-        "avg_copies": 3.2,
-        "url": "https://www.mtggoldfish.com/price/tarkir-dragonstorm/94/strategic-betrayal#paper"
-      },
-      {
         "name": "Unholy Annex // Ritual Chamber",
         "set_code": "dsk",
         "pct_of_decks": 18,
@@ -811,18 +811,18 @@
         "url": "https://www.mtggoldfish.com/price/duskmourn-house-of-horror/118/unholy-annex-ritual-chamber#paper"
       },
       {
-        "name": "Graveyard Trespasser",
-        "set_code": "mid",
-        "pct_of_decks": 17,
-        "avg_copies": 3.7,
-        "url": "https://www.mtggoldfish.com/price/innistrad-midnight-hunt/104/graveyard-trespasser#paper"
-      },
-      {
         "name": "Firebending Lesson",
         "set_code": "tla",
-        "pct_of_decks": 17,
+        "pct_of_decks": 18,
         "avg_copies": 2.1,
         "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender/138/firebending-lesson#paper"
+      },
+      {
+        "name": "Iroh's Demonstration",
+        "set_code": "tla",
+        "pct_of_decks": 17,
+        "avg_copies": 1.2,
+        "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender/141/irohs-demonstration#paper"
       },
       {
         "name": "Boomerang Basics",
@@ -832,11 +832,11 @@
         "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender/46/boomerang-basics#paper"
       },
       {
-        "name": "Iroh's Demonstration",
-        "set_code": "tla",
+        "name": "Graveyard Trespasser",
+        "set_code": "mid",
         "pct_of_decks": 16,
-        "avg_copies": 1.2,
-        "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender/141/irohs-demonstration#paper"
+        "avg_copies": 3.7,
+        "url": "https://www.mtggoldfish.com/price/innistrad-midnight-hunt/104/graveyard-trespasser#paper"
       },
       {
         "name": "Spell Pierce",
@@ -848,9 +848,16 @@
       {
         "name": "Extinction Event",
         "set_code": "iko",
-        "pct_of_decks": 15,
-        "avg_copies": 2.5,
+        "pct_of_decks": 16,
+        "avg_copies": 2.4,
         "url": "https://www.mtggoldfish.com/price/ikoria-lair-of-behemoths/88/extinction-event#paper"
+      },
+      {
+        "name": "It'll Quench Ya!",
+        "set_code": "tla",
+        "pct_of_decks": 16,
+        "avg_copies": 2.0,
+        "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender/58/itll-quench-ya#paper"
       },
       {
         "name": "Sleight of Hand",
@@ -858,20 +865,6 @@
         "pct_of_decks": 15,
         "avg_copies": 4.0,
         "url": "https://www.mtggoldfish.com/price/wilds-of-eldraine/67/sleight-of-hand#paper"
-      },
-      {
-        "name": "Go Blank",
-        "set_code": "plist",
-        "pct_of_decks": 15,
-        "avg_copies": 1.8,
-        "url": "https://www.mtggoldfish.com/price/the-list/72/go-blank#paper"
-      },
-      {
-        "name": "It'll Quench Ya!",
-        "set_code": "tla",
-        "pct_of_decks": 15,
-        "avg_copies": 2.0,
-        "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender/58/itll-quench-ya#paper"
       },
       {
         "name": "Invoke Despair <bundle> [NEO] (F)",
@@ -883,9 +876,16 @@
       {
         "name": "Fiery Impulse",
         "set_code": "plist",
-        "pct_of_decks": 15,
+        "pct_of_decks": 14,
         "avg_copies": 3.7,
         "url": "https://www.mtggoldfish.com/price/the-list/145/fiery-impulse#paper"
+      },
+      {
+        "name": "Go Blank",
+        "set_code": "plist",
+        "pct_of_decks": 14,
+        "avg_copies": 1.7,
+        "url": "https://www.mtggoldfish.com/price/the-list/72/go-blank#paper"
       },
       {
         "name": "Origin of Metalbending",
@@ -902,18 +902,18 @@
         "url": "https://www.mtggoldfish.com/price/commander-2014/204/llanowar-elves#paper"
       },
       {
-        "name": "Elvish Mystic",
-        "set_code": "m15",
-        "pct_of_decks": 13,
-        "avg_copies": 4.0,
-        "url": "https://www.mtggoldfish.com/price/magic-2015-core-set/173/elvish-mystic#paper"
-      },
-      {
         "name": "Soul-Guide Lantern",
         "set_code": "eoc",
         "pct_of_decks": 13,
         "avg_copies": 2.2,
         "url": "https://www.mtggoldfish.com/price/edge-of-eternities-commander/143/soul-guide-lantern#paper"
+      },
+      {
+        "name": "Elvish Mystic",
+        "set_code": "m15",
+        "pct_of_decks": 13,
+        "avg_copies": 4.0,
+        "url": "https://www.mtggoldfish.com/price/magic-2015-core-set/173/elvish-mystic#paper"
       },
       {
         "name": "Stormchaser's Talent",
@@ -923,17 +923,17 @@
         "url": "https://www.mtggoldfish.com/price/bloomburrow/75/stormchasers-talent#paper"
       },
       {
-        "name": "Redcap Melee",
-        "set_code": "eld",
+        "name": "Consider",
+        "set_code": "tle",
         "pct_of_decks": 12,
-        "avg_copies": 1.8,
-        "url": "https://www.mtggoldfish.com/price/throne-of-eldraine/135/redcap-melee#paper"
+        "avg_copies": 4.0,
+        "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender-eternal/157/consider#paper"
       },
       {
         "name": "Seam Rip",
         "set_code": "eoe",
         "pct_of_decks": 12,
-        "avg_copies": 2.6,
+        "avg_copies": 2.5,
         "url": "https://www.mtggoldfish.com/price/edge-of-eternities/34/seam-rip#paper"
       },
       {
@@ -944,18 +944,32 @@
         "url": "https://www.mtggoldfish.com/price/reality-fracture/43/the-theorist-jace-beleren#paper"
       },
       {
-        "name": "Monastery Swiftspear",
-        "set_code": "bro",
-        "pct_of_decks": 11,
-        "avg_copies": 4.0,
-        "url": "https://www.mtggoldfish.com/price/the-brothers-war/144/monastery-swiftspear#paper"
+        "name": "Improvisation Capstone <019d4526-c097-7b25-a27f-28c3daa366a6> [SOS] (F)",
+        "set_code": null,
+        "pct_of_decks": 12,
+        "avg_copies": 1.0,
+        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven/120/improvisation-capstone-foil#paper"
       },
       {
-        "name": "Consider",
-        "set_code": "tle",
+        "name": "Clarion Conqueror",
+        "set_code": "tdm",
+        "pct_of_decks": 12,
+        "avg_copies": 2.9,
+        "url": "https://www.mtggoldfish.com/price/tarkir-dragonstorm/5/clarion-conqueror#paper"
+      },
+      {
+        "name": "Abrade",
+        "set_code": "2xm",
+        "pct_of_decks": 12,
+        "avg_copies": 1.4,
+        "url": "https://www.mtggoldfish.com/price/double-masters/114/abrade#paper"
+      },
+      {
+        "name": "Redcap Melee",
+        "set_code": "eld",
         "pct_of_decks": 11,
-        "avg_copies": 4.0,
-        "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender-eternal/157/consider#paper"
+        "avg_copies": 1.8,
+        "url": "https://www.mtggoldfish.com/price/throne-of-eldraine/135/redcap-melee#paper"
       },
       {
         "name": "Skyclave Apparition",
@@ -965,11 +979,11 @@
         "url": "https://www.mtggoldfish.com/price/bloomburrow-commander/154/skyclave-apparition#paper"
       },
       {
-        "name": "Abrade",
-        "set_code": "2xm",
+        "name": "Monastery Swiftspear",
+        "set_code": "bro",
         "pct_of_decks": 11,
-        "avg_copies": 1.4,
-        "url": "https://www.mtggoldfish.com/price/double-masters/114/abrade#paper"
+        "avg_copies": 4.0,
+        "url": "https://www.mtggoldfish.com/price/the-brothers-war/144/monastery-swiftspear#paper"
       },
       {
         "name": "Monstrous Rage <019d6911-873e-741a-962f-c71b58f94970>",
@@ -979,39 +993,18 @@
         "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven-mystical-archive/45/monstrous-rage-borderless-showcase#paper"
       },
       {
-        "name": "March of Otherworldly Light",
-        "set_code": "neo",
-        "pct_of_decks": 11,
-        "avg_copies": 2.1,
-        "url": "https://www.mtggoldfish.com/price/kamigawa-neon-dynasty/28/march-of-otherworldly-light#paper"
-      },
-      {
-        "name": "Clarion Conqueror",
-        "set_code": "tdm",
-        "pct_of_decks": 11,
-        "avg_copies": 3.0,
-        "url": "https://www.mtggoldfish.com/price/tarkir-dragonstorm/5/clarion-conqueror#paper"
-      },
-      {
-        "name": "Improvisation Capstone <019d44f6-bb22-79c8-ac4e-066ef2e1b1d5>",
-        "set_code": "sos",
-        "pct_of_decks": 10,
-        "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven/120/improvisation-capstone#paper"
-      },
-      {
         "name": "Academic Dispute",
         "set_code": "stx",
-        "pct_of_decks": 10,
+        "pct_of_decks": 11,
         "avg_copies": 4.0,
         "url": "https://www.mtggoldfish.com/price/strixhaven-school-of-mages/91/academic-dispute#paper"
       },
       {
-        "name": "Rest in Peace <extended>",
-        "set_code": "acr",
+        "name": "March of Otherworldly Light",
+        "set_code": "neo",
         "pct_of_decks": 10,
-        "avg_copies": 2.0,
-        "url": "https://www.mtggoldfish.com/price/assassins-creed/156/rest-in-peace-extended#paper"
+        "avg_copies": 2.1,
+        "url": "https://www.mtggoldfish.com/price/kamigawa-neon-dynasty/28/march-of-otherworldly-light#paper"
       },
       {
         "name": "Octopus Form",
@@ -1024,15 +1017,29 @@
         "name": "Professor of Symbology",
         "set_code": "stx",
         "pct_of_decks": 10,
-        "avg_copies": 3.6,
+        "avg_copies": 3.5,
         "url": "https://www.mtggoldfish.com/price/strixhaven-school-of-mages/24/professor-of-symbology#paper"
       },
       {
         "name": "Ashiok, Dream Render",
         "set_code": "war",
-        "pct_of_decks": 9,
+        "pct_of_decks": 10,
         "avg_copies": 1.7,
         "url": "https://www.mtggoldfish.com/price/war-of-the-spark/228/ashiok-dream-render#paper"
+      },
+      {
+        "name": "Spell Snare",
+        "set_code": "ecl",
+        "pct_of_decks": 9,
+        "avg_copies": 1.9,
+        "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/71/spell-snare#paper"
+      },
+      {
+        "name": "Rest in Peace <extended>",
+        "set_code": "acr",
+        "pct_of_decks": 9,
+        "avg_copies": 2.0,
+        "url": "https://www.mtggoldfish.com/price/assassins-creed/156/rest-in-peace-extended#paper"
       },
       {
         "name": "Aven Interrupter",
@@ -1052,160 +1059,139 @@
         "name": "Screaming Nemesis",
         "set_code": "dsk",
         "pct_of_decks": 9,
-        "avg_copies": 2.6,
+        "avg_copies": 2.7,
         "url": "https://www.mtggoldfish.com/price/duskmourn-house-of-horror/157/screaming-nemesis#paper"
-      },
-      {
-        "name": "Pompous Battlemage <01a08238-1d8e-7a4a-bb2d-10027a4fd120>",
-        "set_code": "fra",
-        "pct_of_decks": 9,
-        "avg_copies": 3.7,
-        "url": "https://www.mtggoldfish.com/price/reality-fracture/90/pompous-battlemage#paper"
       }
     ]
   },
   "legacy": {
-    "updated_at": "2026-11-29T14:38:11.384168+00:00",
+    "updated_at": "2026-11-30T17:32:29.885624+00:00",
     "entries": [
       {
-        "name": "Force of Will <borderless>",
-        "set_code": "dmr",
-        "pct_of_decks": 53,
+        "name": "Force of Will",
+        "set_code": "2xm",
+        "pct_of_decks": 50,
         "avg_copies": 4.0,
-        "url": "https://www.mtggoldfish.com/price/dominaria-remastered/418/force-of-will-borderless#paper"
+        "url": "https://www.mtggoldfish.com/price/double-masters/51/force-of-will#paper"
       },
       {
         "name": "Brainstorm <01a188ae-d240-7c9c-8e1c-d05ead106b68>",
         "set_code": "trc",
-        "pct_of_decks": 49,
+        "pct_of_decks": 47,
         "avg_copies": 4.0,
         "url": "https://www.mtggoldfish.com/price/star-trek-commander/434/brainstorm-reprinted cards#paper"
       },
       {
-        "name": "Consign to Memory",
-        "set_code": "mh3",
-        "pct_of_decks": 48,
-        "avg_copies": 2.3,
-        "url": "https://www.mtggoldfish.com/price/modern-horizons-3/54/consign-to-memory#paper"
-      },
-      {
         "name": "Ponder <01a188ae-d5e0-7103-9741-5363dd368962>",
         "set_code": "trc",
-        "pct_of_decks": 47,
+        "pct_of_decks": 45,
         "avg_copies": 3.7,
         "url": "https://www.mtggoldfish.com/price/star-trek-commander/440/ponder-reprinted cards#paper"
       },
       {
+        "name": "Consign to Memory",
+        "set_code": "mh3",
+        "pct_of_decks": 44,
+        "avg_copies": 2.3,
+        "url": "https://www.mtggoldfish.com/price/modern-horizons-3/54/consign-to-memory#paper"
+      },
+      {
         "name": "Force of Negation <borderless>",
         "set_code": "tle",
-        "pct_of_decks": 45,
+        "pct_of_decks": 42,
         "avg_copies": 2.0,
         "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender-eternal/13/force-of-negation-borderless-full-art#paper"
       },
       {
         "name": "Lotus Petal",
         "set_code": "te",
-        "pct_of_decks": 38,
-        "avg_copies": 3.7,
+        "pct_of_decks": 40,
+        "avg_copies": 3.8,
         "url": "https://www.mtggoldfish.com/price/tempest/lotus-petal#paper"
       },
       {
         "name": "Thoughtseize <showcase>",
         "set_code": "otp",
-        "pct_of_decks": 33,
+        "pct_of_decks": 35,
         "avg_copies": 3.2,
         "url": "https://www.mtggoldfish.com/price/breaking-news/20/thoughtseize-showcase#paper"
       },
       {
         "name": "Disruptor Flute",
         "set_code": "mh3",
-        "pct_of_decks": 33,
-        "avg_copies": 2.2,
+        "pct_of_decks": 30,
+        "avg_copies": 2.4,
         "url": "https://www.mtggoldfish.com/price/modern-horizons-3/209/disruptor-flute#paper"
-      },
-      {
-        "name": "Swords to Plowshares <01a0ab04-1354-7375-9c38-7af6667ff0c9>",
-        "set_code": "frc",
-        "pct_of_decks": 29,
-        "avg_copies": 3.9,
-        "url": "https://www.mtggoldfish.com/price/reality-fracture-commander/37/swords-to-plowshares#paper"
-      },
-      {
-        "name": "Daze",
-        "set_code": "mb1",
-        "pct_of_decks": 26,
-        "avg_copies": 3.1,
-        "url": "https://www.mtggoldfish.com/price/mystery-booster/342/daze#paper"
       },
       {
         "name": "Leyline of the Void",
         "set_code": "dsk",
-        "pct_of_decks": 25,
+        "pct_of_decks": 28,
         "avg_copies": 3.7,
         "url": "https://www.mtggoldfish.com/price/duskmourn-house-of-horror/106/leyline-of-the-void#paper"
       },
       {
+        "name": "Swords to Plowshares",
+        "set_code": "drc",
+        "pct_of_decks": 27,
+        "avg_copies": 3.9,
+        "url": "https://www.mtggoldfish.com/price/aetherdrift-commander/37/swords-to-plowshares#paper"
+      },
+      {
+        "name": "Daze",
+        "set_code": "mb1",
+        "pct_of_decks": 27,
+        "avg_copies": 3.2,
+        "url": "https://www.mtggoldfish.com/price/mystery-booster/342/daze#paper"
+      },
+      {
         "name": "Pyroblast",
         "set_code": "ice",
-        "pct_of_decks": 24,
-        "avg_copies": 2.1,
-        "url": "https://www.mtggoldfish.com/price/ice-age/pyroblast#paper"
-      },
-      {
-        "name": "Hydroblast",
-        "set_code": "ice",
         "pct_of_decks": 21,
-        "avg_copies": 1.5,
-        "url": "https://www.mtggoldfish.com/price/ice-age/hydroblast#paper"
-      },
-      {
-        "name": "Tamiyo, Inquisitive Student",
-        "set_code": "mh3",
-        "pct_of_decks": 20,
-        "avg_copies": 3.6,
-        "url": "https://www.mtggoldfish.com/price/modern-horizons-3/242/tamiyo-inquisitive-student#paper"
-      },
-      {
-        "name": "Surgical Extraction <showcase>",
-        "set_code": "otp",
-        "pct_of_decks": 20,
-        "avg_copies": 1.5,
-        "url": "https://www.mtggoldfish.com/price/breaking-news/19/surgical-extraction-showcase#paper"
+        "avg_copies": 2.0,
+        "url": "https://www.mtggoldfish.com/price/ice-age/pyroblast#paper"
       },
       {
         "name": "Orcish Bowmasters",
         "set_code": "ltr",
-        "pct_of_decks": 20,
+        "pct_of_decks": 21,
         "avg_copies": 3.0,
         "url": "https://www.mtggoldfish.com/price/the-lord-of-the-rings-tales-of-middle-earth/103/orcish-bowmasters#paper"
       },
       {
         "name": "Fatal Push <foil etched>",
         "set_code": "acr",
-        "pct_of_decks": 18,
-        "avg_copies": 3.2,
+        "pct_of_decks": 19,
+        "avg_copies": 3.3,
         "url": "https://www.mtggoldfish.com/price/assassins-creed/204/fatal-push-foil etched#paper"
       },
       {
-        "name": "Wrath of the Skies",
-        "set_code": "mh3",
-        "pct_of_decks": 18,
-        "avg_copies": 2.5,
-        "url": "https://www.mtggoldfish.com/price/modern-horizons-3/49/wrath-of-the-skies#paper"
+        "name": "Hydroblast",
+        "set_code": "ice",
+        "pct_of_decks": 19,
+        "avg_copies": 1.5,
+        "url": "https://www.mtggoldfish.com/price/ice-age/hydroblast#paper"
       },
       {
-        "name": "Murktide Regent <showcase>",
-        "set_code": "mh2",
-        "pct_of_decks": 17,
-        "avg_copies": 2.2,
-        "url": "https://www.mtggoldfish.com/price/modern-horizons-2/337/murktide-regent-showcase#paper"
+        "name": "Surgical Extraction <showcase>",
+        "set_code": "otp",
+        "pct_of_decks": 18,
+        "avg_copies": 1.5,
+        "url": "https://www.mtggoldfish.com/price/breaking-news/19/surgical-extraction-showcase#paper"
       },
       {
         "name": "Atraxa, Grand Unifier",
         "set_code": "one",
-        "pct_of_decks": 17,
+        "pct_of_decks": 18,
         "avg_copies": 3.3,
         "url": "https://www.mtggoldfish.com/price/phyrexiaall-will-be-one/196/atraxa-grand-unifier#paper"
+      },
+      {
+        "name": "Tamiyo, Inquisitive Student",
+        "set_code": "mh3",
+        "pct_of_decks": 17,
+        "avg_copies": 3.6,
+        "url": "https://www.mtggoldfish.com/price/modern-horizons-3/242/tamiyo-inquisitive-student#paper"
       },
       {
         "name": "Pithing Needle",
@@ -1215,18 +1201,11 @@
         "url": "https://www.mtggoldfish.com/price/innistrad-midnight-hunt/257/pithing-needle#paper"
       },
       {
-        "name": "Damping Sphere",
-        "set_code": "dmr",
+        "name": "Hexing Squelcher",
+        "set_code": "ecl",
         "pct_of_decks": 17,
-        "avg_copies": 1.5,
-        "url": "https://www.mtggoldfish.com/price/dominaria-remastered/219/damping-sphere#paper"
-      },
-      {
-        "name": "Containment Priest",
-        "set_code": "m21",
-        "pct_of_decks": 17,
-        "avg_copies": 1.8,
-        "url": "https://www.mtggoldfish.com/price/core-set-2021/13/containment-priest#paper"
+        "avg_copies": 2.6,
+        "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/145/hexing-squelcher#paper"
       },
       {
         "name": "Dismember",
@@ -1236,88 +1215,109 @@
         "url": "https://www.mtggoldfish.com/price/new-phyrexia/57/dismember#paper"
       },
       {
-        "name": "Hexing Squelcher",
-        "set_code": "ecl",
-        "pct_of_decks": 15,
-        "avg_copies": 2.6,
-        "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/145/hexing-squelcher#paper"
-      },
-      {
-        "name": "Prismatic Ending",
-        "set_code": "mh2",
-        "pct_of_decks": 15,
+        "name": "Containment Priest",
+        "set_code": "m21",
+        "pct_of_decks": 16,
         "avg_copies": 1.8,
-        "url": "https://www.mtggoldfish.com/price/modern-horizons-2/25/prismatic-ending#paper"
-      },
-      {
-        "name": "Flow State <019d6394-b0e1-70a8-9334-218ee0c030d7>",
-        "set_code": "sos",
-        "pct_of_decks": 15,
-        "avg_copies": 2.9,
-        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven/49/flow-state#paper"
-      },
-      {
-        "name": "Stock Up <019d409c-b382-7c98-b4e8-fd38a29e9b0a>",
-        "set_code": "soa",
-        "pct_of_decks": 14,
-        "avg_copies": 3.9,
-        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven-mystical-archive/24/stock-up-borderless-showcase#paper"
+        "url": "https://www.mtggoldfish.com/price/core-set-2021/13/containment-priest#paper"
       },
       {
         "name": "Show and Tell <019e8978-843e-7a2e-abe0-cb033ea59429>",
         "set_code": "mar",
-        "pct_of_decks": 14,
+        "pct_of_decks": 15,
         "avg_copies": 4.0,
         "url": "https://www.mtggoldfish.com/price/marvel-bonus-sheet/60/show-and-tell-borderless-full-art#paper"
       },
       {
-        "name": "Null Rod",
-        "set_code": "wl",
-        "pct_of_decks": 14,
-        "avg_copies": 1.4,
-        "url": "https://www.mtggoldfish.com/price/weatherlight/null-rod#paper"
-      },
-      {
-        "name": "Mishra's Bauble <retro>",
-        "set_code": "brr",
-        "pct_of_decks": 14,
-        "avg_copies": 3.9,
-        "url": "https://www.mtggoldfish.com/price/the-brothers-war-retro-frame-artifacts/34/mishras-bauble-retro#paper"
+        "name": "Wrath of the Skies",
+        "set_code": "mh3",
+        "pct_of_decks": 15,
+        "avg_copies": 2.5,
+        "url": "https://www.mtggoldfish.com/price/modern-horizons-3/49/wrath-of-the-skies#paper"
       },
       {
         "name": "Brazen Borrower <019d4a19-f767-7231-8932-36581084f3d5>",
         "set_code": "soc",
-        "pct_of_decks": 13,
-        "avg_copies": 1.6,
+        "pct_of_decks": 15,
+        "avg_copies": 1.7,
         "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven-commander/190/brazen-borrower#paper"
       },
       {
         "name": "Dark Ritual",
         "set_code": "3ed",
-        "pct_of_decks": 13,
+        "pct_of_decks": 15,
         "avg_copies": 4.0,
         "url": "https://www.mtggoldfish.com/price/revised-edition/dark-ritual#paper"
       },
       {
         "name": "Dauthi Voidwalker",
         "set_code": "plist",
-        "pct_of_decks": 13,
-        "avg_copies": 2.6,
+        "pct_of_decks": 15,
+        "avg_copies": 2.5,
         "url": "https://www.mtggoldfish.com/price/the-list/281/dauthi-voidwalker#paper"
       },
       {
-        "name": "Phelia, Exuberant Shepherd",
-        "set_code": "mh3",
-        "pct_of_decks": 13,
-        "avg_copies": 3.3,
-        "url": "https://www.mtggoldfish.com/price/modern-horizons-3/40/phelia-exuberant-shepherd#paper"
+        "name": "Prismatic Ending",
+        "set_code": "mh2",
+        "pct_of_decks": 14,
+        "avg_copies": 1.8,
+        "url": "https://www.mtggoldfish.com/price/modern-horizons-2/25/prismatic-ending#paper"
       },
       {
         "name": "Flusterstorm <buy-a-box>",
         "set_code": "mh3",
-        "pct_of_decks": 13,
-        "avg_copies": 1.7,
+        "pct_of_decks": 14,
+        "avg_copies": 1.9,
         "url": "https://www.mtggoldfish.com/price/modern-horizons-3/496/flusterstorm-buy-a-box#paper"
+      },
+      {
+        "name": "Flow State <019d6394-b0e1-70a8-9334-218ee0c030d7>",
+        "set_code": "sos",
+        "pct_of_decks": 14,
+        "avg_copies": 2.8,
+        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven/49/flow-state#paper"
+      },
+      {
+        "name": "Murktide Regent <showcase>",
+        "set_code": "mh2",
+        "pct_of_decks": 14,
+        "avg_copies": 2.2,
+        "url": "https://www.mtggoldfish.com/price/modern-horizons-2/337/murktide-regent-showcase#paper"
+      },
+      {
+        "name": "Damping Sphere",
+        "set_code": "dmr",
+        "pct_of_decks": 14,
+        "avg_copies": 1.5,
+        "url": "https://www.mtggoldfish.com/price/dominaria-remastered/219/damping-sphere#paper"
+      },
+      {
+        "name": "Stock Up <019d409c-b382-7c98-b4e8-fd38a29e9b0a>",
+        "set_code": "soa",
+        "pct_of_decks": 13,
+        "avg_copies": 3.9,
+        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven-mystical-archive/24/stock-up-borderless-showcase#paper"
+      },
+      {
+        "name": "Cabal Therapy",
+        "set_code": "mb1",
+        "pct_of_decks": 13,
+        "avg_copies": 2.6,
+        "url": "https://www.mtggoldfish.com/price/mystery-booster/587/cabal-therapy#paper"
+      },
+      {
+        "name": "Kaito, Bane of Nightmares",
+        "set_code": "dsk",
+        "pct_of_decks": 12,
+        "avg_copies": 2.0,
+        "url": "https://www.mtggoldfish.com/price/duskmourn-house-of-horror/220/kaito-bane-of-nightmares#paper"
+      },
+      {
+        "name": "Null Rod",
+        "set_code": "wl",
+        "pct_of_decks": 12,
+        "avg_copies": 1.5,
+        "url": "https://www.mtggoldfish.com/price/weatherlight/null-rod#paper"
       },
       {
         "name": "Kozilek's Command",
@@ -1327,18 +1327,11 @@
         "url": "https://www.mtggoldfish.com/price/modern-horizons-3/11/kozileks-command#paper"
       },
       {
-        "name": "Barrowgoyf",
-        "set_code": "m3c",
+        "name": "Mishra's Bauble <retro>",
+        "set_code": "brr",
         "pct_of_decks": 12,
-        "avg_copies": 2.6,
-        "url": "https://www.mtggoldfish.com/price/modern-horizons-3-commander/102/barrowgoyf#paper"
-      },
-      {
-        "name": "Carpet of Flowers",
-        "set_code": "who",
-        "pct_of_decks": 12,
-        "avg_copies": 2.6,
-        "url": "https://www.mtggoldfish.com/price/doctor-who/229/carpet-of-flowers#paper"
+        "avg_copies": 3.9,
+        "url": "https://www.mtggoldfish.com/price/the-brothers-war-retro-frame-artifacts/34/mishras-bauble-retro#paper"
       },
       {
         "name": "Tormod's Crypt",
@@ -1348,31 +1341,52 @@
         "url": "https://www.mtggoldfish.com/price/core-set-2021/241/tormods-crypt#paper"
       },
       {
-        "name": "Quantum Riddler [EOE] (F)",
-        "set_code": null,
-        "pct_of_decks": 12,
-        "avg_copies": 3.7,
-        "url": "https://www.mtggoldfish.com/price/edge-of-eternities/72/quantum-riddler-foil#paper"
-      },
-      {
         "name": "Force of Vigor <borderless>",
         "set_code": "mar",
-        "pct_of_decks": 11,
+        "pct_of_decks": 12,
         "avg_copies": 2.3,
         "url": "https://www.mtggoldfish.com/price/marvel-bonus-sheet/77/force-of-vigor-borderless-full-art#paper"
       },
       {
-        "name": "Kaito, Bane of Nightmares",
-        "set_code": "dsk",
+        "name": "Abrade",
+        "set_code": "2xm",
         "pct_of_decks": 11,
-        "avg_copies": 1.9,
-        "url": "https://www.mtggoldfish.com/price/duskmourn-house-of-horror/220/kaito-bane-of-nightmares#paper"
+        "avg_copies": 1.3,
+        "url": "https://www.mtggoldfish.com/price/double-masters/114/abrade#paper"
+      },
+      {
+        "name": "Lion's Eye Diamond",
+        "set_code": "mi",
+        "pct_of_decks": 11,
+        "avg_copies": 2.3,
+        "url": "https://www.mtggoldfish.com/price/mirage/lions-eye-diamond#paper"
+      },
+      {
+        "name": "Massacre",
+        "set_code": "plist",
+        "pct_of_decks": 11,
+        "avg_copies": 1.8,
+        "url": "https://www.mtggoldfish.com/price/the-list/58/massacre#paper"
+      },
+      {
+        "name": "Moonshadow",
+        "set_code": "ecl",
+        "pct_of_decks": 11,
+        "avg_copies": 4.0,
+        "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/110/moonshadow#paper"
+      },
+      {
+        "name": "Red Elemental Blast",
+        "set_code": "3ed",
+        "pct_of_decks": 11,
+        "avg_copies": 1.4,
+        "url": "https://www.mtggoldfish.com/price/revised-edition/red-elemental-blast#paper"
       },
       {
         "name": "Mox Opal",
         "set_code": "2xm",
         "pct_of_decks": 11,
-        "avg_copies": 3.0,
+        "avg_copies": 2.9,
         "url": "https://www.mtggoldfish.com/price/double-masters/275/mox-opal#paper"
       },
       {
@@ -1383,51 +1397,37 @@
         "url": "https://www.mtggoldfish.com/price/the-lord-of-the-rings-tales-of-middle-earth/451/the-one-ring-bundle#paper"
       },
       {
-        "name": "Massacre",
-        "set_code": "plist",
-        "pct_of_decks": 11,
-        "avg_copies": 1.7,
-        "url": "https://www.mtggoldfish.com/price/the-list/58/massacre#paper"
-      },
-      {
-        "name": "Erode <019d5451-a4a1-724b-9256-2979fafca34b>",
-        "set_code": "sos",
-        "pct_of_decks": 11,
-        "avg_copies": 1.7,
-        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven/15/erode#paper"
-      },
-      {
-        "name": "Lion's Eye Diamond",
-        "set_code": "mi",
-        "pct_of_decks": 11,
-        "avg_copies": 2.2,
-        "url": "https://www.mtggoldfish.com/price/mirage/lions-eye-diamond#paper"
+        "name": "Phelia, Exuberant Shepherd",
+        "set_code": "mh3",
+        "pct_of_decks": 10,
+        "avg_copies": 3.5,
+        "url": "https://www.mtggoldfish.com/price/modern-horizons-3/40/phelia-exuberant-shepherd#paper"
       },
       {
         "name": "Skateboard",
         "set_code": "tmt",
-        "pct_of_decks": 11,
+        "pct_of_decks": 10,
         "avg_copies": 1.0,
         "url": "https://www.mtggoldfish.com/price/teenage-mutant-ninja-turtles/178/skateboard#paper"
       },
       {
-        "name": "Abrade",
-        "set_code": "2xm",
+        "name": "Quantum Riddler [EOE] (F)",
+        "set_code": null,
         "pct_of_decks": 10,
-        "avg_copies": 1.3,
-        "url": "https://www.mtggoldfish.com/price/double-masters/114/abrade#paper"
+        "avg_copies": 3.6,
+        "url": "https://www.mtggoldfish.com/price/edge-of-eternities/72/quantum-riddler-foil#paper"
       }
     ]
   },
   "commander": {
-    "updated_at": "2026-11-29T14:38:11.384168+00:00",
+    "updated_at": "2026-11-30T17:32:29.885624+00:00",
     "entries": [
       {
-        "name": "Sol Ring",
-        "set_code": "drc",
+        "name": "Sol Ring <019eb7eb-bcf5-7c0f-a6d5-17d64c4112b3>",
+        "set_code": "msc",
         "pct_of_decks": 82,
         "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/aetherdrift-commander/57/sol-ring#paper"
+        "url": "https://www.mtggoldfish.com/price/marvel-super-heroes-commander/214/sol-ring#paper"
       },
       {
         "name": "Arcane Signet <019edce9-86f8-76fe-a472-ff8edb2bf715>",
@@ -1437,11 +1437,11 @@
         "url": "https://www.mtggoldfish.com/price/marvel-super-heroes-commander/192/arcane-signet#paper"
       },
       {
-        "name": "Swords to Plowshares <01a0ab04-1354-7375-9c38-7af6667ff0c9>",
-        "set_code": "frc",
+        "name": "Swords to Plowshares",
+        "set_code": "drc",
         "pct_of_decks": 30,
         "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/reality-fracture-commander/37/swords-to-plowshares#paper"
+        "url": "https://www.mtggoldfish.com/price/aetherdrift-commander/37/swords-to-plowshares#paper"
       },
       {
         "name": "Swiftfoot Boots <01a1793f-a2a8-7ca1-81d5-4a4199918e7a>",
@@ -1453,7 +1453,7 @@
       {
         "name": "Path to Exile <01a183b5-7b87-7478-a515-4bf305a26f21>",
         "set_code": "trc",
-        "pct_of_decks": 24,
+        "pct_of_decks": 25,
         "avg_copies": 1.0,
         "url": "https://www.mtggoldfish.com/price/star-trek-commander/425/path-to-exile-reprinted cards#paper"
       },
@@ -1481,7 +1481,7 @@
       {
         "name": "Cultivate <01a188ae-fcf3-7664-afda-a5ca216b3736>",
         "set_code": "trc",
-        "pct_of_decks": 19,
+        "pct_of_decks": 18,
         "avg_copies": 1.0,
         "url": "https://www.mtggoldfish.com/price/star-trek-commander/460/cultivate-reprinted cards#paper"
       },
@@ -1523,7 +1523,7 @@
       {
         "name": "Chaos Warp <019d4a1a-2e61-740b-996f-cc1b117d906c>",
         "set_code": "soc",
-        "pct_of_decks": 15,
+        "pct_of_decks": 14,
         "avg_copies": 1.0,
         "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven-commander/239/chaos-warp#paper"
       },
@@ -1542,11 +1542,11 @@
         "url": "https://www.mtggoldfish.com/price/star-trek-commander/468/rampant-growth-reprinted cards#paper"
       },
       {
-        "name": "Skullclamp <01a1793f-9df4-7337-9bb1-63bee46a76b6>",
+        "name": "Skullclamp <01a17e65-633a-77ab-9ea3-258fe9856e31>",
         "set_code": "trc",
         "pct_of_decks": 14,
         "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/star-trek-commander/498/skullclamp-reprinted cards#paper"
+        "url": "https://www.mtggoldfish.com/price/star-trek-commander/354/skullclamp-extended-extended art cards#paper"
       },
       {
         "name": "Negate",
@@ -1570,6 +1570,13 @@
         "url": "https://www.mtggoldfish.com/price/star-trek-commander/303/heroic-intervention-extended-extended art cards#paper"
       },
       {
+        "name": "An Offer You Can't Refuse",
+        "set_code": "plist",
+        "pct_of_decks": 12,
+        "avg_copies": 1.0,
+        "url": "https://www.mtggoldfish.com/price/the-list/51/an-offer-you-cant-refuse#paper"
+      },
+      {
         "name": "Llanowar Elves",
         "set_code": "c14",
         "pct_of_decks": 12,
@@ -1577,32 +1584,18 @@
         "url": "https://www.mtggoldfish.com/price/commander-2014/204/llanowar-elves#paper"
       },
       {
-        "name": "An Offer You Can't Refuse",
-        "set_code": "fic",
-        "pct_of_decks": 12,
-        "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/final-fantasy-commander/267/an-offer-you-cant-refuse#paper"
-      },
-      {
-        "name": "Solemn Simulacrum",
-        "set_code": "fic",
-        "pct_of_decks": 12,
-        "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/final-fantasy-commander/360/solemn-simulacrum#paper"
-      },
-      {
-        "name": "Commander's Sphere",
-        "set_code": "mic",
-        "pct_of_decks": 11,
-        "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/innistrad-midnight-hunt-commander/159/commanders-sphere#paper"
-      },
-      {
         "name": "Arcane Denial",
         "set_code": "mb1",
-        "pct_of_decks": 11,
+        "pct_of_decks": 12,
         "avg_copies": 1.0,
         "url": "https://www.mtggoldfish.com/price/mystery-booster/288/arcane-denial#paper"
+      },
+      {
+        "name": "Solemn Simulacrum <019d4a1a-9dd6-79b1-8903-0e50688779ab>",
+        "set_code": "soc",
+        "pct_of_decks": 11,
+        "avg_copies": 1.0,
+        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven-commander/355/solemn-simulacrum#paper"
       },
       {
         "name": "Birds of Paradise <019edce9-acb3-7f46-bc39-d3437785ad45>",
@@ -1610,6 +1603,13 @@
         "pct_of_decks": 11,
         "avg_copies": 1.0,
         "url": "https://www.mtggoldfish.com/price/marvel-super-heroes-commander/170/birds-of-paradise#paper"
+      },
+      {
+        "name": "Commander's Sphere",
+        "set_code": "mic",
+        "pct_of_decks": 11,
+        "avg_copies": 1.0,
+        "url": "https://www.mtggoldfish.com/price/innistrad-midnight-hunt-commander/159/commanders-sphere#paper"
       },
       {
         "name": "Brainstorm <01a188ae-d240-7c9c-8e1c-d05ead106b68>",
@@ -1635,7 +1635,7 @@
       {
         "name": "Generous Gift <borderless>",
         "set_code": "cmm",
-        "pct_of_decks": 9,
+        "pct_of_decks": 10,
         "avg_copies": 1.0,
         "url": "https://www.mtggoldfish.com/price/commander-masters/624/generous-gift-borderless#paper"
       },
@@ -1647,18 +1647,18 @@
         "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender-eternal/257/feed-the-swarm#paper"
       },
       {
-        "name": "Three Visits <019edced-4265-7c81-afb0-4b420b78bc9a>",
-        "set_code": "msc",
-        "pct_of_decks": 9,
-        "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/marvel-super-heroes-commander/181/three-visits#paper"
-      },
-      {
         "name": "Talisman of Dominance <01a1793f-a4ba-7f96-b67d-7afa7638c8d4>",
         "set_code": "trc",
         "pct_of_decks": 9,
         "avg_copies": 1.0,
         "url": "https://www.mtggoldfish.com/price/star-trek-commander/505/talisman-of-dominance-reprinted cards#paper"
+      },
+      {
+        "name": "Three Visits",
+        "set_code": "fic",
+        "pct_of_decks": 9,
+        "avg_copies": 1.0,
+        "url": "https://www.mtggoldfish.com/price/final-fantasy-commander/315/three-visits#paper"
       },
       {
         "name": "Chromatic Lantern <01a0ab04-2731-76d6-9f4d-abdb7a01bdca>",
@@ -1675,13 +1675,6 @@
         "url": "https://www.mtggoldfish.com/price/theros/65/swan-song#paper"
       },
       {
-        "name": "Rhystic Study",
-        "set_code": "pr",
-        "pct_of_decks": 9,
-        "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/prophecy/45/rhystic-study#paper"
-      },
-      {
         "name": "Elvish Mystic",
         "set_code": "m15",
         "pct_of_decks": 9,
@@ -1689,9 +1682,16 @@
         "url": "https://www.mtggoldfish.com/price/magic-2015-core-set/173/elvish-mystic#paper"
       },
       {
+        "name": "Rhystic Study",
+        "set_code": "pr",
+        "pct_of_decks": 9,
+        "avg_copies": 1.0,
+        "url": "https://www.mtggoldfish.com/price/prophecy/45/rhystic-study#paper"
+      },
+      {
         "name": "Cyclonic Rift",
         "set_code": "rtr",
-        "pct_of_decks": 8,
+        "pct_of_decks": 9,
         "avg_copies": 1.0,
         "url": "https://www.mtggoldfish.com/price/return-to-ravnica/35/cyclonic-rift#paper"
       },
@@ -1717,18 +1717,18 @@
         "url": "https://www.mtggoldfish.com/price/star-trek-commander/504/talisman-of-creativity-reprinted cards#paper"
       },
       {
-        "name": "Smothering Tithe",
-        "set_code": "rna",
-        "pct_of_decks": 8,
-        "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/ravnica-allegiance/22/smothering-tithe#paper"
-      },
-      {
         "name": "Wayfarer's Bauble <01a1793f-aa5f-73ff-8145-25e78ac5c5b4>",
         "set_code": "trc",
         "pct_of_decks": 8,
         "avg_copies": 1.0,
         "url": "https://www.mtggoldfish.com/price/star-trek-commander/511/wayfarers-bauble-reprinted cards#paper"
+      },
+      {
+        "name": "Smothering Tithe",
+        "set_code": "rna",
+        "pct_of_decks": 8,
+        "avg_copies": 1.0,
+        "url": "https://www.mtggoldfish.com/price/ravnica-allegiance/22/smothering-tithe#paper"
       },
       {
         "name": "Phyrexian Arena <bundle>",
@@ -1745,11 +1745,11 @@
         "url": "https://www.mtggoldfish.com/price/the-list/21186/garruks-uprising#paper"
       },
       {
-        "name": "Faithless Looting",
-        "set_code": "lcc",
+        "name": "Reanimate",
+        "set_code": "fic",
         "pct_of_decks": 8,
         "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/lost-caverns-of-ixalan-commander/225/faithless-looting#paper"
+        "url": "https://www.mtggoldfish.com/price/final-fantasy-commander/282/reanimate#paper"
       },
       {
         "name": "Frantic Search <01a17e65-20e6-746b-9204-94daf391ca3e>",
@@ -1759,11 +1759,11 @@
         "url": "https://www.mtggoldfish.com/price/star-trek-commander/438/frantic-search-reprinted cards#paper"
       },
       {
-        "name": "Reanimate",
-        "set_code": "fic",
+        "name": "Faithless Looting",
+        "set_code": "tdc",
         "pct_of_decks": 7,
         "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/final-fantasy-commander/282/reanimate#paper"
+        "url": "https://www.mtggoldfish.com/price/tarkir-dragonstorm-commander/213/faithless-looting#paper"
       },
       {
         "name": "Sakura-Tribe Elder <019d4a1a-5821-7f99-9d4e-2be3f235dc9e>",
