@@ -3,20 +3,20 @@
     "name": "Darkhold Destiny Commander",
     "released_at": "2027-04-09"
   },
-  "tmdd": {
-    "name": "Marvel: Darkhold Destiny Tokens",
-    "released_at": "2027-04-09"
-  },
   "mdd": {
     "name": "Marvel: Darkhold Destiny",
     "released_at": "2027-04-09"
   },
-  "tnau": {
-    "name": "Nauctis: The Sunken Realm Tokens",
-    "released_at": "2027-02-05"
+  "tmdd": {
+    "name": "Marvel: Darkhold Destiny Tokens",
+    "released_at": "2027-04-09"
   },
   "nau": {
     "name": "Nauctis: The Sunken Realm",
+    "released_at": "2027-02-05"
+  },
+  "tnau": {
+    "name": "Nauctis: The Sunken Realm Tokens",
     "released_at": "2027-02-05"
   },
   "nac": {
@@ -31,16 +31,12 @@
     "name": "MagicFest 2027",
     "released_at": "2027-01-01"
   },
-  "trk": {
-    "name": "Star Trek",
+  "punk": {
+    "name": "Prismatic Pride",
     "released_at": "2026-11-13"
   },
   "atrk": {
     "name": "Star Trek Art Series",
-    "released_at": "2026-11-13"
-  },
-  "trc": {
-    "name": "Star Trek Commander",
     "released_at": "2026-11-13"
   },
   "ttrc": {
@@ -51,16 +47,20 @@
     "name": "Stardates",
     "released_at": "2026-11-13"
   },
+  "atrc": {
+    "name": "Star Trek Commander Art Series",
+    "released_at": "2026-11-13"
+  },
+  "trk": {
+    "name": "Star Trek",
+    "released_at": "2026-11-13"
+  },
   "ttrk": {
     "name": "Star Trek Tokens",
     "released_at": "2026-11-13"
   },
-  "punk": {
-    "name": "Prismatic Pride",
-    "released_at": "2026-11-13"
-  },
-  "atrc": {
-    "name": "Star Trek Commander Art Series",
+  "trc": {
+    "name": "Star Trek Commander",
     "released_at": "2026-11-13"
   },
   "mbc": {
@@ -71,12 +71,12 @@
     "name": "Alchemy: Reality Fracture",
     "released_at": "2026-10-13"
   },
-  "tfrc": {
-    "name": "Reality Fracture Commander Tokens",
-    "released_at": "2026-10-02"
-  },
   "tfra": {
     "name": "Reality Fracture Tokens",
+    "released_at": "2026-10-02"
+  },
+  "tfrc": {
+    "name": "Reality Fracture Commander Tokens",
     "released_at": "2026-10-02"
   },
   "fra": {
@@ -87,12 +87,12 @@
     "name": "Reality Fracture Commander",
     "released_at": "2026-10-02"
   },
-  "afra": {
-    "name": "Reality Fracture Art Series",
-    "released_at": "2026-10-02"
-  },
   "pfra": {
     "name": "Reality Fracture Promos",
+    "released_at": "2026-10-02"
+  },
+  "afra": {
+    "name": "Reality Fracture Art Series",
     "released_at": "2026-10-02"
   },
   "tfdc": {
@@ -103,18 +103,6 @@
     "name": "The Zeta Set",
     "released_at": "2026-09-02"
   },
-  "ahob": {
-    "name": "The Hobbit Art Series",
-    "released_at": "2026-08-14"
-  },
-  "hob": {
-    "name": "The Hobbit",
-    "released_at": "2026-08-14"
-  },
-  "thob": {
-    "name": "The Hobbit Tokens",
-    "released_at": "2026-08-14"
-  },
   "ahoc": {
     "name": "The Hobbit Eternal Art Series",
     "released_at": "2026-08-14"
@@ -123,32 +111,44 @@
     "name": "The Hobbit Eternal",
     "released_at": "2026-08-14"
   },
-  "fmsc": {
-    "name": "Marvel Super Heroes Jumpstart Front Cards",
+  "hob": {
+    "name": "The Hobbit",
+    "released_at": "2026-08-14"
+  },
+  "ahob": {
+    "name": "The Hobbit Art Series",
+    "released_at": "2026-08-14"
+  },
+  "thob": {
+    "name": "The Hobbit Tokens",
+    "released_at": "2026-08-14"
+  },
+  "msc": {
+    "name": "Marvel Super Heroes Commander",
     "released_at": "2026-06-26"
   },
   "msh": {
     "name": "Marvel Super Heroes",
     "released_at": "2026-06-26"
   },
-  "smsh": {
-    "name": "Marvel Super Heroes Substitue Cards",
-    "released_at": "2026-06-26"
-  },
-  "amsh": {
-    "name": "Marvel Super Heroes Art Series",
-    "released_at": "2026-06-26"
-  },
   "tmsc": {
     "name": "Marvel Super Heroes Commander Tokens",
     "released_at": "2026-06-26"
   },
-  "msc": {
-    "name": "Marvel Super Heroes Commander",
+  "smsh": {
+    "name": "Marvel Super Heroes Substitue Cards",
     "released_at": "2026-06-26"
   },
   "tmsh": {
     "name": "Marvel Super Heroes Tokens",
+    "released_at": "2026-06-26"
+  },
+  "fmsc": {
+    "name": "Marvel Super Heroes Jumpstart Front Cards",
+    "released_at": "2026-06-26"
+  },
+  "amsh": {
+    "name": "Marvel Super Heroes Art Series",
     "released_at": "2026-06-26"
   },
   "ysos": {
@@ -159,40 +159,48 @@
     "name": "Secrets of Strixhaven Promos",
     "released_at": "2026-04-24"
   },
-  "sos": {
-    "name": "Secrets of Strixhaven",
-    "released_at": "2026-04-24"
-  },
-  "tsos": {
-    "name": "Secrets of Strixhaven Tokens",
-    "released_at": "2026-04-24"
-  },
   "soc": {
     "name": "Secrets of Strixhaven Commander",
-    "released_at": "2026-04-24"
-  },
-  "tsoc": {
-    "name": "Secrets of Strixhaven Commander Tokens",
-    "released_at": "2026-04-24"
-  },
-  "asos": {
-    "name": "Secrets of Strixhaven Art Series",
     "released_at": "2026-04-24"
   },
   "soa": {
     "name": "Secrets of Strixhaven Mystical Archive",
     "released_at": "2026-04-24"
   },
+  "tsos": {
+    "name": "Secrets of Strixhaven Tokens",
+    "released_at": "2026-04-24"
+  },
+  "asos": {
+    "name": "Secrets of Strixhaven Art Series",
+    "released_at": "2026-04-24"
+  },
+  "tsoc": {
+    "name": "Secrets of Strixhaven Commander Tokens",
+    "released_at": "2026-04-24"
+  },
+  "sos": {
+    "name": "Secrets of Strixhaven",
+    "released_at": "2026-04-24"
+  },
+  "tmt": {
+    "name": "Teenage Mutant Ninja Turtles",
+    "released_at": "2026-03-06"
+  },
   "ftmc": {
     "name": "Teenage Mutant Ninja Turtles Eternal Front Cards",
     "released_at": "2026-03-06"
   },
-  "tmc": {
-    "name": "Teenage Mutant Ninja Turtles Eternal",
+  "ttmc": {
+    "name": "Teenage Mutant Ninja Turtles Eternal Tokens",
     "released_at": "2026-03-06"
   },
   "atmt": {
     "name": "Teenage Mutant Ninja Turtles Art Series",
+    "released_at": "2026-03-06"
+  },
+  "tmc": {
+    "name": "Teenage Mutant Ninja Turtles Eternal",
     "released_at": "2026-03-06"
   },
   "pza": {
@@ -201,14 +209,6 @@
   },
   "ttmt": {
     "name": "Teenage Mutant Ninja Turtles Tokens",
-    "released_at": "2026-03-06"
-  },
-  "tmt": {
-    "name": "Teenage Mutant Ninja Turtles",
-    "released_at": "2026-03-06"
-  },
-  "ttmc": {
-    "name": "Teenage Mutant Ninja Turtles Eternal Tokens",
     "released_at": "2026-03-06"
   },
   "pl26": {
