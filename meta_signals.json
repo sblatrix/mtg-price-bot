@@ -1,5 +1,44 @@
 [
   {
+    "name": "Invoke Despair",
+    "format": "pioneer",
+    "rarity": "rare",
+    "pct_of_decks": 13,
+    "pct_change": 13,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-02T00:32:24.686317+00:00",
+    "url": "https://www.mtggoldfish.com/price/kamigawa-neon-dynasty/101/invoke-despair#paper",
+    "summary": "Nouvelle entrée en pioneer : 13% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Mox Amber",
+    "format": "pioneer",
+    "rarity": "mythic",
+    "pct_of_decks": 10,
+    "pct_change": 10,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-02T00:32:24.686317+00:00",
+    "url": "https://www.mtggoldfish.com/price/dominaria/224/mox-amber#paper",
+    "summary": "Nouvelle entrée en pioneer : 10% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Hogaak, Arisen Necropolis",
+    "format": "legacy",
+    "rarity": "rare",
+    "pct_of_decks": 10,
+    "pct_change": 10,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-02T00:32:24.686317+00:00",
+    "url": "https://www.mtggoldfish.com/price/modern-horizons/202/hogaak-arisen-necropolis#paper",
+    "summary": "Nouvelle entrée en legacy : 10% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
     "name": "Clarion Conqueror",
     "format": "standard",
     "rarity": "rare",
@@ -2558,45 +2597,6 @@
     "detected_at": "2026-08-31T11:56:19.874548+00:00",
     "url": "https://www.mtggoldfish.com/price/the-lord-of-the-rings-tales-of-middle-earth/246/the-one-ring#paper",
     "summary": "Nouvelle entrée en legacy : 14% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Carpet of Flowers",
-    "format": "legacy",
-    "rarity": "rare",
-    "pct_of_decks": 10,
-    "pct_change": 10,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-08-31T11:56:19.874548+00:00",
-    "url": "https://www.mtggoldfish.com/price/doctor-who/229/carpet-of-flowers#paper",
-    "summary": "Nouvelle entrée en legacy : 10% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Winternight Stories",
-    "format": "standard",
-    "rarity": "rare",
-    "pct_of_decks": 12,
-    "pct_change": 12,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-08-30T10:47:06.317182+00:00",
-    "url": "https://www.mtggoldfish.com/price/tarkir-dragonstorm/67/winternight-stories#paper",
-    "summary": "Nouvelle entrée en standard : 12% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Kaito, Bane of Nightmares",
-    "format": "standard",
-    "rarity": "mythic",
-    "pct_of_decks": 10,
-    "pct_change": 10,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-08-30T10:47:06.317182+00:00",
-    "url": "https://www.mtggoldfish.com/price/duskmourn-house-of-horror/220/kaito-bane-of-nightmares#paper",
-    "summary": "Nouvelle entrée en standard : 10% des decks du classement.",
     "source": "MTGGoldfish"
   }
 ]

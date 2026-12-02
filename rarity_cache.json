@@ -14442,5 +14442,57 @@
   "General Kreat, the Boltbringer|": {
     "rarity": "uncommon",
     "set": null
+  },
+  "Soul-Guide Lantern|thb": {
+    "rarity": "uncommon",
+    "set": "thb"
+  },
+  "Inquisition of Kozilek <borderless>|2x2": {
+    "rarity": null,
+    "set": "2x2"
+  },
+  "Skyclave Apparition <019d4a19-e1d9-7662-aa6e-a3a04e44ba04>|soc": {
+    "rarity": null,
+    "set": "soc"
+  },
+  "Mox Amber|dom": {
+    "rarity": "mythic",
+    "set": "dom"
+  },
+  "Swords to Plowshares|dsc": {
+    "rarity": "uncommon",
+    "set": "dsc"
+  },
+  "Dark Ritual|mi": {
+    "rarity": null,
+    "set": "mi"
+  },
+  "Stitcher's Supplier|fic": {
+    "rarity": "uncommon",
+    "set": "fic"
+  },
+  "Hogaak, Arisen Necropolis|mh1": {
+    "rarity": "rare",
+    "set": "mh1"
+  },
+  "Swiftfoot Boots|a25": {
+    "rarity": "uncommon",
+    "set": "a25"
+  },
+  "U.S.S. Discovery, at Black Alert|": {
+    "rarity": "rare",
+    "set": null
+  },
+  "Earth, Sector 001|": {
+    "rarity": "common",
+    "set": null
+  },
+  "Destroy the Evidence|": {
+    "rarity": "common",
+    "set": null
+  },
+  "Balustrade Spy|": {
+    "rarity": "common",
+    "set": null
   }
 }
