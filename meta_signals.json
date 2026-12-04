@@ -1,5 +1,31 @@
 [
   {
+    "name": "Vivi Ornitier",
+    "format": "pioneer",
+    "rarity": "mythic",
+    "pct_of_decks": 10,
+    "pct_change": 10,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-04T06:26:48.056950+00:00",
+    "url": "https://www.mtggoldfish.com/price/final-fantasy/248/vivi-ornitier#paper",
+    "summary": "Nouvelle entrée en pioneer : 10% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Esper Sentinel",
+    "format": "commander",
+    "rarity": "rare",
+    "pct_of_decks": 8,
+    "pct_change": 8,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-04T06:26:48.056950+00:00",
+    "url": "https://www.mtggoldfish.com/price/modern-horizons-2/12/esper-sentinel#paper",
+    "summary": "Nouvelle entrée en commander : 8% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
     "name": "Invoke Despair",
     "format": "pioneer",
     "rarity": "rare",
@@ -2571,32 +2597,6 @@
     "detected_at": "2026-08-31T11:56:19.874548+00:00",
     "url": "https://www.mtggoldfish.com/price/modern-horizons-3/90/emperor-of-bones#paper",
     "summary": "Nouvelle entrée en modern : 10% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Emptiness",
-    "format": "pioneer",
-    "rarity": "mythic",
-    "pct_of_decks": 11,
-    "pct_change": 11,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-08-31T11:56:19.874548+00:00",
-    "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/222/emptiness#paper",
-    "summary": "Nouvelle entrée en pioneer : 11% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "The One Ring",
-    "format": "legacy",
-    "rarity": "mythic",
-    "pct_of_decks": 14,
-    "pct_change": 14,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-08-31T11:56:19.874548+00:00",
-    "url": "https://www.mtggoldfish.com/price/the-lord-of-the-rings-tales-of-middle-earth/246/the-one-ring#paper",
-    "summary": "Nouvelle entrée en legacy : 14% des decks du classement.",
     "source": "MTGGoldfish"
   }
 ]
