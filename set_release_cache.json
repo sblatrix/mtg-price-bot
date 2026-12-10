@@ -1,22 +1,22 @@
 {
-  "mdc": {
-    "name": "Darkhold Destiny Commander",
-    "released_at": "2027-04-09"
-  },
   "tmdd": {
     "name": "Marvel: Darkhold Destiny Tokens",
+    "released_at": "2027-04-09"
+  },
+  "mdc": {
+    "name": "Darkhold Destiny Commander",
     "released_at": "2027-04-09"
   },
   "mdd": {
     "name": "Marvel: Darkhold Destiny",
     "released_at": "2027-04-09"
   },
-  "tnau": {
-    "name": "Nauctis: The Sunken Realm Tokens",
-    "released_at": "2027-02-05"
-  },
   "nac": {
     "name": "Nauctis: The Sunken Realm Commander",
+    "released_at": "2027-02-05"
+  },
+  "tnau": {
+    "name": "Nauctis: The Sunken Realm Tokens",
     "released_at": "2027-02-05"
   },
   "nau": {
@@ -31,20 +31,12 @@
     "name": "MagicFest 2027",
     "released_at": "2027-01-01"
   },
-  "ttrc": {
-    "name": "Star Trek Commander Tokens",
-    "released_at": "2026-11-13"
-  },
   "sds": {
     "name": "Stardates",
     "released_at": "2026-11-13"
   },
   "ttrk": {
     "name": "Star Trek Tokens",
-    "released_at": "2026-11-13"
-  },
-  "atrk": {
-    "name": "Star Trek Art Series",
     "released_at": "2026-11-13"
   },
   "punk": {
@@ -55,12 +47,20 @@
     "name": "Star Trek Commander",
     "released_at": "2026-11-13"
   },
-  "atrc": {
-    "name": "Star Trek Commander Art Series",
+  "atrk": {
+    "name": "Star Trek Art Series",
+    "released_at": "2026-11-13"
+  },
+  "ttrc": {
+    "name": "Star Trek Commander Tokens",
     "released_at": "2026-11-13"
   },
   "trk": {
     "name": "Star Trek",
+    "released_at": "2026-11-13"
+  },
+  "atrc": {
+    "name": "Star Trek Commander Art Series",
     "released_at": "2026-11-13"
   },
   "mbc": {
@@ -79,10 +79,6 @@
     "name": "Reality Fracture Commander Tokens",
     "released_at": "2026-10-02"
   },
-  "frc": {
-    "name": "Reality Fracture Commander",
-    "released_at": "2026-10-02"
-  },
   "tfdc": {
     "name": "Foundations Commander Tokens",
     "released_at": "2026-10-02"
@@ -91,28 +87,28 @@
     "name": "Reality Fracture",
     "released_at": "2026-10-02"
   },
+  "afra": {
+    "name": "Reality Fracture Art Series",
+    "released_at": "2026-10-02"
+  },
   "pfra": {
     "name": "Reality Fracture Promos",
     "released_at": "2026-10-02"
   },
-  "afra": {
-    "name": "Reality Fracture Art Series",
+  "frc": {
+    "name": "Reality Fracture Commander",
     "released_at": "2026-10-02"
   },
   "slz": {
     "name": "The Zeta Set",
     "released_at": "2026-09-02"
   },
-  "hob": {
-    "name": "The Hobbit",
+  "ahob": {
+    "name": "The Hobbit Art Series",
     "released_at": "2026-08-14"
   },
   "thob": {
     "name": "The Hobbit Tokens",
-    "released_at": "2026-08-14"
-  },
-  "ahob": {
-    "name": "The Hobbit Art Series",
     "released_at": "2026-08-14"
   },
   "ahoc": {
@@ -123,32 +119,36 @@
     "name": "The Hobbit Eternal",
     "released_at": "2026-08-14"
   },
-  "fmsc": {
-    "name": "Marvel Super Heroes Jumpstart Front Cards",
-    "released_at": "2026-06-26"
+  "hob": {
+    "name": "The Hobbit",
+    "released_at": "2026-08-14"
   },
-  "msc": {
-    "name": "Marvel Super Heroes Commander",
+  "smsh": {
+    "name": "Marvel Super Heroes Substitue Cards",
     "released_at": "2026-06-26"
   },
   "tmsc": {
     "name": "Marvel Super Heroes Commander Tokens",
     "released_at": "2026-06-26"
   },
-  "amsh": {
-    "name": "Marvel Super Heroes Art Series",
-    "released_at": "2026-06-26"
-  },
-  "smsh": {
-    "name": "Marvel Super Heroes Substitue Cards",
+  "msh": {
+    "name": "Marvel Super Heroes",
     "released_at": "2026-06-26"
   },
   "tmsh": {
     "name": "Marvel Super Heroes Tokens",
     "released_at": "2026-06-26"
   },
-  "msh": {
-    "name": "Marvel Super Heroes",
+  "amsh": {
+    "name": "Marvel Super Heroes Art Series",
+    "released_at": "2026-06-26"
+  },
+  "msc": {
+    "name": "Marvel Super Heroes Commander",
+    "released_at": "2026-06-26"
+  },
+  "fmsc": {
+    "name": "Marvel Super Heroes Jumpstart Front Cards",
     "released_at": "2026-06-26"
   },
   "ysos": {
@@ -157,10 +157,6 @@
   },
   "psos": {
     "name": "Secrets of Strixhaven Promos",
-    "released_at": "2026-04-24"
-  },
-  "soc": {
-    "name": "Secrets of Strixhaven Commander",
     "released_at": "2026-04-24"
   },
   "tsos": {
@@ -183,12 +179,24 @@
     "name": "Secrets of Strixhaven Art Series",
     "released_at": "2026-04-24"
   },
+  "soc": {
+    "name": "Secrets of Strixhaven Commander",
+    "released_at": "2026-04-24"
+  },
+  "ttmt": {
+    "name": "Teenage Mutant Ninja Turtles Tokens",
+    "released_at": "2026-03-06"
+  },
+  "ttmc": {
+    "name": "Teenage Mutant Ninja Turtles Eternal Tokens",
+    "released_at": "2026-03-06"
+  },
   "pza": {
     "name": "Teenage Mutant Ninja Turtles Source Material",
     "released_at": "2026-03-06"
   },
-  "ttmt": {
-    "name": "Teenage Mutant Ninja Turtles Tokens",
+  "tmt": {
+    "name": "Teenage Mutant Ninja Turtles",
     "released_at": "2026-03-06"
   },
   "atmt": {
@@ -197,14 +205,6 @@
   },
   "ftmc": {
     "name": "Teenage Mutant Ninja Turtles Eternal Front Cards",
-    "released_at": "2026-03-06"
-  },
-  "ttmc": {
-    "name": "Teenage Mutant Ninja Turtles Eternal Tokens",
-    "released_at": "2026-03-06"
-  },
-  "tmt": {
-    "name": "Teenage Mutant Ninja Turtles",
     "released_at": "2026-03-06"
   },
   "tmc": {
@@ -243,12 +243,12 @@
     "name": "Lorwyn Eclipsed",
     "released_at": "2026-01-23"
   },
-  "pw26": {
-    "name": "Wizards Play Network 2026",
-    "released_at": "2026-01-01"
-  },
   "pf26": {
     "name": "MagicFest 2026",
+    "released_at": "2026-01-01"
+  },
+  "pw26": {
+    "name": "Wizards Play Network 2026",
     "released_at": "2026-01-01"
   },
   "afic": {
@@ -259,16 +259,20 @@
     "name": "Avatar: The Last Airbender Promos",
     "released_at": "2025-11-21"
   },
+  "atle": {
+    "name": "Avatar: the Last Airbender Eternal Art Series",
+    "released_at": "2025-11-21"
+  },
+  "stla": {
+    "name": "Avatar: The Last Airbender Substitute Cards",
+    "released_at": "2025-11-21"
+  },
+  "ttla": {
+    "name": "Avatar: The Last Airbender Tokens",
+    "released_at": "2025-11-21"
+  },
   "ftla": {
     "name": "Avatar: The Last Airbender Beginner Box Front Cards",
-    "released_at": "2025-11-21"
-  },
-  "tla": {
-    "name": "Avatar: The Last Airbender",
-    "released_at": "2025-11-21"
-  },
-  "ttle": {
-    "name": "Avatar: The Last Airbender Eternal Tokens",
     "released_at": "2025-11-21"
   },
   "atla": {
@@ -279,20 +283,16 @@
     "name": "Avatar: The Last Airbender Eternal",
     "released_at": "2025-11-21"
   },
-  "stla": {
-    "name": "Avatar: The Last Airbender Substitute Cards",
+  "tla": {
+    "name": "Avatar: The Last Airbender",
     "released_at": "2025-11-21"
   },
   "jtla": {
     "name": "Avatar: The Last Airbender Jumpstart Front Cards",
     "released_at": "2025-11-21"
   },
-  "atle": {
-    "name": "Avatar: the Last Airbender Eternal Art Series",
-    "released_at": "2025-11-21"
-  },
-  "ttla": {
-    "name": "Avatar: The Last Airbender Tokens",
+  "ttle": {
+    "name": "Avatar: The Last Airbender Eternal Tokens",
     "released_at": "2025-11-21"
   },
   "lmar": {
@@ -311,10 +311,6 @@
     "name": "Marvel's Spider-Man Promos",
     "released_at": "2025-09-26"
   },
-  "mar": {
-    "name": "Marvel Universe",
-    "released_at": "2025-09-26"
-  },
   "spe": {
     "name": "Marvel's Spider-Man Eternal",
     "released_at": "2025-09-26"
@@ -323,8 +319,16 @@
     "name": "Marvel's Spider-Man",
     "released_at": "2025-09-26"
   },
+  "mar": {
+    "name": "Marvel Universe",
+    "released_at": "2025-09-26"
+  },
   "aa4": {
     "name": "Arena Anthology 4",
+    "released_at": "2025-09-23"
+  },
+  "omb": {
+    "name": "Through the Omenpaths Bonus Sheet",
     "released_at": "2025-09-23"
   },
   "om1": {
@@ -333,10 +337,6 @@
   },
   "aa3": {
     "name": "Arena Anthology 3",
-    "released_at": "2025-09-23"
-  },
-  "omb": {
-    "name": "Through the Omenpaths Bonus Sheet",
     "released_at": "2025-09-23"
   },
   "ph23": {
@@ -363,22 +363,6 @@
     "name": "Edge of Eternities Promos",
     "released_at": "2025-08-01"
   },
-  "teoc": {
-    "name": "Edge of Eternities Commander Tokens",
-    "released_at": "2025-08-01"
-  },
-  "pbig": {
-    "name": "The Big Score Promos",
-    "released_at": "2025-08-01"
-  },
-  "eoc": {
-    "name": "Edge of Eternities Commander",
-    "released_at": "2025-08-01"
-  },
-  "teoe": {
-    "name": "Edge of Eternities Tokens",
-    "released_at": "2025-08-01"
-  },
   "eos": {
     "name": "Edge of Eternities: Stellar Sights",
     "released_at": "2025-08-01"
@@ -387,12 +371,32 @@
     "name": "Edge of Eternities",
     "released_at": "2025-08-01"
   },
+  "teoc": {
+    "name": "Edge of Eternities Commander Tokens",
+    "released_at": "2025-08-01"
+  },
+  "eoc": {
+    "name": "Edge of Eternities Commander",
+    "released_at": "2025-08-01"
+  },
+  "pbig": {
+    "name": "The Big Score Promos",
+    "released_at": "2025-08-01"
+  },
+  "teoe": {
+    "name": "Edge of Eternities Tokens",
+    "released_at": "2025-08-01"
+  },
+  "tfin": {
+    "name": "Final Fantasy Tokens",
+    "released_at": "2025-06-13"
+  },
   "rfin": {
     "name": "Final Fantasy Regional Promos",
     "released_at": "2025-06-13"
   },
-  "tfin": {
-    "name": "Final Fantasy Tokens",
+  "fca": {
+    "name": "Final Fantasy: Through the Ages",
     "released_at": "2025-06-13"
   },
   "afin": {
@@ -407,10 +411,6 @@
     "name": "Final Fantasy Promos",
     "released_at": "2025-06-13"
   },
-  "fca": {
-    "name": "Final Fantasy: Through the Ages",
-    "released_at": "2025-06-13"
-  },
   "tfic": {
     "name": "Final Fantasy Commander Tokens",
     "released_at": "2025-06-13"
@@ -419,12 +419,12 @@
     "name": "Final Fantasy",
     "released_at": "2025-06-13"
   },
-  "wfin": {
-    "name": "FIN Asia WPN Promo Tokens",
-    "released_at": "2025-06-13"
-  },
   "pss5": {
     "name": "FIN Standard Showdown",
+    "released_at": "2025-06-13"
+  },
+  "wfin": {
+    "name": "FIN Asia WPN Promo Tokens",
     "released_at": "2025-06-13"
   },
   "pa1": {
@@ -435,20 +435,20 @@
     "name": "Alchemy: Tarkir",
     "released_at": "2025-04-29"
   },
-  "ttdc": {
-    "name": "Tarkir: Dragonstorm Commander Tokens",
-    "released_at": "2025-04-11"
-  },
-  "ttdm": {
-    "name": "Tarkir: Dragonstorm Tokens",
-    "released_at": "2025-04-11"
-  },
   "ptdm": {
     "name": "Tarkir: Dragonstorm Promos",
     "released_at": "2025-04-11"
   },
   "atdm": {
     "name": "Tarkir: Dragonstorm Art Series",
+    "released_at": "2025-04-11"
+  },
+  "ttdm": {
+    "name": "Tarkir: Dragonstorm Tokens",
+    "released_at": "2025-04-11"
+  },
+  "ttdc": {
+    "name": "Tarkir: Dragonstorm Commander Tokens",
     "released_at": "2025-04-11"
   },
   "tdc": {
@@ -483,10 +483,6 @@
     "name": "Year of the Snake 2025",
     "released_at": "2025-02-14"
   },
-  "tdft": {
-    "name": "Aetherdrift Tokens",
-    "released_at": "2025-02-14"
-  },
   "tdrc": {
     "name": "Aetherdrift Commander Tokens",
     "released_at": "2025-02-14"
@@ -499,6 +495,10 @@
     "name": "Aetherdrift Commander",
     "released_at": "2025-02-14"
   },
+  "tdft": {
+    "name": "Aetherdrift Tokens",
+    "released_at": "2025-02-14"
+  },
   "pjsc": {
     "name": "Japan Standard Cup",
     "released_at": "2025-02-09"
@@ -507,60 +507,60 @@
     "name": "Innistrad Remastered Art Series",
     "released_at": "2025-01-24"
   },
-  "tinr": {
-    "name": "Innistrad Remastered Tokens",
-    "released_at": "2025-01-24"
-  },
   "inr": {
     "name": "Innistrad Remastered",
+    "released_at": "2025-01-24"
+  },
+  "tinr": {
+    "name": "Innistrad Remastered Tokens",
     "released_at": "2025-01-24"
   },
   "pspl": {
     "name": "Spotlight Series",
     "released_at": "2025-01-03"
   },
-  "pw25": {
-    "name": "Wizards Play Network 2025",
-    "released_at": "2025-01-01"
-  },
   "pf25": {
     "name": "MagicFest 2025",
+    "released_at": "2025-01-01"
+  },
+  "pw25": {
+    "name": "Wizards Play Network 2025",
     "released_at": "2025-01-01"
   },
   "pio": {
     "name": "Pioneer Masters",
     "released_at": "2024-12-10"
   },
-  "pfdn": {
-    "name": "Foundations Promos",
-    "released_at": "2024-11-15"
-  },
   "afdn": {
     "name": "Foundations Art Series",
     "released_at": "2024-11-15"
   },
-  "fdn": {
-    "name": "Foundations",
-    "released_at": "2024-11-15"
-  },
-  "j25": {
-    "name": "Foundations Jumpstart",
+  "pfdn": {
+    "name": "Foundations Promos",
     "released_at": "2024-11-15"
   },
   "tfdn": {
     "name": "Foundations Tokens",
     "released_at": "2024-11-15"
   },
+  "j25": {
+    "name": "Foundations Jumpstart",
+    "released_at": "2024-11-15"
+  },
   "fdc": {
     "name": "Foundations Commander",
     "released_at": "2024-11-15"
   },
-  "ffdn": {
-    "name": "Foundations Front Cards",
+  "fdn": {
+    "name": "Foundations",
     "released_at": "2024-11-15"
   },
   "fj25": {
     "name": "Foundations Jumpstart Front Cards",
+    "released_at": "2024-11-15"
+  },
+  "ffdn": {
+    "name": "Foundations Front Cards",
     "released_at": "2024-11-15"
   },
   "pltc": {
@@ -571,28 +571,28 @@
     "name": "Alchemy: Duskmourn",
     "released_at": "2024-10-15"
   },
-  "adsk": {
-    "name": "Duskmourn: House of Horror Art Series",
+  "tdsk": {
+    "name": "Duskmourn: House of Horror Tokens",
     "released_at": "2024-09-27"
   },
   "dsk": {
     "name": "Duskmourn: House of Horror",
     "released_at": "2024-09-27"
   },
+  "adsk": {
+    "name": "Duskmourn: House of Horror Art Series",
+    "released_at": "2024-09-27"
+  },
   "tdsc": {
     "name": "Duskmourn Commander Tokens",
     "released_at": "2024-09-27"
   },
-  "dsc": {
-    "name": "Duskmourn: House of Horror Commander",
-    "released_at": "2024-09-27"
-  },
-  "tdsk": {
-    "name": "Duskmourn: House of Horror Tokens",
-    "released_at": "2024-09-27"
-  },
   "pdsk": {
     "name": "Duskmourn: House of Horror Promos",
+    "released_at": "2024-09-27"
+  },
+  "dsc": {
+    "name": "Duskmourn: House of Horror Commander",
     "released_at": "2024-09-27"
   },
   "yblb": {
@@ -603,12 +603,12 @@
     "name": "Love Your LGS 2024",
     "released_at": "2024-08-06"
   },
-  "tblc": {
-    "name": "Bloomburrow Commander Tokens",
-    "released_at": "2024-08-02"
-  },
   "pblb": {
     "name": "Bloomburrow Promos",
+    "released_at": "2024-08-02"
+  },
+  "tblc": {
+    "name": "Bloomburrow Commander Tokens",
     "released_at": "2024-08-02"
   },
   "ablb": {
@@ -619,28 +619,24 @@
     "name": "Bloomburrow Tokens",
     "released_at": "2024-08-02"
   },
-  "pcbb": {
-    "name": "Cowboy Bebop",
+  "blb": {
+    "name": "Bloomburrow",
     "released_at": "2024-08-02"
   },
-  "mb2": {
-    "name": "Mystery Booster 2",
+  "pcbb": {
+    "name": "Cowboy Bebop",
     "released_at": "2024-08-02"
   },
   "blc": {
     "name": "Bloomburrow Commander",
     "released_at": "2024-08-02"
   },
-  "blb": {
-    "name": "Bloomburrow",
+  "mb2": {
+    "name": "Mystery Booster 2",
     "released_at": "2024-08-02"
   },
   "macr": {
     "name": "Assassin's Creed Minigames",
-    "released_at": "2024-07-05"
-  },
-  "aacr": {
-    "name": "Assassin's Creed Art Series",
     "released_at": "2024-07-05"
   },
   "acr": {
@@ -651,6 +647,10 @@
     "name": "Assassin's Creed Tokens",
     "released_at": "2024-07-05"
   },
+  "aacr": {
+    "name": "Assassin's Creed Art Series",
+    "released_at": "2024-07-05"
+  },
   "pmh3": {
     "name": "Modern Horizons 3 Promos",
     "released_at": "2024-06-14"
@@ -659,20 +659,12 @@
     "name": "Modern Horizons 3 Substitute Cards",
     "released_at": "2024-06-14"
   },
-  "m3c": {
-    "name": "Modern Horizons 3 Commander",
-    "released_at": "2024-06-14"
-  },
-  "h2r": {
-    "name": "Modern Horizons 2 Timeshifts",
-    "released_at": "2024-06-14"
-  },
   "tmh3": {
     "name": "Modern Horizons 3 Tokens",
     "released_at": "2024-06-14"
   },
-  "tm3c": {
-    "name": "Modern Horizons 3 Commander Tokens",
+  "m3c": {
+    "name": "Modern Horizons 3 Commander",
     "released_at": "2024-06-14"
   },
   "mh3": {
@@ -683,24 +675,36 @@
     "name": "Modern Horizons 3 Art Series",
     "released_at": "2024-06-14"
   },
+  "tm3c": {
+    "name": "Modern Horizons 3 Commander Tokens",
+    "released_at": "2024-06-14"
+  },
+  "h2r": {
+    "name": "Modern Horizons 2 Timeshifts",
+    "released_at": "2024-06-14"
+  },
   "yotj": {
     "name": "Alchemy: Outlaws of Thunder Junction",
     "released_at": "2024-05-07"
   },
-  "potj": {
-    "name": "Outlaws of Thunder Junction Promos",
+  "totj": {
+    "name": "Outlaws of Thunder Junction Tokens",
     "released_at": "2024-04-19"
   },
   "aotj": {
     "name": "Outlaws of Thunder Junction Art Series",
     "released_at": "2024-04-19"
   },
-  "totj": {
-    "name": "Outlaws of Thunder Junction Tokens",
+  "potj": {
+    "name": "Outlaws of Thunder Junction Promos",
     "released_at": "2024-04-19"
   },
   "otp": {
     "name": "Breaking News",
+    "released_at": "2024-04-19"
+  },
+  "totp": {
+    "name": "Breaking News Tokens",
     "released_at": "2024-04-19"
   },
   "tbig": {
@@ -719,20 +723,16 @@
     "name": "Outlaws of Thunder Junction Commander Tokens",
     "released_at": "2024-04-19"
   },
-  "totp": {
-    "name": "Breaking News Tokens",
-    "released_at": "2024-04-19"
-  },
   "big": {
     "name": "The Big Score",
     "released_at": "2024-04-19"
   },
-  "tpip": {
-    "name": "Fallout Tokens",
-    "released_at": "2024-03-08"
-  },
   "pip": {
     "name": "Fallout",
+    "released_at": "2024-03-08"
+  },
+  "tpip": {
+    "name": "Fallout Tokens",
     "released_at": "2024-03-08"
   },
   "ymkm": {
@@ -759,10 +759,6 @@
     "name": "Murders at Karlov Manor Art Series",
     "released_at": "2024-02-09"
   },
-  "tmkm": {
-    "name": "Murders at Karlov Manor Tokens",
-    "released_at": "2024-02-09"
-  },
   "tmkc": {
     "name": "Murders at Karlov Manor Commander Tokens",
     "released_at": "2024-02-09"
@@ -771,16 +767,20 @@
     "name": "Murders at Karlov Manor Promos",
     "released_at": "2024-02-09"
   },
+  "tmkm": {
+    "name": "Murders at Karlov Manor Tokens",
+    "released_at": "2024-02-09"
+  },
   "wmkm": {
     "name": "MKM Japanese Promo Tokens",
     "released_at": "2024-02-09"
   },
-  "mkc": {
-    "name": "Murders at Karlov Manor Commander",
-    "released_at": "2024-02-09"
-  },
   "mkm": {
     "name": "Murders at Karlov Manor",
+    "released_at": "2024-02-09"
+  },
+  "mkc": {
+    "name": "Murders at Karlov Manor Commander",
     "released_at": "2024-02-09"
   },
   "pl24": {
@@ -795,12 +795,12 @@
     "name": "Ravnica Remastered Tokens",
     "released_at": "2024-01-12"
   },
-  "pf24": {
-    "name": "MagicFest 2024",
-    "released_at": "2024-01-01"
-  },
   "pw24": {
     "name": "Wizards Play Network 2024",
+    "released_at": "2024-01-01"
+  },
+  "pf24": {
+    "name": "MagicFest 2024",
     "released_at": "2024-01-01"
   },
   "ylci": {
@@ -819,32 +819,32 @@
     "name": "Special Guests",
     "released_at": "2023-11-17"
   },
-  "lci": {
-    "name": "The Lost Caverns of Ixalan",
+  "tlcc": {
+    "name": "The Lost Caverns of Ixalan Commander Tokens",
     "released_at": "2023-11-17"
   },
-  "lcc": {
-    "name": "The Lost Caverns of Ixalan Commander",
+  "lci": {
+    "name": "The Lost Caverns of Ixalan",
     "released_at": "2023-11-17"
   },
   "slci": {
     "name": "The Lost Caverns of Ixalan Substitute Cards",
     "released_at": "2023-11-17"
   },
-  "trex": {
-    "name": "Jurassic World Collection Tokens",
+  "rex": {
+    "name": "Jurassic World Collection",
     "released_at": "2023-11-17"
   },
-  "tlcc": {
-    "name": "The Lost Caverns of Ixalan Commander Tokens",
+  "trex": {
+    "name": "Jurassic World Collection Tokens",
     "released_at": "2023-11-17"
   },
   "tlci": {
     "name": "The Lost Caverns of Ixalan Tokens",
     "released_at": "2023-11-17"
   },
-  "rex": {
-    "name": "Jurassic World Collection",
+  "lcc": {
+    "name": "The Lost Caverns of Ixalan Commander",
     "released_at": "2023-11-17"
   },
   "pmat": {
@@ -879,10 +879,6 @@
     "name": "Wilds of Eldraine Tokens",
     "released_at": "2023-09-08"
   },
-  "wwoe": {
-    "name": "WOE Japanese Promo Tokens",
-    "released_at": "2023-09-08"
-  },
   "awoe": {
     "name": "Wilds of Eldraine Art Series",
     "released_at": "2023-09-08"
@@ -895,12 +891,16 @@
     "name": "Wilds of Eldraine: Enchanting Tales",
     "released_at": "2023-09-08"
   },
-  "ptsr": {
-    "name": "Time Spiral Remastered Promos",
+  "wwoe": {
+    "name": "WOE Japanese Promo Tokens",
     "released_at": "2023-09-08"
   },
   "pmda": {
     "name": "Magic × Duel Masters Promos",
+    "released_at": "2023-09-08"
+  },
+  "ptsr": {
+    "name": "Time Spiral Remastered Promos",
     "released_at": "2023-09-08"
   },
   "woe": {
@@ -927,12 +927,12 @@
     "name": "2022 Heroes of the Realm",
     "released_at": "2023-08-01"
   },
-  "ha7": {
-    "name": "Historic Anthology 7",
-    "released_at": "2023-07-18"
-  },
   "ea3": {
     "name": "Explorer Anthology 3",
+    "released_at": "2023-07-18"
+  },
+  "ha7": {
+    "name": "Historic Anthology 7",
     "released_at": "2023-07-18"
   },
   "pf23": {
@@ -947,28 +947,28 @@
     "name": "Tales of Middle-earth Commander",
     "released_at": "2023-06-23"
   },
-  "altr": {
-    "name": "Tales of Middle-earth Art Series",
-    "released_at": "2023-06-23"
-  },
-  "ltr": {
-    "name": "The Lord of the Rings: Tales of Middle-earth",
-    "released_at": "2023-06-23"
-  },
-  "tltc": {
-    "name": "Tales of Middle-earth Commander Tokens",
-    "released_at": "2023-06-23"
-  },
-  "fltr": {
-    "name": "Tales of Middle-earth Front Cards",
+  "tltr": {
+    "name": "Tales of Middle-earth Tokens",
     "released_at": "2023-06-23"
   },
   "mltr": {
     "name": "The Lord of the Rings: Tales of Middle-earth Minigames",
     "released_at": "2023-06-23"
   },
-  "tltr": {
-    "name": "Tales of Middle-earth Tokens",
+  "tltc": {
+    "name": "Tales of Middle-earth Commander Tokens",
+    "released_at": "2023-06-23"
+  },
+  "altr": {
+    "name": "Tales of Middle-earth Art Series",
+    "released_at": "2023-06-23"
+  },
+  "fltr": {
+    "name": "Tales of Middle-earth Front Cards",
+    "released_at": "2023-06-23"
+  },
+  "ltr": {
+    "name": "The Lord of the Rings: Tales of Middle-earth",
     "released_at": "2023-06-23"
   },
   "mat": {
@@ -983,40 +983,40 @@
     "name": "March of the Machine Commander Tokens",
     "released_at": "2023-04-21"
   },
-  "smom": {
-    "name": "March of the Machine Substitute Cards",
-    "released_at": "2023-04-21"
-  },
   "mul": {
     "name": "Multiverse Legends",
-    "released_at": "2023-04-21"
-  },
-  "tmom": {
-    "name": "March of the Machine Tokens",
-    "released_at": "2023-04-21"
-  },
-  "amom": {
-    "name": "March of the Machine Art Series",
-    "released_at": "2023-04-21"
-  },
-  "pmom": {
-    "name": "March of the Machine Promos",
-    "released_at": "2023-04-21"
-  },
-  "mom": {
-    "name": "March of the Machine",
-    "released_at": "2023-04-21"
-  },
-  "moc": {
-    "name": "March of the Machine Commander",
     "released_at": "2023-04-21"
   },
   "wmom": {
     "name": "MOM Japanese Promo Tokens",
     "released_at": "2023-04-21"
   },
+  "tmom": {
+    "name": "March of the Machine Tokens",
+    "released_at": "2023-04-21"
+  },
+  "moc": {
+    "name": "March of the Machine Commander",
+    "released_at": "2023-04-21"
+  },
+  "pmom": {
+    "name": "March of the Machine Promos",
+    "released_at": "2023-04-21"
+  },
   "tmul": {
     "name": "Multiverse Legends Tokens",
+    "released_at": "2023-04-21"
+  },
+  "mom": {
+    "name": "March of the Machine",
+    "released_at": "2023-04-21"
+  },
+  "amom": {
+    "name": "March of the Machine Art Series",
+    "released_at": "2023-04-21"
+  },
+  "smom": {
+    "name": "March of the Machine Substitute Cards",
     "released_at": "2023-04-21"
   },
   "sis": {
@@ -1043,28 +1043,28 @@
     "name": "Year of the Rabbit 2023",
     "released_at": "2023-02-10"
   },
-  "fone": {
-    "name": "Phyrexia: All Will Be One Jumpstart Front Cards",
+  "aone": {
+    "name": "Phyrexia: All Will Be One Art Series",
+    "released_at": "2023-02-10"
+  },
+  "onc": {
+    "name": "Phyrexia: All Will Be One Commander",
     "released_at": "2023-02-10"
   },
   "mone": {
     "name": "Phyrexia: All Will Be One Minigames",
     "released_at": "2023-02-10"
   },
-  "one": {
-    "name": "Phyrexia: All Will Be One",
-    "released_at": "2023-02-10"
-  },
-  "aone": {
-    "name": "Phyrexia: All Will Be One Art Series",
-    "released_at": "2023-02-10"
-  },
   "pone": {
     "name": "Phyrexia: All Will Be One Promos",
     "released_at": "2023-02-10"
   },
-  "onc": {
-    "name": "Phyrexia: All Will Be One Commander",
+  "one": {
+    "name": "Phyrexia: All Will Be One",
+    "released_at": "2023-02-10"
+  },
+  "fone": {
+    "name": "Phyrexia: All Will Be One Jumpstart Front Cards",
     "released_at": "2023-02-10"
   },
   "tonc": {
@@ -1123,12 +1123,12 @@
     "name": "Jumpstart 2022",
     "released_at": "2022-12-02"
   },
-  "t30a": {
-    "name": "30th Anniversary Tokens",
-    "released_at": "2022-11-28"
-  },
   "30a": {
     "name": "30th Anniversary Edition",
+    "released_at": "2022-11-28"
+  },
+  "t30a": {
+    "name": "30th Anniversary Tokens",
     "released_at": "2022-11-28"
   },
   "pewk": {
@@ -1159,14 +1159,6 @@
     "name": "The Brothers' War Southeast Asia Tokens",
     "released_at": "2022-11-18"
   },
-  "sbro": {
-    "name": "The Brothers' War Substitute Cards",
-    "released_at": "2022-11-18"
-  },
-  "tbrc": {
-    "name": "The Brothers' War Commander Tokens",
-    "released_at": "2022-11-18"
-  },
   "abro": {
     "name": "The Brothers' War Art Series",
     "released_at": "2022-11-18"
@@ -1175,16 +1167,24 @@
     "name": "The Brothers' War Minigames",
     "released_at": "2022-11-18"
   },
-  "fbro": {
-    "name": "The Brothers' War Jumpstart Front Cards",
-    "released_at": "2022-11-18"
-  },
   "bro": {
     "name": "The Brothers' War",
     "released_at": "2022-11-18"
   },
   "tbro": {
     "name": "The Brothers' War Tokens",
+    "released_at": "2022-11-18"
+  },
+  "tbrc": {
+    "name": "The Brothers' War Commander Tokens",
+    "released_at": "2022-11-18"
+  },
+  "fbro": {
+    "name": "The Brothers' War Jumpstart Front Cards",
+    "released_at": "2022-11-18"
+  },
+  "sbro": {
+    "name": "The Brothers' War Substitute Cards",
     "released_at": "2022-11-18"
   },
   "slc": {
@@ -1207,12 +1207,12 @@
     "name": "Unfinity Tokens",
     "released_at": "2022-10-07"
   },
-  "sunf": {
-    "name": "Unfinity Sticker Sheets",
-    "released_at": "2022-10-07"
-  },
   "unf": {
     "name": "Unfinity",
+    "released_at": "2022-10-07"
+  },
+  "sunf": {
+    "name": "Unfinity Sticker Sheets",
     "released_at": "2022-10-07"
   },
   "40k": {
@@ -1243,44 +1243,44 @@
     "name": "Dominaria United Southeast Asia Tokens",
     "released_at": "2022-09-09"
   },
-  "tdmu": {
-    "name": "Dominaria United Tokens",
-    "released_at": "2022-09-09"
-  },
   "admu": {
     "name": "Dominaria United Art Series",
-    "released_at": "2022-09-09"
-  },
-  "tdmc": {
-    "name": "Dominaria United Commander Tokens",
-    "released_at": "2022-09-09"
-  },
-  "fdmu": {
-    "name": "Dominaria United Jumpstart Front Cards",
-    "released_at": "2022-09-09"
-  },
-  "wdmu": {
-    "name": "DMU Japanese Promo Tokens",
-    "released_at": "2022-09-09"
-  },
-  "mdmu": {
-    "name": "Dominaria United Minigames",
     "released_at": "2022-09-09"
   },
   "dmc": {
     "name": "Dominaria United Commander",
     "released_at": "2022-09-09"
   },
+  "wdmu": {
+    "name": "DMU Japanese Promo Tokens",
+    "released_at": "2022-09-09"
+  },
   "dmu": {
     "name": "Dominaria United",
     "released_at": "2022-09-09"
   },
-  "p30a": {
-    "name": "30th Anniversary Play Promos",
-    "released_at": "2022-09-02"
+  "tdmu": {
+    "name": "Dominaria United Tokens",
+    "released_at": "2022-09-09"
+  },
+  "tdmc": {
+    "name": "Dominaria United Commander Tokens",
+    "released_at": "2022-09-09"
+  },
+  "mdmu": {
+    "name": "Dominaria United Minigames",
+    "released_at": "2022-09-09"
+  },
+  "fdmu": {
+    "name": "Dominaria United Jumpstart Front Cards",
+    "released_at": "2022-09-09"
   },
   "p30m": {
     "name": "30th Anniversary Misc Promos",
+    "released_at": "2022-09-02"
+  },
+  "p30a": {
+    "name": "30th Anniversary Play Promos",
     "released_at": "2022-09-02"
   },
   "ph21": {
@@ -1291,12 +1291,12 @@
     "name": "Summer Vacation Promos 2022",
     "released_at": "2022-08-01"
   },
-  "ha6": {
-    "name": "Historic Anthology 6",
-    "released_at": "2022-07-28"
-  },
   "ea1": {
     "name": "Explorer Anthology 1",
+    "released_at": "2022-07-28"
+  },
+  "ha6": {
+    "name": "Historic Anthology 6",
     "released_at": "2022-07-28"
   },
   "sch": {
@@ -1327,20 +1327,20 @@
     "name": "Commander Legends: Battle for Baldur's Gate Minigames",
     "released_at": "2022-06-10"
   },
-  "oclb": {
-    "name": "Battle for Baldur's Gate Oversized Cards",
+  "clb": {
+    "name": "Commander Legends: Battle for Baldur's Gate",
     "released_at": "2022-06-10"
   },
   "aclb": {
     "name": "Battle for Baldur's Gate Art Series",
     "released_at": "2022-06-10"
   },
-  "tclb": {
-    "name": "Battle for Baldur's Gate Tokens",
+  "oclb": {
+    "name": "Battle for Baldur's Gate Oversized Cards",
     "released_at": "2022-06-10"
   },
-  "clb": {
-    "name": "Commander Legends: Battle for Baldur's Gate",
+  "tclb": {
+    "name": "Battle for Baldur's Gate Tokens",
     "released_at": "2022-06-10"
   },
   "ysnc": {
@@ -1363,12 +1363,12 @@
     "name": "Streets of New Capenna",
     "released_at": "2022-04-29"
   },
-  "tncc": {
-    "name": "New Capenna Commander Tokens",
-    "released_at": "2022-04-29"
-  },
   "ncc": {
     "name": "New Capenna Commander",
+    "released_at": "2022-04-29"
+  },
+  "tncc": {
+    "name": "New Capenna Commander Tokens",
     "released_at": "2022-04-29"
   },
   "psnc": {
@@ -1499,36 +1499,36 @@
     "name": "Innistrad: Midnight Hunt Substitute Cards",
     "released_at": "2021-09-24"
   },
-  "amid": {
-    "name": "Midnight Hunt Art Series",
-    "released_at": "2021-09-24"
-  },
-  "tmid": {
-    "name": "Innistrad: Midnight Hunt Tokens",
-    "released_at": "2021-09-24"
-  },
-  "tmic": {
-    "name": "Midnight Hunt Commander Tokens",
-    "released_at": "2021-09-24"
-  },
   "omic": {
     "name": "Midnight Hunt Commander Display Commanders",
-    "released_at": "2021-09-24"
-  },
-  "mic": {
-    "name": "Midnight Hunt Commander",
     "released_at": "2021-09-24"
   },
   "pmid": {
     "name": "Innistrad: Midnight Hunt Promos",
     "released_at": "2021-09-24"
   },
-  "mmid": {
-    "name": "Innistrad: Midnight Hunt Minigames",
+  "tmic": {
+    "name": "Midnight Hunt Commander Tokens",
+    "released_at": "2021-09-24"
+  },
+  "tmid": {
+    "name": "Innistrad: Midnight Hunt Tokens",
+    "released_at": "2021-09-24"
+  },
+  "mic": {
+    "name": "Midnight Hunt Commander",
+    "released_at": "2021-09-24"
+  },
+  "amid": {
+    "name": "Midnight Hunt Art Series",
     "released_at": "2021-09-24"
   },
   "mid": {
     "name": "Innistrad: Midnight Hunt",
+    "released_at": "2021-09-24"
+  },
+  "mmid": {
+    "name": "Innistrad: Midnight Hunt Minigames",
     "released_at": "2021-09-24"
   },
   "j21": {
@@ -1555,20 +1555,20 @@
     "name": "Forgotten Realms Commander Display Commanders",
     "released_at": "2021-07-23"
   },
-  "aafr": {
-    "name": "Adventures in the Forgotten Realms Art Series",
-    "released_at": "2021-07-23"
-  },
   "afc": {
     "name": "Forgotten Realms Commander",
     "released_at": "2021-07-23"
   },
-  "tafc": {
-    "name": "Forgotten Realms Commander Tokens",
+  "aafr": {
+    "name": "Adventures in the Forgotten Realms Art Series",
     "released_at": "2021-07-23"
   },
   "tafr": {
     "name": "Adventures in the Forgotten Realms Tokens",
+    "released_at": "2021-07-23"
+  },
+  "tafc": {
+    "name": "Forgotten Realms Commander Tokens",
     "released_at": "2021-07-23"
   },
   "mafr": {
@@ -1603,12 +1603,12 @@
     "name": "Modern Horizons 1 Timeshifts",
     "released_at": "2021-06-18"
   },
-  "mh2": {
-    "name": "Modern Horizons 2",
-    "released_at": "2021-06-18"
-  },
   "pw21": {
     "name": "Wizards Play Network 2021",
+    "released_at": "2021-06-18"
+  },
+  "mh2": {
+    "name": "Modern Horizons 2",
     "released_at": "2021-06-18"
   },
   "ha5": {
@@ -1619,12 +1619,12 @@
     "name": "Strixhaven: School of Mages Promos",
     "released_at": "2021-04-23"
   },
-  "tstx": {
-    "name": "Strixhaven: School of Mages Tokens",
-    "released_at": "2021-04-23"
-  },
   "tc21": {
     "name": "Commander 2021 Tokens",
+    "released_at": "2021-04-23"
+  },
+  "tstx": {
+    "name": "Strixhaven: School of Mages Tokens",
     "released_at": "2021-04-23"
   },
   "sstx": {
@@ -1635,32 +1635,32 @@
     "name": "Strixhaven: School of Mages Minigames",
     "released_at": "2021-04-23"
   },
-  "astx": {
-    "name": "Strixhaven Art Series",
+  "sta": {
+    "name": "Strixhaven Mystical Archive",
     "released_at": "2021-04-23"
   },
   "c21": {
     "name": "Commander 2021",
     "released_at": "2021-04-23"
   },
-  "stx": {
-    "name": "Strixhaven: School of Mages",
-    "released_at": "2021-04-23"
-  },
   "oc21": {
     "name": "Commander 2021 Display Commanders",
     "released_at": "2021-04-23"
   },
-  "sta": {
-    "name": "Strixhaven Mystical Archive",
+  "stx": {
+    "name": "Strixhaven: School of Mages",
     "released_at": "2021-04-23"
   },
-  "tsr": {
-    "name": "Time Spiral Remastered",
-    "released_at": "2021-03-19"
+  "astx": {
+    "name": "Strixhaven Art Series",
+    "released_at": "2021-04-23"
   },
   "ttsr": {
     "name": "Time Spiral Remastered Tokens",
+    "released_at": "2021-03-19"
+  },
+  "tsr": {
+    "name": "Time Spiral Remastered",
     "released_at": "2021-03-19"
   },
   "ha4": {
@@ -1679,16 +1679,12 @@
     "name": "Kaldheim Substitute Cards",
     "released_at": "2021-02-05"
   },
-  "akhm": {
-    "name": "Kaldheim Art Series",
-    "released_at": "2021-02-05"
-  },
   "tkhm": {
     "name": "Kaldheim Tokens",
     "released_at": "2021-02-05"
   },
-  "khm": {
-    "name": "Kaldheim",
+  "akhm": {
+    "name": "Kaldheim Art Series",
     "released_at": "2021-02-05"
   },
   "khc": {
@@ -1697,6 +1693,10 @@
   },
   "tkhc": {
     "name": "Kaldheim Commander Tokens",
+    "released_at": "2021-02-05"
+  },
+  "khm": {
+    "name": "Kaldheim",
     "released_at": "2021-02-05"
   },
   "pl21": {
@@ -1711,16 +1711,16 @@
     "name": "Commander Collection: Green",
     "released_at": "2020-12-04"
   },
-  "tcmr": {
-    "name": "Commander Legends Tokens",
-    "released_at": "2020-11-20"
-  },
   "cmr": {
     "name": "Commander Legends",
     "released_at": "2020-11-20"
   },
   "pcmr": {
     "name": "Commander Legends Promos",
+    "released_at": "2020-11-20"
+  },
+  "tcmr": {
+    "name": "Commander Legends Tokens",
     "released_at": "2020-11-20"
   },
   "klr": {
@@ -1739,40 +1739,40 @@
     "name": "Zendikar Rising Commander Tokens",
     "released_at": "2020-09-25"
   },
-  "znc": {
-    "name": "Zendikar Rising Commander",
+  "tznr": {
+    "name": "Zendikar Rising Tokens",
     "released_at": "2020-09-25"
   },
   "sznr": {
     "name": "Zendikar Rising Substitute Cards",
     "released_at": "2020-09-25"
   },
-  "tznr": {
-    "name": "Zendikar Rising Tokens",
-    "released_at": "2020-09-25"
-  },
-  "mznr": {
-    "name": "Zendikar Rising Minigames",
-    "released_at": "2020-09-25"
-  },
   "aznr": {
     "name": "Zendikar Rising Art Series",
-    "released_at": "2020-09-25"
-  },
-  "zne": {
-    "name": "Zendikar Rising Expeditions",
     "released_at": "2020-09-25"
   },
   "znr": {
     "name": "Zendikar Rising",
     "released_at": "2020-09-25"
   },
-  "akr": {
-    "name": "Amonkhet Remastered",
-    "released_at": "2020-08-13"
+  "mznr": {
+    "name": "Zendikar Rising Minigames",
+    "released_at": "2020-09-25"
+  },
+  "zne": {
+    "name": "Zendikar Rising Expeditions",
+    "released_at": "2020-09-25"
+  },
+  "znc": {
+    "name": "Zendikar Rising Commander",
+    "released_at": "2020-09-25"
   },
   "anb": {
     "name": "Arena Beginner Set",
+    "released_at": "2020-08-13"
+  },
+  "akr": {
+    "name": "Amonkhet Remastered",
     "released_at": "2020-08-13"
   },
   "2xm": {
@@ -1875,12 +1875,12 @@
     "name": "Theros Beyond Death",
     "released_at": "2020-01-24"
   },
-  "j20": {
-    "name": "Judge Gift Cards 2020",
-    "released_at": "2020-01-01"
-  },
   "pf20": {
     "name": "MagicFest 2020",
+    "released_at": "2020-01-01"
+  },
+  "j20": {
+    "name": "Judge Gift Cards 2020",
     "released_at": "2020-01-01"
   },
   "sld": {
@@ -1907,12 +1907,12 @@
     "name": "Ponies: The Galloping",
     "released_at": "2019-10-22"
   },
-  "teld": {
-    "name": "Throne of Eldraine Tokens",
-    "released_at": "2019-10-04"
-  },
   "peld": {
     "name": "Throne of Eldraine Promos",
+    "released_at": "2019-10-04"
+  },
+  "teld": {
+    "name": "Throne of Eldraine Tokens",
     "released_at": "2019-10-04"
   },
   "eld": {
@@ -1923,12 +1923,12 @@
     "name": "Planeswalker Championship Promos",
     "released_at": "2019-10-01"
   },
-  "oc19": {
-    "name": "Commander 2019 Oversized",
-    "released_at": "2019-08-23"
-  },
   "c19": {
     "name": "Commander 2019",
+    "released_at": "2019-08-23"
+  },
+  "oc19": {
+    "name": "Commander 2019 Oversized",
     "released_at": "2019-08-23"
   },
   "tc19": {
@@ -1943,12 +1943,12 @@
     "name": "San Diego Comic-Con 2019",
     "released_at": "2019-07-18"
   },
-  "ppp1": {
-    "name": "M20 Promo Packs",
-    "released_at": "2019-07-12"
-  },
   "tm20": {
     "name": "Core Set 2020 Tokens",
+    "released_at": "2019-07-12"
+  },
+  "ppp1": {
+    "name": "M20 Promo Packs",
     "released_at": "2019-07-12"
   },
   "pm20": {
@@ -2035,32 +2035,32 @@
     "name": "Ultimate Masters Tokens",
     "released_at": "2018-12-07"
   },
-  "gnt": {
-    "name": "Game Night",
-    "released_at": "2018-11-16"
-  },
   "g18": {
     "name": "M19 Gift Pack",
+    "released_at": "2018-11-16"
+  },
+  "gnt": {
+    "name": "Game Night",
     "released_at": "2018-11-16"
   },
   "prwk": {
     "name": "GRN Ravnica Weekend",
     "released_at": "2018-11-09"
   },
-  "tgk1": {
-    "name": "GRN Guild Kit Tokens",
-    "released_at": "2018-11-02"
-  },
   "gk1": {
     "name": "GRN Guild Kit",
     "released_at": "2018-11-02"
   },
-  "tgrn": {
-    "name": "Guilds of Ravnica Tokens",
-    "released_at": "2018-10-05"
+  "tgk1": {
+    "name": "GRN Guild Kit Tokens",
+    "released_at": "2018-11-02"
   },
   "pgrn": {
     "name": "Guilds of Ravnica Promos",
+    "released_at": "2018-10-05"
+  },
+  "tgrn": {
+    "name": "Guilds of Ravnica Tokens",
     "released_at": "2018-10-05"
   },
   "grn": {
@@ -2115,12 +2115,12 @@
     "name": "Core Set 2019 Promos",
     "released_at": "2018-07-13"
   },
-  "pss3": {
-    "name": "M19 Standard Showdown",
-    "released_at": "2018-07-13"
-  },
   "tm19": {
     "name": "Core Set 2019 Tokens",
+    "released_at": "2018-07-13"
+  },
+  "pss3": {
+    "name": "M19 Standard Showdown",
     "released_at": "2018-07-13"
   },
   "m19": {
@@ -2143,10 +2143,6 @@
     "name": "Battlebond Tokens",
     "released_at": "2018-06-08"
   },
-  "tcm2": {
-    "name": "Commander Anthology Volume II Tokens",
-    "released_at": "2018-06-08"
-  },
   "cm2": {
     "name": "Commander Anthology Volume II",
     "released_at": "2018-06-08"
@@ -2155,24 +2151,28 @@
     "name": "Battlebond",
     "released_at": "2018-06-08"
   },
+  "tcm2": {
+    "name": "Commander Anthology Volume II Tokens",
+    "released_at": "2018-06-08"
+  },
   "pdom": {
     "name": "Dominaria Promos",
-    "released_at": "2018-04-27"
-  },
-  "dom": {
-    "name": "Dominaria",
     "released_at": "2018-04-27"
   },
   "tdom": {
     "name": "Dominaria Tokens",
     "released_at": "2018-04-27"
   },
-  "tddu": {
-    "name": "Duel Decks: Elves vs. Inventors Tokens",
-    "released_at": "2018-04-06"
+  "dom": {
+    "name": "Dominaria",
+    "released_at": "2018-04-27"
   },
   "ddu": {
     "name": "Duel Decks: Elves vs. Inventors",
+    "released_at": "2018-04-06"
+  },
+  "tddu": {
+    "name": "Duel Decks: Elves vs. Inventors Tokens",
     "released_at": "2018-04-06"
   },
   "a25": {
@@ -2227,16 +2227,16 @@
     "name": "Iconic Masters Tokens",
     "released_at": "2017-11-29"
   },
-  "v17": {
-    "name": "From the Vault: Transform",
+  "pxtc": {
+    "name": "XLN Treasure Chest",
     "released_at": "2017-11-24"
   },
   "e02": {
     "name": "Explorers of Ixalan",
     "released_at": "2017-11-24"
   },
-  "pxtc": {
-    "name": "XLN Treasure Chest",
+  "v17": {
+    "name": "From the Vault: Transform",
     "released_at": "2017-11-24"
   },
   "ima": {
@@ -2387,16 +2387,16 @@
     "name": "Friday Night Magic 2017",
     "released_at": "2017-01-01"
   },
+  "opca": {
+    "name": "Planechase Anthology Planes",
+    "released_at": "2016-11-25"
+  },
   "tpca": {
     "name": "Planechase Anthology Tokens",
     "released_at": "2016-11-25"
   },
   "pca": {
     "name": "Planechase Anthology",
-    "released_at": "2016-11-25"
-  },
-  "opca": {
-    "name": "Planechase Anthology Planes",
     "released_at": "2016-11-25"
   },
   "pz2": {
@@ -2407,17 +2407,13 @@
     "name": "Commander 2016 Oversized",
     "released_at": "2016-11-11"
   },
-  "tc16": {
-    "name": "Commander 2016 Tokens",
-    "released_at": "2016-11-11"
-  },
   "c16": {
     "name": "Commander 2016",
     "released_at": "2016-11-11"
   },
-  "ps16": {
-    "name": "San Diego Comic-Con 2016",
-    "released_at": "2016-10-01"
+  "tc16": {
+    "name": "Commander 2016 Tokens",
+    "released_at": "2016-11-11"
   },
   "pkld": {
     "name": "Kaladesh Promos",
@@ -2455,20 +2451,24 @@
     "name": "Eldritch Moon Promos",
     "released_at": "2016-07-22"
   },
-  "emn": {
-    "name": "Eldritch Moon",
-    "released_at": "2016-07-22"
-  },
   "temn": {
     "name": "Eldritch Moon Tokens",
     "released_at": "2016-07-22"
   },
-  "ema": {
-    "name": "Eternal Masters",
-    "released_at": "2016-06-10"
+  "emn": {
+    "name": "Eldritch Moon",
+    "released_at": "2016-07-22"
+  },
+  "ps16": {
+    "name": "San Diego Comic-Con 2016",
+    "released_at": "2016-07-20"
   },
   "tema": {
     "name": "Eternal Masters Tokens",
+    "released_at": "2016-06-10"
+  },
+  "ema": {
+    "name": "Eternal Masters",
     "released_at": "2016-06-10"
   },
   "psoi": {
@@ -2519,16 +2519,16 @@
     "name": "Legendary Cube Prize Pack",
     "released_at": "2015-11-18"
   },
-  "tc15": {
-    "name": "Commander 2015 Tokens",
-    "released_at": "2015-11-13"
-  },
   "c15": {
     "name": "Commander 2015",
     "released_at": "2015-11-13"
   },
   "oc15": {
     "name": "Commander 2015 Oversized",
+    "released_at": "2015-11-13"
+  },
+  "tc15": {
+    "name": "Commander 2015 Tokens",
     "released_at": "2015-11-13"
   },
   "tbfz": {
@@ -2543,12 +2543,12 @@
     "name": "BFZ Standard Series",
     "released_at": "2015-10-02"
   },
-  "bfz": {
-    "name": "Battle for Zendikar",
-    "released_at": "2015-10-02"
-  },
   "exp": {
     "name": "Zendikar Expeditions",
+    "released_at": "2015-10-02"
+  },
+  "bfz": {
+    "name": "Battle for Zendikar",
     "released_at": "2015-10-02"
   },
   "ddp": {
@@ -2599,12 +2599,12 @@
     "name": "Dragons of Tarkir Promos",
     "released_at": "2015-03-27"
   },
-  "dtk": {
-    "name": "Dragons of Tarkir",
-    "released_at": "2015-03-27"
-  },
   "tdtk": {
     "name": "Dragons of Tarkir Tokens",
+    "released_at": "2015-03-27"
+  },
+  "dtk": {
+    "name": "Dragons of Tarkir",
     "released_at": "2015-03-27"
   },
   "ddo": {
@@ -2655,24 +2655,24 @@
     "name": "Duel Decks Anthology: Garruk vs. Liliana Tokens",
     "released_at": "2014-12-05"
   },
-  "tevg": {
-    "name": "Duel Decks Anthology: Elves vs. Goblins Tokens",
-    "released_at": "2014-12-05"
-  },
   "gvl": {
     "name": "Duel Decks Anthology: Garruk vs. Liliana",
     "released_at": "2014-12-05"
   },
-  "dvd": {
-    "name": "Duel Decks Anthology: Divine vs. Demonic",
+  "tevg": {
+    "name": "Duel Decks Anthology: Elves vs. Goblins Tokens",
+    "released_at": "2014-12-05"
+  },
+  "jvc": {
+    "name": "Duel Decks Anthology: Jace vs. Chandra",
     "released_at": "2014-12-05"
   },
   "evg": {
     "name": "Duel Decks Anthology: Elves vs. Goblins",
     "released_at": "2014-12-05"
   },
-  "jvc": {
-    "name": "Duel Decks Anthology: Jace vs. Chandra",
+  "dvd": {
+    "name": "Duel Decks Anthology: Divine vs. Demonic",
     "released_at": "2014-12-05"
   },
   "oc14": {
@@ -2691,12 +2691,12 @@
     "name": "Khans of Tarkir Promos",
     "released_at": "2014-09-26"
   },
-  "tktk": {
-    "name": "Khans of Tarkir Tokens",
-    "released_at": "2014-09-26"
-  },
   "ktk": {
     "name": "Khans of Tarkir",
+    "released_at": "2014-09-26"
+  },
+  "tktk": {
+    "name": "Khans of Tarkir Tokens",
     "released_at": "2014-09-26"
   },
   "ddn": {
@@ -2707,16 +2707,16 @@
     "name": "From the Vault: Annihilation",
     "released_at": "2014-08-22"
   },
-  "m15": {
-    "name": "Magic 2015",
-    "released_at": "2014-07-18"
-  },
   "cp1": {
     "name": "Magic 2015 Clash Pack",
     "released_at": "2014-07-18"
   },
   "tm15": {
     "name": "Magic 2015 Tokens",
+    "released_at": "2014-07-18"
+  },
+  "m15": {
+    "name": "Magic 2015",
     "released_at": "2014-07-18"
   },
   "pm15": {
@@ -2743,32 +2743,32 @@
     "name": "Conspiracy Promos",
     "released_at": "2014-06-06"
   },
-  "tcns": {
-    "name": "Conspiracy Tokens",
-    "released_at": "2014-06-06"
-  },
   "cns": {
     "name": "Conspiracy",
     "released_at": "2014-06-06"
   },
-  "md1": {
-    "name": "Modern Event Deck 2014",
-    "released_at": "2014-05-30"
+  "tcns": {
+    "name": "Conspiracy Tokens",
+    "released_at": "2014-06-06"
   },
   "tmd1": {
     "name": "Modern Event Deck 2014 Tokens",
+    "released_at": "2014-05-30"
+  },
+  "md1": {
+    "name": "Modern Event Deck 2014",
     "released_at": "2014-05-30"
   },
   "tdag": {
     "name": "Defeat a God",
     "released_at": "2014-05-25"
   },
-  "jou": {
-    "name": "Journey into Nyx",
-    "released_at": "2014-05-02"
-  },
   "tjou": {
     "name": "Journey into Nyx Tokens",
+    "released_at": "2014-05-02"
+  },
+  "jou": {
+    "name": "Journey into Nyx",
     "released_at": "2014-05-02"
   },
   "thp3": {
@@ -2791,12 +2791,12 @@
     "name": "Battle the Horde",
     "released_at": "2014-03-01"
   },
-  "thp2": {
-    "name": "Born of the Gods Hero's Path",
-    "released_at": "2014-02-07"
-  },
   "tbng": {
     "name": "Born of the Gods Tokens",
+    "released_at": "2014-02-07"
+  },
+  "thp2": {
+    "name": "Born of the Gods Hero's Path",
     "released_at": "2014-02-07"
   },
   "bng": {
@@ -2831,12 +2831,12 @@
     "name": "Face the Hydra",
     "released_at": "2013-10-19"
   },
-  "thp1": {
-    "name": "Theros Hero's Path",
-    "released_at": "2013-09-27"
-  },
   "tths": {
     "name": "Theros Tokens",
+    "released_at": "2013-09-27"
+  },
+  "thp1": {
+    "name": "Theros Hero's Path",
     "released_at": "2013-09-27"
   },
   "ths": {
@@ -2859,12 +2859,12 @@
     "name": "From the Vault: Twenty",
     "released_at": "2013-08-23"
   },
-  "m14": {
-    "name": "Magic 2014",
-    "released_at": "2013-07-19"
-  },
   "tm14": {
     "name": "Magic 2014 Tokens",
+    "released_at": "2013-07-19"
+  },
+  "m14": {
+    "name": "Magic 2014",
     "released_at": "2013-07-19"
   },
   "pm14": {
@@ -2927,12 +2927,12 @@
     "name": "League Tokens 2013",
     "released_at": "2013-01-01"
   },
-  "f13": {
-    "name": "Friday Night Magic 2013",
-    "released_at": "2013-01-01"
-  },
   "j13": {
     "name": "Judge Gift Cards 2013",
+    "released_at": "2013-01-01"
+  },
+  "f13": {
+    "name": "Friday Night Magic 2013",
     "released_at": "2013-01-01"
   },
   "ocm1": {
@@ -2955,12 +2955,12 @@
     "name": "Return to Ravnica Tokens",
     "released_at": "2012-10-05"
   },
-  "tddj": {
-    "name": "Duel Decks: Izzet vs. Golgari Tokens",
-    "released_at": "2012-09-07"
-  },
   "ddj": {
     "name": "Duel Decks: Izzet vs. Golgari",
+    "released_at": "2012-09-07"
+  },
+  "tddj": {
+    "name": "Duel Decks: Izzet vs. Golgari Tokens",
     "released_at": "2012-09-07"
   },
   "v12": {
@@ -3075,12 +3075,12 @@
     "name": "From the Vault: Legends",
     "released_at": "2011-08-26"
   },
-  "tm12": {
-    "name": "Magic 2012 Tokens",
-    "released_at": "2011-07-15"
-  },
   "m12": {
     "name": "Magic 2012",
+    "released_at": "2011-07-15"
+  },
+  "tm12": {
+    "name": "Magic 2012 Tokens",
     "released_at": "2011-07-15"
   },
   "pm12": {
@@ -3115,20 +3115,20 @@
     "name": "New Phyrexia Promos",
     "released_at": "2011-05-12"
   },
-  "tddg": {
-    "name": "Duel Decks: Knights vs. Dragons Tokens",
-    "released_at": "2011-04-01"
-  },
   "ddg": {
     "name": "Duel Decks: Knights vs. Dragons",
     "released_at": "2011-04-01"
   },
-  "mbs": {
-    "name": "Mirrodin Besieged",
-    "released_at": "2011-02-04"
+  "tddg": {
+    "name": "Duel Decks: Knights vs. Dragons Tokens",
+    "released_at": "2011-04-01"
   },
   "tmbs": {
     "name": "Mirrodin Besieged Tokens",
+    "released_at": "2011-02-04"
+  },
+  "mbs": {
+    "name": "Mirrodin Besieged",
     "released_at": "2011-02-04"
   },
   "pmbs": {
@@ -3151,24 +3151,24 @@
     "name": "Duels of the Planeswalkers 2012 Promos",
     "released_at": "2011-01-01"
   },
-  "g11": {
-    "name": "Judge Gift Cards 2011",
-    "released_at": "2011-01-01"
-  },
-  "p11": {
-    "name": "Magic Player Rewards 2011",
+  "ps11": {
+    "name": "Salvat 2011",
     "released_at": "2011-01-01"
   },
   "f11": {
     "name": "Friday Night Magic 2011",
     "released_at": "2011-01-01"
   },
-  "ps11": {
-    "name": "Salvat 2011",
-    "released_at": "2011-01-01"
-  },
   "olgc": {
     "name": "Legacy Championship",
+    "released_at": "2011-01-01"
+  },
+  "g11": {
+    "name": "Judge Gift Cards 2011",
+    "released_at": "2011-01-01"
+  },
+  "p11": {
+    "name": "Magic Player Rewards 2011",
     "released_at": "2011-01-01"
   },
   "pd2": {
@@ -3203,12 +3203,12 @@
     "name": "From the Vault: Relics",
     "released_at": "2010-08-27"
   },
-  "tm11": {
-    "name": "Magic 2011 Tokens",
-    "released_at": "2010-07-16"
-  },
   "m11": {
     "name": "Magic 2011",
+    "released_at": "2010-07-16"
+  },
+  "tm11": {
+    "name": "Magic 2011 Tokens",
     "released_at": "2010-07-16"
   },
   "pm11": {
@@ -3231,32 +3231,32 @@
     "name": "Rise of the Eldrazi Promos",
     "released_at": "2010-04-23"
   },
-  "roe": {
-    "name": "Rise of the Eldrazi",
-    "released_at": "2010-04-23"
-  },
   "troe": {
     "name": "Rise of the Eldrazi Tokens",
     "released_at": "2010-04-23"
   },
-  "tdde": {
-    "name": "Duel Decks: Phyrexia vs. the Coalition Tokens",
-    "released_at": "2010-03-19"
+  "roe": {
+    "name": "Rise of the Eldrazi",
+    "released_at": "2010-04-23"
   },
   "dde": {
     "name": "Duel Decks: Phyrexia vs. the Coalition",
+    "released_at": "2010-03-19"
+  },
+  "tdde": {
+    "name": "Duel Decks: Phyrexia vs. the Coalition Tokens",
     "released_at": "2010-03-19"
   },
   "pwwk": {
     "name": "Worldwake Promos",
     "released_at": "2010-02-05"
   },
-  "wwk": {
-    "name": "Worldwake",
-    "released_at": "2010-02-05"
-  },
   "twwk": {
     "name": "Worldwake Tokens",
+    "released_at": "2010-02-05"
+  },
+  "wwk": {
+    "name": "Worldwake",
     "released_at": "2010-02-05"
   },
   "pdp10": {
@@ -3271,12 +3271,12 @@
     "name": "Magic Player Rewards 2010",
     "released_at": "2010-01-01"
   },
-  "f10": {
-    "name": "Friday Night Magic 2010",
-    "released_at": "2010-01-01"
-  },
   "g10": {
     "name": "Judge Gift Cards 2010",
+    "released_at": "2010-01-01"
+  },
+  "f10": {
+    "name": "Friday Night Magic 2010",
     "released_at": "2010-01-01"
   },
   "h09": {
@@ -3295,12 +3295,12 @@
     "name": "Zendikar Promos",
     "released_at": "2009-10-02"
   },
-  "zen": {
-    "name": "Zendikar",
-    "released_at": "2009-10-02"
-  },
   "tzen": {
     "name": "Zendikar Tokens",
+    "released_at": "2009-10-02"
+  },
+  "zen": {
+    "name": "Zendikar",
     "released_at": "2009-10-02"
   },
   "me3": {
@@ -3323,12 +3323,12 @@
     "name": "From the Vault: Exiled",
     "released_at": "2009-08-28"
   },
-  "m10": {
-    "name": "Magic 2010",
-    "released_at": "2009-07-17"
-  },
   "tm10": {
     "name": "Magic 2010 Tokens",
+    "released_at": "2009-07-17"
+  },
+  "m10": {
+    "name": "Magic 2010",
     "released_at": "2009-07-17"
   },
   "pm10": {
@@ -3339,12 +3339,12 @@
     "name": "Alara Reborn Promos",
     "released_at": "2009-04-30"
   },
-  "tarb": {
-    "name": "Alara Reborn Tokens",
-    "released_at": "2009-04-30"
-  },
   "arb": {
     "name": "Alara Reborn",
+    "released_at": "2009-04-30"
+  },
+  "tarb": {
+    "name": "Alara Reborn Tokens",
     "released_at": "2009-04-30"
   },
   "tddc": {
@@ -3379,6 +3379,10 @@
     "name": "Magic Premiere Shop 2009",
     "released_at": "2009-01-01"
   },
+  "g09": {
+    "name": "Judge Gift Cards 2009",
+    "released_at": "2009-01-01"
+  },
   "p09": {
     "name": "Magic Player Rewards 2009",
     "released_at": "2009-01-01"
@@ -3387,28 +3391,24 @@
     "name": "Friday Night Magic 2009",
     "released_at": "2009-01-01"
   },
-  "g09": {
-    "name": "Judge Gift Cards 2009",
-    "released_at": "2009-01-01"
+  "tdd2": {
+    "name": "Duel Decks: Jace vs. Chandra Tokens",
+    "released_at": "2008-11-07"
   },
   "dd2": {
     "name": "Duel Decks: Jace vs. Chandra",
-    "released_at": "2008-11-07"
-  },
-  "tdd2": {
-    "name": "Duel Decks: Jace vs. Chandra Tokens",
     "released_at": "2008-11-07"
   },
   "pala": {
     "name": "Shards of Alara Promos",
     "released_at": "2008-10-03"
   },
-  "ala": {
-    "name": "Shards of Alara",
-    "released_at": "2008-10-03"
-  },
   "tala": {
     "name": "Shards of Alara Tokens",
+    "released_at": "2008-10-03"
+  },
+  "ala": {
+    "name": "Shards of Alara",
     "released_at": "2008-10-03"
   },
   "me2": {
@@ -3463,16 +3463,16 @@
     "name": "Magic Premiere Shop 2008",
     "released_at": "2008-01-01"
   },
-  "g08": {
-    "name": "Judge Gift Cards 2008",
+  "f08": {
+    "name": "Friday Night Magic 2008",
     "released_at": "2008-01-01"
   },
   "p08": {
     "name": "Magic Player Rewards 2008",
     "released_at": "2008-01-01"
   },
-  "f08": {
-    "name": "Friday Night Magic 2008",
+  "g08": {
+    "name": "Judge Gift Cards 2008",
     "released_at": "2008-01-01"
   },
   "tdd1": {
@@ -3487,12 +3487,12 @@
     "name": "Lorwyn Promos",
     "released_at": "2007-10-12"
   },
-  "lrw": {
-    "name": "Lorwyn",
-    "released_at": "2007-10-12"
-  },
   "tlrw": {
     "name": "Lorwyn Tokens",
+    "released_at": "2007-10-12"
+  },
+  "lrw": {
+    "name": "Lorwyn",
     "released_at": "2007-10-12"
   },
   "me1": {
@@ -3535,20 +3535,20 @@
     "name": "Planar Chaos",
     "released_at": "2007-02-02"
   },
-  "f07": {
-    "name": "Friday Night Magic 2007",
-    "released_at": "2007-01-01"
-  },
-  "pmps07": {
-    "name": "Magic Premiere Shop 2007",
+  "p07": {
+    "name": "Magic Player Rewards 2007",
     "released_at": "2007-01-01"
   },
   "g07": {
     "name": "Judge Gift Cards 2007",
     "released_at": "2007-01-01"
   },
-  "p07": {
-    "name": "Magic Player Rewards 2007",
+  "f07": {
+    "name": "Friday Night Magic 2007",
+    "released_at": "2007-01-01"
+  },
+  "pmps07": {
+    "name": "Magic Premiere Shop 2007",
     "released_at": "2007-01-01"
   },
   "hho": {
@@ -3559,12 +3559,12 @@
     "name": "Time Spiral Promos",
     "released_at": "2006-10-06"
   },
-  "tsb": {
-    "name": "Time Spiral Timeshifted",
-    "released_at": "2006-10-06"
-  },
   "tsp": {
     "name": "Time Spiral",
+    "released_at": "2006-10-06"
+  },
+  "tsb": {
+    "name": "Time Spiral Timeshifted",
     "released_at": "2006-10-06"
   },
   "pcsp": {
@@ -3611,6 +3611,10 @@
     "name": "Junior APAC Series",
     "released_at": "2006-01-01"
   },
+  "p06": {
+    "name": "Magic Player Rewards 2006",
+    "released_at": "2006-01-01"
+  },
   "dci": {
     "name": "DCI Promos",
     "released_at": "2006-01-01"
@@ -3619,28 +3623,24 @@
     "name": "Hachette UK",
     "released_at": "2006-01-01"
   },
-  "f06": {
-    "name": "Friday Night Magic 2006",
-    "released_at": "2006-01-01"
-  },
   "g06": {
     "name": "Judge Gift Cards 2006",
     "released_at": "2006-01-01"
   },
-  "p06": {
-    "name": "Magic Player Rewards 2006",
+  "f06": {
+    "name": "Friday Night Magic 2006",
     "released_at": "2006-01-01"
   },
   "p2hg": {
     "name": "Two-Headed Giant Tournament",
     "released_at": "2005-12-09"
   },
-  "pmps": {
-    "name": "Magic Premiere Shop 2005",
-    "released_at": "2005-10-07"
-  },
   "prav": {
     "name": "Ravnica: City of Guilds Promos",
+    "released_at": "2005-10-07"
+  },
+  "pmps": {
+    "name": "Magic Premiere Shop 2005",
     "released_at": "2005-10-07"
   },
   "rav": {
@@ -3687,12 +3687,12 @@
     "name": "Friday Night Magic 2005",
     "released_at": "2005-01-01"
   },
-  "g05": {
-    "name": "Judge Gift Cards 2005",
-    "released_at": "2005-01-01"
-  },
   "p05": {
     "name": "Magic Player Rewards 2005",
+    "released_at": "2005-01-01"
+  },
+  "g05": {
+    "name": "Judge Gift Cards 2005",
     "released_at": "2005-01-01"
   },
   "punh": {
@@ -3735,16 +3735,16 @@
     "name": "Arena League 2004",
     "released_at": "2004-01-01"
   },
+  "p04": {
+    "name": "Magic Player Rewards 2004",
+    "released_at": "2004-01-01"
+  },
   "g04": {
     "name": "Judge Gift Cards 2004",
     "released_at": "2004-01-01"
   },
   "f04": {
     "name": "Friday Night Magic 2004",
-    "released_at": "2004-01-01"
-  },
-  "p04": {
-    "name": "Magic Player Rewards 2004",
     "released_at": "2004-01-01"
   },
   "pmrd": {
@@ -3795,20 +3795,20 @@
     "name": "Arena League 2003",
     "released_at": "2003-01-01"
   },
-  "p03": {
-    "name": "Magic Player Rewards 2003",
+  "g03": {
+    "name": "Judge Gift Cards 2003",
     "released_at": "2003-01-01"
   },
-  "f03": {
-    "name": "Friday Night Magic 2003",
+  "p03": {
+    "name": "Magic Player Rewards 2003",
     "released_at": "2003-01-01"
   },
   "ovnt": {
     "name": "Vintage Championship",
     "released_at": "2003-01-01"
   },
-  "g03": {
-    "name": "Judge Gift Cards 2003",
+  "f03": {
+    "name": "Friday Night Magic 2003",
     "released_at": "2003-01-01"
   },
   "wc02": {
@@ -3851,16 +3851,16 @@
     "name": "Arena League 2002",
     "released_at": "2002-01-01"
   },
-  "g02": {
-    "name": "Judge Gift Cards 2002",
+  "f02": {
+    "name": "Friday Night Magic 2002",
     "released_at": "2002-01-01"
   },
   "pr2": {
     "name": "Magic Player Rewards 2002",
     "released_at": "2002-01-01"
   },
-  "f02": {
-    "name": "Friday Night Magic 2002",
+  "g02": {
+    "name": "Judge Gift Cards 2002",
     "released_at": "2002-01-01"
   },
   "dkm": {
@@ -3907,16 +3907,16 @@
     "name": "Arena League 2001",
     "released_at": "2001-01-01"
   },
+  "g01": {
+    "name": "Judge Gift Cards 2001",
+    "released_at": "2001-01-01"
+  },
   "mpr": {
     "name": "Magic Player Rewards 2001",
     "released_at": "2001-01-01"
   },
   "f01": {
     "name": "Friday Night Magic 2001",
-    "released_at": "2001-01-01"
-  },
-  "g01": {
-    "name": "Judge Gift Cards 2001",
     "released_at": "2001-01-01"
   },
   "pinv": {
@@ -3991,12 +3991,12 @@
     "name": "Wizards of the Coast Online Store",
     "released_at": "1999-09-04"
   },
-  "wc99": {
-    "name": "World Championship Decks 1999",
-    "released_at": "1999-08-04"
-  },
   "pwor": {
     "name": "World Championship Promos",
+    "released_at": "1999-08-04"
+  },
+  "wc99": {
+    "name": "World Championship Decks 1999",
     "released_at": "1999-08-04"
   },
   "pgru": {
@@ -4115,12 +4115,12 @@
     "name": "Oversized League Prizes",
     "released_at": "1997-05-30"
   },
-  "pvan": {
-    "name": "Vanguard Series",
-    "released_at": "1997-05-01"
-  },
   "por": {
     "name": "Portal",
+    "released_at": "1997-05-01"
+  },
+  "pvan": {
+    "name": "Vanguard Series",
     "released_at": "1997-05-01"
   },
   "pmic": {
@@ -4163,12 +4163,12 @@
     "name": "Arena League 1996",
     "released_at": "1996-08-02"
   },
-  "plgm": {
-    "name": "DCI Legend Membership",
-    "released_at": "1996-07-01"
-  },
   "rqs": {
     "name": "Rivals Quick Start Set",
+    "released_at": "1996-07-01"
+  },
+  "plgm": {
+    "name": "DCI Legend Membership",
     "released_at": "1996-07-01"
   },
   "all": {
@@ -4187,20 +4187,20 @@
     "name": "Homelands",
     "released_at": "1995-10-01"
   },
-  "rin": {
-    "name": "Rinascimento",
-    "released_at": "1995-08-01"
-  },
   "ren": {
     "name": "Renaissance",
     "released_at": "1995-08-01"
   },
-  "chr": {
-    "name": "Chronicles",
-    "released_at": "1995-07-01"
+  "rin": {
+    "name": "Rinascimento",
+    "released_at": "1995-08-01"
   },
   "bchr": {
     "name": "Chronicles Foreign Black Border",
+    "released_at": "1995-07-01"
+  },
+  "chr": {
+    "name": "Chronicles",
     "released_at": "1995-07-01"
   },
   "ice": {
@@ -4243,12 +4243,12 @@
     "name": "Legends",
     "released_at": "1994-06-01"
   },
-  "fbb": {
-    "name": "Foreign Black Border",
-    "released_at": "1994-04-11"
-  },
   "3ed": {
     "name": "Revised Edition",
+    "released_at": "1994-04-11"
+  },
+  "fbb": {
+    "name": "Foreign Black Border",
     "released_at": "1994-04-11"
   },
   "atq": {
