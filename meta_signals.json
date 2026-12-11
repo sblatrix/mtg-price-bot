@@ -1,5 +1,18 @@
 [
   {
+    "name": "Chrome Mox",
+    "format": "legacy",
+    "rarity": "rare",
+    "pct_of_decks": 10,
+    "pct_change": 10,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-11T22:31:12.954894+00:00",
+    "url": "https://www.mtggoldfish.com/price/mirrodin/152/chrome-mox#paper",
+    "summary": "Nouvelle entrée en legacy : 10% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
     "name": "Shadowspear",
     "format": "modern",
     "rarity": "rare",
@@ -2584,19 +2597,6 @@
     "detected_at": "2026-09-08T10:09:15.686110+00:00",
     "url": "https://www.mtggoldfish.com/price/lost-caverns-of-ixalan-commander/216/blasphemous-act#paper",
     "summary": "Nouvelle entrée en commander : 17% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Sunderflock",
-    "format": "standard",
-    "rarity": "rare",
-    "pct_of_decks": 12,
-    "pct_change": 12,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-07T10:50:11.098064+00:00",
-    "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/74/sunderflock#paper",
-    "summary": "Nouvelle entrée en standard : 12% des decks du classement.",
     "source": "MTGGoldfish"
   }
 ]
