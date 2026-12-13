@@ -1,5 +1,18 @@
 [
   {
+    "name": "Endurance",
+    "format": "legacy",
+    "rarity": "mythic",
+    "pct_of_decks": 10,
+    "pct_change": 10,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-13T20:28:15.774329+00:00",
+    "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed-commander/51/endurance#paper",
+    "summary": "Nouvelle entrée en legacy : 10% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
     "name": "Chrome Mox",
     "format": "legacy",
     "rarity": "rare",
@@ -2584,19 +2597,6 @@
     "detected_at": "2026-09-08T10:09:15.686110+00:00",
     "url": "https://www.mtggoldfish.com/price/foundations/661/maelstrom-pulse#paper",
     "summary": "Nouvelle entrée en pioneer : 11% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Blasphemous Act",
-    "format": "commander",
-    "rarity": "rare",
-    "pct_of_decks": 17,
-    "pct_change": 17,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-08T10:09:15.686110+00:00",
-    "url": "https://www.mtggoldfish.com/price/lost-caverns-of-ixalan-commander/216/blasphemous-act#paper",
-    "summary": "Nouvelle entrée en commander : 17% des decks du classement.",
     "source": "MTGGoldfish"
   }
 ]
