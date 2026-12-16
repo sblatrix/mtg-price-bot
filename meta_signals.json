@@ -1,5 +1,31 @@
 [
   {
+    "name": "Day of Black Sun",
+    "format": "standard",
+    "rarity": "rare",
+    "pct_of_decks": 11,
+    "pct_change": 11,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-16T01:39:13.182160+00:00",
+    "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender/94/day-of-black-sun#paper",
+    "summary": "Nouvelle entrée en standard : 11% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Mox Amber",
+    "format": "pioneer",
+    "rarity": "mythic",
+    "pct_of_decks": 11,
+    "pct_change": 11,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-16T01:39:13.182160+00:00",
+    "url": "https://www.mtggoldfish.com/price/dominaria/224/mox-amber#paper",
+    "summary": "Nouvelle entrée en pioneer : 11% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
     "name": "Jeskai Revelation",
     "format": "standard",
     "rarity": "mythic",
@@ -2571,32 +2597,6 @@
     "detected_at": "2026-09-10T10:07:24.977539+00:00",
     "url": "https://www.mtggoldfish.com/price/edge-of-eternities/192/icetill-explorer#paper",
     "summary": "Nouvelle entrée en standard : 21% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Blasphemous Act",
-    "format": "commander",
-    "rarity": "rare",
-    "pct_of_decks": 18,
-    "pct_change": 18,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-10T10:07:24.977539+00:00",
-    "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed-commander/89/blasphemous-act#paper",
-    "summary": "Nouvelle entrée en commander : 18% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Winternight Stories",
-    "format": "standard",
-    "rarity": "rare",
-    "pct_of_decks": 13,
-    "pct_change": 13,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-09T10:12:08.957808+00:00",
-    "url": "https://www.mtggoldfish.com/price/tarkir-dragonstorm/67/winternight-stories#paper",
-    "summary": "Nouvelle entrée en standard : 13% des decks du classement.",
     "source": "MTGGoldfish"
   }
 ]

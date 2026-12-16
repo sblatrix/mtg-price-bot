@@ -14970,5 +14970,29 @@
   "Volatile Stormdrake|": {
     "rarity": "rare",
     "set": null
+  },
+  "Duress|ddc": {
+    "rarity": "common",
+    "set": "ddc"
+  },
+  "Nurturing Pixie [OTJ] (F)|": {
+    "rarity": null,
+    "set": null
+  },
+  "Hexing Squelcher [ECL] (F)|": {
+    "rarity": null,
+    "set": null
+  },
+  "Skullclamp|pip": {
+    "rarity": "uncommon",
+    "set": "pip"
+  },
+  "Phyrexian Arena <extended>|one": {
+    "rarity": null,
+    "set": "one"
+  },
+  "Legion's End|": {
+    "rarity": "rare",
+    "set": null
   }
 }
