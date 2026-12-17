@@ -1,6 +1,6 @@
 {
   "standard": {
-    "updated_at": "2026-12-16T16:22:38.238929+00:00",
+    "updated_at": "2026-12-17T11:58:24.070766+00:00",
     "entries": [
       {
         "name": "Spell Snare",
@@ -11,10 +11,10 @@
       },
       {
         "name": "Duress",
-        "set_code": "ddc",
+        "set_code": "dmr",
         "pct_of_decks": 36,
         "avg_copies": 3.0,
-        "url": "https://www.mtggoldfish.com/price/duel-decks-divine-vs-demonic/46/duress#paper"
+        "url": "https://www.mtggoldfish.com/price/dominaria-remastered/81/duress#paper"
       },
       {
         "name": "Flashfreeze",
@@ -81,10 +81,10 @@
       },
       {
         "name": "Disdainful Stroke",
-        "set_code": "khm",
+        "set_code": "ktk",
         "pct_of_decks": 24,
         "avg_copies": 1.2,
-        "url": "https://www.mtggoldfish.com/price/kaldheim/54/disdainful-stroke#paper"
+        "url": "https://www.mtggoldfish.com/price/khans-of-tarkir/37/disdainful-stroke#paper"
       },
       {
         "name": "No More Lies",
@@ -144,10 +144,10 @@
       },
       {
         "name": "Torpor Orb",
-        "set_code": "nph",
+        "set_code": "big",
         "pct_of_decks": 19,
         "avg_copies": 1.8,
-        "url": "https://www.mtggoldfish.com/price/new-phyrexia/162/torpor-orb#paper"
+        "url": "https://www.mtggoldfish.com/price/the-big-score/27/torpor-orb#paper"
       },
       {
         "name": "Practiced Offense <019d5524-cd71-77cc-9bb8-9324fe64d239>",
@@ -283,11 +283,11 @@
         "url": "https://www.mtggoldfish.com/price/edge-of-eternities/72/quantum-riddler-foil#paper"
       },
       {
-        "name": "Salt Vampire <019f61a8-5753-7d09-bf05-afffeadd8436>",
+        "name": "Salt Vampire <019f61a8-566b-7344-a6d2-07e7dd8638d9>",
         "set_code": "trk",
         "pct_of_decks": 12,
         "avg_copies": 3.1,
-        "url": "https://www.mtggoldfish.com/price/star-trek/417/salt-vampire-classic enterprise showcase#paper"
+        "url": "https://www.mtggoldfish.com/price/star-trek/127/salt-vampire#paper"
       },
       {
         "name": "Jeskai Revelation",
@@ -332,11 +332,11 @@
         "url": "https://www.mtggoldfish.com/price/reality-fracture/40/sphinx-of-false-conclusions#paper"
       },
       {
-        "name": "Nurturing Pixie [OTJ] (F)",
-        "set_code": null,
+        "name": "Nurturing Pixie",
+        "set_code": "otj",
         "pct_of_decks": 12,
         "avg_copies": 1.7,
-        "url": "https://www.mtggoldfish.com/price/outlaws-of-thunder-junction/20/nurturing-pixie-foil#paper"
+        "url": "https://www.mtggoldfish.com/price/outlaws-of-thunder-junction/20/nurturing-pixie#paper"
       },
       {
         "name": "Starfield Shepherd",
@@ -355,7 +355,7 @@
     ]
   },
   "modern": {
-    "updated_at": "2026-12-16T16:22:38.238929+00:00",
+    "updated_at": "2026-12-17T11:58:24.070766+00:00",
     "entries": [
       {
         "name": "Consign to Memory",
@@ -652,11 +652,11 @@
         "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed-commander/51/endurance#paper"
       },
       {
-        "name": "Inquisition of Kozilek",
+        "name": "Inquisition of Kozilek <borderless>",
         "set_code": "2x2",
         "pct_of_decks": 12,
         "avg_copies": 1.6,
-        "url": "https://www.mtggoldfish.com/price/double-masters-2022/80/inquisition-of-kozilek#paper"
+        "url": "https://www.mtggoldfish.com/price/double-masters-2022/355/inquisition-of-kozilek-borderless#paper"
       },
       {
         "name": "Thraben Charm",
@@ -687,11 +687,11 @@
         "url": "https://www.mtggoldfish.com/price/innistrad-midnight-hunt/257/pithing-needle#paper"
       },
       {
-        "name": "Street Wraith",
+        "name": "Street Wraith <retro>",
         "set_code": "dmr",
         "pct_of_decks": 11,
         "avg_copies": 3.9,
-        "url": "https://www.mtggoldfish.com/price/dominaria-remastered/102/street-wraith#paper"
+        "url": "https://www.mtggoldfish.com/price/dominaria-remastered/311/street-wraith-retro#paper"
       },
       {
         "name": "Captain James T. Kirk <019f6198-e834-7eef-8140-cee10f2350da>",
@@ -710,7 +710,7 @@
     ]
   },
   "pioneer": {
-    "updated_at": "2026-12-16T16:22:38.238929+00:00",
+    "updated_at": "2026-12-17T11:58:24.070766+00:00",
     "entries": [
       {
         "name": "Mystical Dispute",
@@ -756,10 +756,10 @@
       },
       {
         "name": "Duress",
-        "set_code": "ddc",
+        "set_code": "dmr",
         "pct_of_decks": 23,
         "avg_copies": 2.7,
-        "url": "https://www.mtggoldfish.com/price/duel-decks-divine-vs-demonic/46/duress#paper"
+        "url": "https://www.mtggoldfish.com/price/dominaria-remastered/81/duress#paper"
       },
       {
         "name": "Bitter Triumph <01a1793f-7454-7dd3-b6da-226e26d32f86>",
@@ -923,11 +923,11 @@
         "url": "https://www.mtggoldfish.com/price/innistrad-remastered/311/abrade-borderless#paper"
       },
       {
-        "name": "Salt Vampire <019f61a8-5753-7d09-bf05-afffeadd8436>",
+        "name": "Salt Vampire <019f61a8-566b-7344-a6d2-07e7dd8638d9>",
         "set_code": "trk",
         "pct_of_decks": 12,
         "avg_copies": 3.6,
-        "url": "https://www.mtggoldfish.com/price/star-trek/417/salt-vampire-classic enterprise showcase#paper"
+        "url": "https://www.mtggoldfish.com/price/star-trek/127/salt-vampire#paper"
       },
       {
         "name": "Unlicensed Hearse <showcase>",
@@ -1065,14 +1065,14 @@
     ]
   },
   "legacy": {
-    "updated_at": "2026-12-16T16:22:38.238929+00:00",
+    "updated_at": "2026-12-17T11:58:24.070766+00:00",
     "entries": [
       {
-        "name": "Force of Will <borderless>",
-        "set_code": "dmr",
+        "name": "Force of Will",
+        "set_code": "2xm",
         "pct_of_decks": 48,
         "avg_copies": 4.0,
-        "url": "https://www.mtggoldfish.com/price/dominaria-remastered/418/force-of-will-borderless#paper"
+        "url": "https://www.mtggoldfish.com/price/double-masters/51/force-of-will#paper"
       },
       {
         "name": "Brainstorm <01a0ab04-146c-74e4-a3eb-712d5f826054>",
@@ -1194,11 +1194,11 @@
         "url": "https://www.mtggoldfish.com/price/modern-horizons-3/49/wrath-of-the-skies#paper"
       },
       {
-        "name": "Hexing Squelcher [ECL] (F)",
-        "set_code": null,
+        "name": "Hexing Squelcher",
+        "set_code": "ecl",
         "pct_of_decks": 16,
         "avg_copies": 2.6,
-        "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/145/hexing-squelcher-foil#paper"
+        "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/145/hexing-squelcher#paper"
       },
       {
         "name": "Prismatic Ending",
@@ -1420,7 +1420,7 @@
     ]
   },
   "commander": {
-    "updated_at": "2026-12-16T16:22:38.238929+00:00",
+    "updated_at": "2026-12-17T11:58:24.070766+00:00",
     "entries": [
       {
         "name": "Sol Ring",
@@ -1465,11 +1465,11 @@
         "url": "https://www.mtggoldfish.com/price/dominaria-remastered/281/counterspell-retro#paper"
       },
       {
-        "name": "Fellwar Stone <01a0ab04-2912-7365-86f0-0673c34ceb3d>",
-        "set_code": "frc",
+        "name": "Fellwar Stone <019d4a1a-977c-7b91-9bdb-b20bc0201d4b>",
+        "set_code": "soc",
         "pct_of_decks": 23,
         "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/reality-fracture-commander/57/fellwar-stone#paper"
+        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven-commander/347/fellwar-stone#paper"
       },
       {
         "name": "Lightning Greaves <019edceb-dd2c-7fb4-9bf1-866da5e7b403>",
@@ -1486,11 +1486,11 @@
         "url": "https://www.mtggoldfish.com/price/star-trek-commander/460/cultivate-reprinted cards#paper"
       },
       {
-        "name": "Blasphemous Act",
-        "set_code": "tmc",
+        "name": "Blasphemous Act <019d4a1a-2d77-7b9c-8ece-baaa415eaaf3>",
+        "set_code": "soc",
         "pct_of_decks": 17,
         "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/teenage-mutant-ninja-turtles-commander/47/blasphemous-act#paper"
+        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven-commander/238/blasphemous-act#paper"
       },
       {
         "name": "Mind Stone <retro>",
@@ -1528,11 +1528,11 @@
         "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven-commander/239/chaos-warp#paper"
       },
       {
-        "name": "Nature's Lore <019d4a1a-5324-7918-947d-0b532326302b>",
-        "set_code": "soc",
+        "name": "Nature's Lore",
+        "set_code": "fic",
         "pct_of_decks": 14,
         "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven-commander/278/natures-lore#paper"
+        "url": "https://www.mtggoldfish.com/price/final-fantasy-commander/311/natures-lore#paper"
       },
       {
         "name": "Rampant Growth <01a188af-0774-78ab-9b5a-a52218c701c7>",
@@ -1578,10 +1578,10 @@
       },
       {
         "name": "Skullclamp",
-        "set_code": "pip",
+        "set_code": "fic",
         "pct_of_decks": 12,
         "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/fallout/238/skullclamp#paper"
+        "url": "https://www.mtggoldfish.com/price/final-fantasy-commander/355/skullclamp#paper"
       },
       {
         "name": "Arcane Denial",
@@ -1591,11 +1591,11 @@
         "url": "https://www.mtggoldfish.com/price/mystery-booster/288/arcane-denial#paper"
       },
       {
-        "name": "Solemn Simulacrum <019d4a1a-9dd6-79b1-8903-0e50688779ab>",
-        "set_code": "soc",
+        "name": "Solemn Simulacrum",
+        "set_code": "drc",
         "pct_of_decks": 11,
         "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven-commander/355/solemn-simulacrum#paper"
+        "url": "https://www.mtggoldfish.com/price/aetherdrift-commander/138/solemn-simulacrum#paper"
       },
       {
         "name": "Commander's Sphere",
@@ -1634,10 +1634,10 @@
       },
       {
         "name": "Kodama's Reach",
-        "set_code": "cmd",
+        "set_code": "znc",
         "pct_of_decks": 10,
         "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/commander/163/kodamas-reach#paper"
+        "url": "https://www.mtggoldfish.com/price/zendikar-rising-commander/73/kodamas-reach#paper"
       },
       {
         "name": "Three Visits",
@@ -1731,11 +1731,11 @@
         "url": "https://www.mtggoldfish.com/price/star-trek-commander/504/talisman-of-creativity-reprinted cards#paper"
       },
       {
-        "name": "Wayfarer's Bauble",
-        "set_code": "fic",
+        "name": "Wayfarer's Bauble <01a1793f-aa5f-73ff-8145-25e78ac5c5b4>",
+        "set_code": "trc",
         "pct_of_decks": 8,
         "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/final-fantasy-commander/372/wayfarers-bauble#paper"
+        "url": "https://www.mtggoldfish.com/price/star-trek-commander/511/wayfarers-bauble-reprinted cards#paper"
       },
       {
         "name": "Propaganda",
