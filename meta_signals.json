@@ -1,5 +1,18 @@
 [
   {
+    "name": "Chrome Mox",
+    "format": "legacy",
+    "rarity": "rare",
+    "pct_of_decks": 10,
+    "pct_change": 10,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-18T11:40:35.610924+00:00",
+    "url": "https://www.mtggoldfish.com/price/mirrodin/152/chrome-mox#paper",
+    "summary": "Nouvelle entrée en legacy : 10% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
     "name": "Force of Will",
     "format": "legacy",
     "rarity": "mythic",
@@ -2584,19 +2597,6 @@
     "detected_at": "2026-09-12T09:40:02.942125+00:00",
     "url": "https://www.mtggoldfish.com/price/bloomburrow/88/cruelclaws-heist#paper",
     "summary": "Nouvelle entrée en pioneer : 11% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "The One Ring",
-    "format": "legacy",
-    "rarity": "mythic",
-    "pct_of_decks": 16,
-    "pct_change": 16,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-12T09:40:02.942125+00:00",
-    "url": "https://www.mtggoldfish.com/price/the-lord-of-the-rings-tales-of-middle-earth/246/the-one-ring#paper",
-    "summary": "Nouvelle entrée en legacy : 16% des decks du classement.",
     "source": "MTGGoldfish"
   }
 ]
