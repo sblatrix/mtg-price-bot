@@ -1,5 +1,44 @@
 [
   {
+    "name": "Subtlety",
+    "format": "modern",
+    "rarity": "mythic",
+    "pct_of_decks": 11,
+    "pct_change": 11,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-19T11:06:54.554470+00:00",
+    "url": "https://www.mtggoldfish.com/price/modern-horizons-2/67/subtlety#paper",
+    "summary": "Nouvelle entrée en modern : 11% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Blasphemous Act",
+    "format": "commander",
+    "rarity": "rare",
+    "pct_of_decks": 17,
+    "pct_change": 17,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-19T11:06:54.554470+00:00",
+    "url": "https://www.mtggoldfish.com/price/teenage-mutant-ninja-turtles-commander/47/blasphemous-act#paper",
+    "summary": "Nouvelle entrée en commander : 17% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Toxic Deluge",
+    "format": "commander",
+    "rarity": "rare",
+    "pct_of_decks": 11,
+    "pct_change": 11,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-19T11:06:54.554470+00:00",
+    "url": "https://www.mtggoldfish.com/price/modern-horizons-3/277/toxic-deluge#paper",
+    "summary": "Nouvelle entrée en commander : 11% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
     "name": "Chrome Mox",
     "format": "legacy",
     "rarity": "rare",
@@ -2558,45 +2597,6 @@
     "detected_at": "2026-09-12T09:40:02.942125+00:00",
     "url": "https://www.mtggoldfish.com/price/edge-of-eternities/192/icetill-explorer#paper",
     "summary": "Nouvelle entrée en standard : 21% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Sapling Nursery",
-    "format": "standard",
-    "rarity": "rare",
-    "pct_of_decks": 21,
-    "pct_change": 21,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-12T09:40:02.942125+00:00",
-    "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/192/sapling-nursery#paper",
-    "summary": "Nouvelle entrée en standard : 21% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Enduring Curiosity",
-    "format": "standard",
-    "rarity": "rare",
-    "pct_of_decks": 12,
-    "pct_change": 12,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-12T09:40:02.942125+00:00",
-    "url": "https://www.mtggoldfish.com/price/duskmourn-house-of-horror/51/enduring-curiosity#paper",
-    "summary": "Nouvelle entrée en standard : 12% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Cruelclaw's Heist",
-    "format": "pioneer",
-    "rarity": "rare",
-    "pct_of_decks": 11,
-    "pct_change": 11,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-12T09:40:02.942125+00:00",
-    "url": "https://www.mtggoldfish.com/price/bloomburrow/88/cruelclaws-heist#paper",
-    "summary": "Nouvelle entrée en pioneer : 11% des decks du classement.",
     "source": "MTGGoldfish"
   }
 ]
