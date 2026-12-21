@@ -1,5 +1,57 @@
 [
   {
+    "name": "Force of Negation",
+    "format": "modern",
+    "rarity": "rare",
+    "pct_of_decks": 23,
+    "pct_change": 23,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-21T13:39:01.724914+00:00",
+    "url": "https://www.mtggoldfish.com/price/double-masters-2022/50/force-of-negation#paper",
+    "summary": "Nouvelle entrée en modern : 23% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Biotech Specialist",
+    "format": "pioneer",
+    "rarity": "rare",
+    "pct_of_decks": 11,
+    "pct_change": 11,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-21T13:39:01.724914+00:00",
+    "url": "https://www.mtggoldfish.com/price/edge-of-eternities/214/biotech-specialist#paper",
+    "summary": "Nouvelle entrée en pioneer : 11% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Force of Negation",
+    "format": "legacy",
+    "rarity": "rare",
+    "pct_of_decks": 41,
+    "pct_change": 41,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-21T13:39:01.724914+00:00",
+    "url": "https://www.mtggoldfish.com/price/double-masters-2022/50/force-of-negation#paper",
+    "summary": "Nouvelle entrée en legacy : 41% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Smothering Tithe",
+    "format": "commander",
+    "rarity": "rare",
+    "pct_of_decks": 8,
+    "pct_change": 8,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-21T13:39:01.724914+00:00",
+    "url": "https://www.mtggoldfish.com/price/double-masters-2022/31/smothering-tithe#paper",
+    "summary": "Nouvelle entrée en commander : 8% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
     "name": "Subtlety",
     "format": "modern",
     "rarity": "mythic",
@@ -2545,58 +2597,6 @@
     "detected_at": "2026-09-14T11:03:04.191737+00:00",
     "url": "https://www.mtggoldfish.com/price/double-masters/303/trinisphere#paper",
     "summary": "Nouvelle entrée en modern : 13% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Winternight Stories",
-    "format": "standard",
-    "rarity": "rare",
-    "pct_of_decks": 14,
-    "pct_change": 14,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-13T10:41:27.491870+00:00",
-    "url": "https://www.mtggoldfish.com/price/tarkir-dragonstorm/67/winternight-stories#paper",
-    "summary": "Nouvelle entrée en standard : 14% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Chaos Warp",
-    "format": "commander",
-    "rarity": "rare",
-    "pct_of_decks": 14,
-    "pct_change": 14,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-13T10:41:27.491870+00:00",
-    "url": "https://www.mtggoldfish.com/price/edge-of-eternities-commander/49/chaos-warp#paper",
-    "summary": "Nouvelle entrée en commander : 14% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Mossborn Hydra",
-    "format": "standard",
-    "rarity": "rare",
-    "pct_of_decks": 21,
-    "pct_change": 21,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-12T09:40:02.942125+00:00",
-    "url": "https://www.mtggoldfish.com/price/foundations/107/mossborn-hydra#paper",
-    "summary": "Nouvelle entrée en standard : 21% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Icetill Explorer",
-    "format": "standard",
-    "rarity": "rare",
-    "pct_of_decks": 21,
-    "pct_change": 21,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-12T09:40:02.942125+00:00",
-    "url": "https://www.mtggoldfish.com/price/edge-of-eternities/192/icetill-explorer#paper",
-    "summary": "Nouvelle entrée en standard : 21% des decks du classement.",
     "source": "MTGGoldfish"
   }
 ]
