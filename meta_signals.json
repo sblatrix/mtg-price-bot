@@ -1,5 +1,18 @@
 [
   {
+    "name": "Force of Will",
+    "format": "legacy",
+    "rarity": "mythic",
+    "pct_of_decks": 49,
+    "pct_change": 49,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-22T13:02:26.092725+00:00",
+    "url": "https://www.mtggoldfish.com/price/dominaria-remastered/50/force-of-will#paper",
+    "summary": "Nouvelle entrée en legacy : 49% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
     "name": "Force of Negation",
     "format": "modern",
     "rarity": "rare",
@@ -2584,19 +2597,6 @@
     "detected_at": "2026-09-15T10:32:43.381992+00:00",
     "url": "https://www.mtggoldfish.com/price/the-lord-of-the-rings-tales-of-middle-earth/246/the-one-ring#paper",
     "summary": "Nouvelle entrée en legacy : 15% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Trinisphere",
-    "format": "modern",
-    "rarity": "mythic",
-    "pct_of_decks": 13,
-    "pct_change": 13,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-14T11:03:04.191737+00:00",
-    "url": "https://www.mtggoldfish.com/price/double-masters/303/trinisphere#paper",
-    "summary": "Nouvelle entrée en modern : 13% des decks du classement.",
     "source": "MTGGoldfish"
   }
 ]

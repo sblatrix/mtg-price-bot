@@ -1,6 +1,6 @@
 {
   "standard": {
-    "updated_at": "2026-12-21T13:39:01.724914+00:00",
+    "updated_at": "2026-12-22T13:02:26.092725+00:00",
     "entries": [
       {
         "name": "Duress",
@@ -31,11 +31,11 @@
         "url": "https://www.mtggoldfish.com/price/foundations/590/flashfreeze#paper"
       },
       {
-        "name": "Ghost Vacuum",
+        "name": "Ghost Vacuum <showcase>",
         "set_code": "dsk",
         "pct_of_decks": 30,
         "avg_copies": 1.3,
-        "url": "https://www.mtggoldfish.com/price/duskmourn-house-of-horror/248/ghost-vacuum#paper"
+        "url": "https://www.mtggoldfish.com/price/duskmourn-house-of-horror/326/ghost-vacuum-showcase#paper"
       },
       {
         "name": "Seam Rip",
@@ -150,11 +150,11 @@
         "url": "https://www.mtggoldfish.com/price/edge-of-eternities/51/consult-the-star-charts#paper"
       },
       {
-        "name": "Practiced Offense <019d6368-fef2-70e8-9a54-a4f2df921f72> [SOS] (F)",
-        "set_code": null,
+        "name": "Practiced Offense <019d5524-cd71-77cc-9bb8-9324fe64d239>",
+        "set_code": "sos",
         "pct_of_decks": 18,
         "avg_copies": 3.7,
-        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven/25/practiced-offense-foil#paper"
+        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven/25/practiced-offense#paper"
       },
       {
         "name": "Torpor Orb",
@@ -355,7 +355,7 @@
     ]
   },
   "modern": {
-    "updated_at": "2026-12-21T13:39:01.724914+00:00",
+    "updated_at": "2026-12-22T13:02:26.092725+00:00",
     "entries": [
       {
         "name": "Consign to Memory",
@@ -414,11 +414,11 @@
         "url": "https://www.mtggoldfish.com/price/modern-horizons-2/137/obsidian-charmaw#paper"
       },
       {
-        "name": "Force of Negation",
-        "set_code": "2x2",
+        "name": "Force of Negation <borderless>",
+        "set_code": "tle",
         "pct_of_decks": 23,
         "avg_copies": 2.8,
-        "url": "https://www.mtggoldfish.com/price/double-masters-2022/50/force-of-negation#paper"
+        "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender-eternal/13/force-of-negation-borderless-full-art#paper"
       },
       {
         "name": "Blood Moon",
@@ -428,11 +428,11 @@
         "url": "https://www.mtggoldfish.com/price/double-masters/118/blood-moon#paper"
       },
       {
-        "name": "Mishra's Bauble <schematics>",
+        "name": "Mishra's Bauble <retro>",
         "set_code": "brr",
         "pct_of_decks": 23,
         "avg_copies": 4.0,
-        "url": "https://www.mtggoldfish.com/price/the-brothers-war-retro-frame-artifacts/97/mishras-bauble-schematics#paper"
+        "url": "https://www.mtggoldfish.com/price/the-brothers-war-retro-frame-artifacts/34/mishras-bauble-retro#paper"
       },
       {
         "name": "High Noon",
@@ -710,7 +710,7 @@
     ]
   },
   "pioneer": {
-    "updated_at": "2026-12-21T13:39:01.724914+00:00",
+    "updated_at": "2026-12-22T13:02:26.092725+00:00",
     "entries": [
       {
         "name": "Mystical Dispute",
@@ -965,11 +965,11 @@
         "url": "https://www.mtggoldfish.com/price/breaking-news/64/unlicensed-hearse-showcase#paper"
       },
       {
-        "name": "Abrade <borderless>",
-        "set_code": "inr",
+        "name": "Abrade <019d4a1a-2a2b-7370-b1d9-01e644681475>",
+        "set_code": "soc",
         "pct_of_decks": 12,
         "avg_copies": 1.7,
-        "url": "https://www.mtggoldfish.com/price/innistrad-remastered/311/abrade-borderless#paper"
+        "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven-commander/234/abrade#paper"
       },
       {
         "name": "Stormchaser's Talent",
@@ -1065,14 +1065,14 @@
     ]
   },
   "legacy": {
-    "updated_at": "2026-12-21T13:39:01.724914+00:00",
+    "updated_at": "2026-12-22T13:02:26.092725+00:00",
     "entries": [
       {
-        "name": "Force of Will <borderless>",
+        "name": "Force of Will",
         "set_code": "dmr",
         "pct_of_decks": 49,
         "avg_copies": 4.0,
-        "url": "https://www.mtggoldfish.com/price/dominaria-remastered/418/force-of-will-borderless#paper"
+        "url": "https://www.mtggoldfish.com/price/dominaria-remastered/50/force-of-will#paper"
       },
       {
         "name": "Brainstorm <01a0ab04-146c-74e4-a3eb-712d5f826054>",
@@ -1096,11 +1096,11 @@
         "url": "https://www.mtggoldfish.com/price/star-trek-commander/440/ponder-reprinted cards#paper"
       },
       {
-        "name": "Force of Negation",
-        "set_code": "2x2",
+        "name": "Force of Negation <borderless>",
+        "set_code": "tle",
         "pct_of_decks": 41,
         "avg_copies": 2.0,
-        "url": "https://www.mtggoldfish.com/price/double-masters-2022/50/force-of-negation#paper"
+        "url": "https://www.mtggoldfish.com/price/avatar-the-last-airbender-eternal/13/force-of-negation-borderless-full-art#paper"
       },
       {
         "name": "Lotus Petal",
@@ -1138,11 +1138,11 @@
         "url": "https://www.mtggoldfish.com/price/mystery-booster/342/daze#paper"
       },
       {
-        "name": "Swords to Plowshares <01a0ab04-1354-7375-9c38-7af6667ff0c9>",
-        "set_code": "frc",
+        "name": "Swords to Plowshares",
+        "set_code": "c16",
         "pct_of_decks": 28,
         "avg_copies": 3.9,
-        "url": "https://www.mtggoldfish.com/price/reality-fracture-commander/37/swords-to-plowshares#paper"
+        "url": "https://www.mtggoldfish.com/price/commander-2016/78/swords-to-plowshares#paper"
       },
       {
         "name": "Orcish Bowmasters",
@@ -1383,11 +1383,11 @@
         "url": "https://www.mtggoldfish.com/price/modern-horizons-3/11/kozileks-command#paper"
       },
       {
-        "name": "Mishra's Bauble <schematics>",
+        "name": "Mishra's Bauble <retro>",
         "set_code": "brr",
         "pct_of_decks": 10,
         "avg_copies": 3.7,
-        "url": "https://www.mtggoldfish.com/price/the-brothers-war-retro-frame-artifacts/97/mishras-bauble-schematics#paper"
+        "url": "https://www.mtggoldfish.com/price/the-brothers-war-retro-frame-artifacts/34/mishras-bauble-retro#paper"
       },
       {
         "name": "Quantum Riddler [EOE] (F)",
@@ -1420,7 +1420,7 @@
     ]
   },
   "commander": {
-    "updated_at": "2026-12-21T13:39:01.724914+00:00",
+    "updated_at": "2026-12-22T13:02:26.092725+00:00",
     "entries": [
       {
         "name": "Sol Ring",
@@ -1437,18 +1437,18 @@
         "url": "https://www.mtggoldfish.com/price/aetherdrift-commander/51/arcane-signet-amonkhet#paper"
       },
       {
-        "name": "Swords to Plowshares <01a0ab04-1354-7375-9c38-7af6667ff0c9>",
-        "set_code": "frc",
+        "name": "Swords to Plowshares",
+        "set_code": "c16",
         "pct_of_decks": 30,
         "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/reality-fracture-commander/37/swords-to-plowshares#paper"
+        "url": "https://www.mtggoldfish.com/price/commander-2016/78/swords-to-plowshares#paper"
       },
       {
-        "name": "Swiftfoot Boots <01a1793f-a2a8-7ca1-81d5-4a4199918e7a>",
-        "set_code": "trc",
+        "name": "Swiftfoot Boots",
+        "set_code": "a25",
         "pct_of_decks": 26,
         "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/star-trek-commander/501/swiftfoot-boots-reprinted cards#paper"
+        "url": "https://www.mtggoldfish.com/price/masters-25/234/swiftfoot-boots#paper"
       },
       {
         "name": "Path to Exile <01a0ab04-0f64-7681-9d7f-1b886ed696a3>",
@@ -1472,11 +1472,11 @@
         "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven-commander/347/fellwar-stone#paper"
       },
       {
-        "name": "Lightning Greaves <01a183b5-fd48-76a7-97d1-34a01a5692e6>",
-        "set_code": "trc",
+        "name": "Lightning Greaves <019edceb-dd2c-7fb4-9bf1-866da5e7b403>",
+        "set_code": "msc",
         "pct_of_decks": 22,
         "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/star-trek-commander/496/lightning-greaves-reprinted cards#paper"
+        "url": "https://www.mtggoldfish.com/price/marvel-super-heroes-commander/202/lightning-greaves#paper"
       },
       {
         "name": "Cultivate <01a188ae-fcf3-7664-afda-a5ca216b3736>",
@@ -1528,11 +1528,11 @@
         "url": "https://www.mtggoldfish.com/price/secrets-of-strixhaven-commander/239/chaos-warp#paper"
       },
       {
-        "name": "Nature's Lore <01a188af-05fa-73b6-87e0-e21995719453>",
-        "set_code": "trc",
+        "name": "Nature's Lore",
+        "set_code": "fic",
         "pct_of_decks": 14,
         "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/star-trek-commander/467/natures-lore-reprinted cards#paper"
+        "url": "https://www.mtggoldfish.com/price/final-fantasy-commander/311/natures-lore#paper"
       },
       {
         "name": "Rampant Growth <01a188af-0774-78ab-9b5a-a52218c701c7>",
@@ -1606,10 +1606,10 @@
       },
       {
         "name": "Commander's Sphere",
-        "set_code": "scd",
+        "set_code": "mic",
         "pct_of_decks": 11,
         "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/starter-commander/261/commanders-sphere#paper"
+        "url": "https://www.mtggoldfish.com/price/innistrad-midnight-hunt-commander/159/commanders-sphere#paper"
       },
       {
         "name": "Brainstorm <01a0ab04-146c-74e4-a3eb-712d5f826054>",
@@ -1633,18 +1633,18 @@
         "url": "https://www.mtggoldfish.com/price/reality-fracture-commander/62/talisman-of-dominance#paper"
       },
       {
-        "name": "Three Visits",
-        "set_code": "fic",
+        "name": "Three Visits <019edced-4265-7c81-afb0-4b420b78bc9a>",
+        "set_code": "msc",
         "pct_of_decks": 10,
         "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/final-fantasy-commander/315/three-visits#paper"
+        "url": "https://www.mtggoldfish.com/price/marvel-super-heroes-commander/181/three-visits#paper"
       },
       {
         "name": "Kodama's Reach",
-        "set_code": "znc",
+        "set_code": "c21",
         "pct_of_decks": 10,
         "avg_copies": 1.0,
-        "url": "https://www.mtggoldfish.com/price/zendikar-rising-commander/73/kodamas-reach#paper"
+        "url": "https://www.mtggoldfish.com/price/commander-2021/197/kodamas-reach#paper"
       },
       {
         "name": "Chromatic Lantern <01a0ab04-2731-76d6-9f4d-abdb7a01bdca>",
