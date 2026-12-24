@@ -1,5 +1,44 @@
 [
   {
+    "name": "Grafdigger's Cage",
+    "format": "modern",
+    "rarity": "rare",
+    "pct_of_decks": 13,
+    "pct_change": 13,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-24T12:52:09.436184+00:00",
+    "url": "https://www.mtggoldfish.com/price/modern-masters-2017-edition/221/grafdiggers-cage#paper",
+    "summary": "Nouvelle entrée en modern : 13% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Solemn Simulacrum",
+    "format": "commander",
+    "rarity": "rare",
+    "pct_of_decks": 11,
+    "pct_change": 11,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-24T12:52:09.436184+00:00",
+    "url": "https://www.mtggoldfish.com/price/starter-commander/277/solemn-simulacrum#paper",
+    "summary": "Nouvelle entrée en commander : 11% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Phyrexian Arena",
+    "format": "commander",
+    "rarity": "rare",
+    "pct_of_decks": 8,
+    "pct_change": 8,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-24T12:52:09.436184+00:00",
+    "url": "https://www.mtggoldfish.com/price/foundations/180/phyrexian-arena#paper",
+    "summary": "Nouvelle entrée en commander : 8% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
     "name": "Steamcore Scholar",
     "format": "standard",
     "rarity": "rare",
@@ -2558,45 +2597,6 @@
     "detected_at": "2026-09-20T10:10:28.791204+00:00",
     "url": "https://www.mtggoldfish.com/price/duskmourn-house-of-horror-commander/253/solemn-simulacrum#paper",
     "summary": "Nouvelle entrée en commander : 11% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Sire of Seven Deaths",
-    "format": "modern",
-    "rarity": "mythic",
-    "pct_of_decks": 12,
-    "pct_change": 12,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-18T10:07:36.636912+00:00",
-    "url": "https://www.mtggoldfish.com/price/foundations/1/sire-of-seven-deaths#paper",
-    "summary": "Nouvelle entrée en modern : 12% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Leatherhead, Swamp Stalker",
-    "format": "standard",
-    "rarity": "rare",
-    "pct_of_decks": 13,
-    "pct_change": 13,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-16T10:21:54.880762+00:00",
-    "url": "https://www.mtggoldfish.com/price/teenage-mutant-ninja-turtles/117/leatherhead-swamp-stalker#paper",
-    "summary": "Nouvelle entrée en standard : 13% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Nethergoyf",
-    "format": "legacy",
-    "rarity": "mythic",
-    "pct_of_decks": 10,
-    "pct_change": 10,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-16T10:21:54.880762+00:00",
-    "url": "https://www.mtggoldfish.com/price/modern-horizons-3/103/nethergoyf#paper",
-    "summary": "Nouvelle entrée en legacy : 10% des decks du classement.",
     "source": "MTGGoldfish"
   }
 ]
