@@ -1,5 +1,44 @@
 [
   {
+    "name": "Harbinger of the Seas",
+    "format": "modern",
+    "rarity": "rare",
+    "pct_of_decks": 11,
+    "pct_change": 11,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-25T12:43:26.547699+00:00",
+    "url": "https://www.mtggoldfish.com/price/modern-horizons-3/63/harbinger-of-the-seas#paper",
+    "summary": "Nouvelle entrée en modern : 11% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Force of Will",
+    "format": "legacy",
+    "rarity": "mythic",
+    "pct_of_decks": 50,
+    "pct_change": 50,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-25T12:43:26.547699+00:00",
+    "url": "https://www.mtggoldfish.com/price/dominaria-remastered/50/force-of-will#paper",
+    "summary": "Nouvelle entrée en legacy : 50% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Smothering Tithe",
+    "format": "commander",
+    "rarity": "rare",
+    "pct_of_decks": 8,
+    "pct_change": 8,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-25T12:43:26.547699+00:00",
+    "url": "https://www.mtggoldfish.com/price/double-masters-2022/31/smothering-tithe#paper",
+    "summary": "Nouvelle entrée en commander : 8% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
     "name": "Grafdigger's Cage",
     "format": "modern",
     "rarity": "rare",
@@ -2558,45 +2597,6 @@
     "detected_at": "2026-09-20T10:10:28.791204+00:00",
     "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/192/sapling-nursery#paper",
     "summary": "Nouvelle entrée en standard : 19% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Icetill Explorer",
-    "format": "standard",
-    "rarity": "rare",
-    "pct_of_decks": 19,
-    "pct_change": 19,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-20T10:10:28.791204+00:00",
-    "url": "https://www.mtggoldfish.com/price/edge-of-eternities/192/icetill-explorer#paper",
-    "summary": "Nouvelle entrée en standard : 19% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Get Lost",
-    "format": "pioneer",
-    "rarity": "rare",
-    "pct_of_decks": 12,
-    "pct_change": 12,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-20T10:10:28.791204+00:00",
-    "url": "https://www.mtggoldfish.com/price/lost-caverns-of-ixalan/14/get-lost#paper",
-    "summary": "Nouvelle entrée en pioneer : 12% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Solemn Simulacrum",
-    "format": "commander",
-    "rarity": "rare",
-    "pct_of_decks": 11,
-    "pct_change": 11,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-20T10:10:28.791204+00:00",
-    "url": "https://www.mtggoldfish.com/price/duskmourn-house-of-horror-commander/253/solemn-simulacrum#paper",
-    "summary": "Nouvelle entrée en commander : 11% des decks du classement.",
     "source": "MTGGoldfish"
   }
 ]
