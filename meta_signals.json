@@ -1,5 +1,31 @@
 [
   {
+    "name": "Chrome Mox",
+    "format": "legacy",
+    "rarity": "rare",
+    "pct_of_decks": 10,
+    "pct_change": 10,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-27T12:12:49.230379+00:00",
+    "url": "https://www.mtggoldfish.com/price/mirrodin/152/chrome-mox#paper",
+    "summary": "Nouvelle entrée en legacy : 10% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Birds of Paradise",
+    "format": "commander",
+    "rarity": "rare",
+    "pct_of_decks": 13,
+    "pct_change": 13,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-27T12:12:49.230379+00:00",
+    "url": "https://www.mtggoldfish.com/price/magic-2011/165/birds-of-paradise#paper",
+    "summary": "Nouvelle entrée en commander : 13% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
     "name": "Harbinger of the Seas",
     "format": "modern",
     "rarity": "rare",
@@ -2571,32 +2597,6 @@
     "detected_at": "2026-09-22T10:25:25.619368+00:00",
     "url": "https://www.mtggoldfish.com/price/lost-caverns-of-ixalan/14/get-lost#paper",
     "summary": "Nouvelle entrée en standard : 11% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Chaos Warp",
-    "format": "commander",
-    "rarity": "rare",
-    "pct_of_decks": 14,
-    "pct_change": 14,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-22T10:25:25.619368+00:00",
-    "url": "https://www.mtggoldfish.com/price/edge-of-eternities-commander/49/chaos-warp#paper",
-    "summary": "Nouvelle entrée en commander : 14% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Sapling Nursery",
-    "format": "standard",
-    "rarity": "rare",
-    "pct_of_decks": 19,
-    "pct_change": 19,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-20T10:10:28.791204+00:00",
-    "url": "https://www.mtggoldfish.com/price/lorwyn-eclipsed/192/sapling-nursery#paper",
-    "summary": "Nouvelle entrée en standard : 19% des decks du classement.",
     "source": "MTGGoldfish"
   }
 ]
