@@ -15294,5 +15294,33 @@
   "Paradise Druid|": {
     "rarity": "uncommon",
     "set": null
+  },
+  "Once Upon a Time|eld": {
+    "rarity": "rare",
+    "set": "eld"
+  },
+  "Lightning Greaves|mb1": {
+    "rarity": null,
+    "set": "mb1"
+  },
+  "Cultivate|dsc": {
+    "rarity": "common",
+    "set": "dsc"
+  },
+  "Arcane Denial <B>|all": {
+    "rarity": null,
+    "set": "all"
+  },
+  "Ugin's Binding|": {
+    "rarity": "mythic",
+    "set": null
+  },
+  "Fry|": {
+    "rarity": "uncommon",
+    "set": null
+  },
+  "Gutshot|": {
+    "rarity": "common",
+    "set": null
   }
 }

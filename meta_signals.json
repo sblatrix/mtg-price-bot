@@ -1,5 +1,31 @@
 [
   {
+    "name": "Once Upon a Time",
+    "format": "legacy",
+    "rarity": "rare",
+    "pct_of_decks": 11,
+    "pct_change": 11,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-28T14:56:12.234328+00:00",
+    "url": "https://www.mtggoldfish.com/price/throne-of-eldraine/169/once-upon-a-time#paper",
+    "summary": "Nouvelle entrée en legacy : 11% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
+    "name": "Blasphemous Act",
+    "format": "commander",
+    "rarity": "rare",
+    "pct_of_decks": 17,
+    "pct_change": 17,
+    "is_new_entry": true,
+    "in_post_release_window": false,
+    "detected_at": "2026-12-28T14:56:12.234328+00:00",
+    "url": "https://www.mtggoldfish.com/price/teenage-mutant-ninja-turtles-commander/47/blasphemous-act#paper",
+    "summary": "Nouvelle entrée en commander : 17% des decks du classement.",
+    "source": "MTGGoldfish"
+  },
+  {
     "name": "Chrome Mox",
     "format": "legacy",
     "rarity": "rare",
@@ -2571,32 +2597,6 @@
     "detected_at": "2026-09-23T10:20:42.513979+00:00",
     "url": "https://www.mtggoldfish.com/price/foundations/661/maelstrom-pulse#paper",
     "summary": "Nouvelle entrée en pioneer : 12% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Icetill Explorer",
-    "format": "standard",
-    "rarity": "rare",
-    "pct_of_decks": 18,
-    "pct_change": 18,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-22T10:25:25.619368+00:00",
-    "url": "https://www.mtggoldfish.com/price/edge-of-eternities/192/icetill-explorer#paper",
-    "summary": "Nouvelle entrée en standard : 18% des decks du classement.",
-    "source": "MTGGoldfish"
-  },
-  {
-    "name": "Get Lost",
-    "format": "standard",
-    "rarity": "rare",
-    "pct_of_decks": 11,
-    "pct_change": 11,
-    "is_new_entry": true,
-    "in_post_release_window": false,
-    "detected_at": "2026-09-22T10:25:25.619368+00:00",
-    "url": "https://www.mtggoldfish.com/price/lost-caverns-of-ixalan/14/get-lost#paper",
-    "summary": "Nouvelle entrée en standard : 11% des decks du classement.",
     "source": "MTGGoldfish"
   }
 ]
